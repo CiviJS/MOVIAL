@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://movial.com.co/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1152,42 +1152,66 @@
   </url>
   <url>
     <loc>https://movial.com.co/servicios/planes-manejo-transito/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://movial.com.co/images/hero-bg.webp</image:loc>
-      <image:title>Planes de Manejo de Tránsito (PMT) y PESV en Barranquilla</image:title>
+      <image:loc>https://movial.com.co/images/trabajos/4TrabajadoresPoniendoReductoresDeVelocidad.webp</image:loc>
+      <image:title>PMT y control de tránsito en obra</image:title>
+      <image:caption>Cuadrilla instalando reductores de velocidad y dispositivos de control en una vía.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/demarcacion-vial/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://movial.com.co/images/hero-bg.webp</image:loc>
-      <image:title>Demarcación vial en Barranquilla</image:title>
+      <image:loc>https://movial.com.co/images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas.webp</image:loc>
+      <image:title>Demarcación vial nocturna en Barranquilla</image:title>
+      <image:caption>Demarcación de líneas y cruces de cebra durante la noche.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/demarcacionFlecha.webp</image:loc>
+      <image:title>Flecha y líneas de demarcación vial</image:title>
+      <image:caption>Flecha direccional y líneas de demarcación sobre el pavimento.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/ifurcacionVialConCebreadoNocturno.webp</image:loc>
+      <image:title>Cebreado en bifurcación vial</image:title>
+      <image:caption>Cebreado y refuerzo visual en una bifurcación durante la noche.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/senalizacion-vial/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://movial.com.co/images/hero-bg.webp</image:loc>
-      <image:title>Señalización vial en Barranquilla</image:title>
+      <image:loc>https://movial.com.co/images/se%C3%B1ales.webp</image:loc>
+      <image:title>Señales de tránsito en Barranquilla</image:title>
+      <image:caption>Señales verticales preventivas, reglamentarias e informativas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/estoperolesInstalados1.webp</image:loc>
+      <image:title>Estoperoles reflectivos instalados</image:title>
+      <image:caption>Estoperoles reflectivos instalados sobre el pavimento.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/reductoresDeVelocidad.webp</image:loc>
+      <image:title>Reductores de velocidad instalados</image:title>
+      <image:caption>Reductores de velocidad y control de tránsito en una vía.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/estudios-transito-barranquilla/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://movial.com.co/images/hero-bg.webp</image:loc>
+      <image:loc>https://movial.com.co/images/servicios-estudios.webp</image:loc>
       <image:title>Estudios de tránsito y movilidad en Barranquilla</image:title>
+      <image:caption>Aforos, capacidad e inventarios viales para decisiones de movilidad.</image:caption>
     </image:image>
   </url>
 </urlset>
