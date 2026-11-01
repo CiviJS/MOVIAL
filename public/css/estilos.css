@@ -117,7 +117,7 @@ header{
 @media(max-width:1000px){.nav{gap:12px}}
 .marca{display:flex;align-items:center;gap:11px;text-decoration:none;flex:0 0 auto;min-width:0}
 .marca img{height:44px;width:auto}
-@media(max-width:1000px){.marca img{height:38px;width:38px}}
+@media(max-width:1000px){.marca img{height:38px;width:auto}}
 .marca b{font-family:var(--display);font-size:1.22rem;letter-spacing:-.02em;line-height:1}
 .marca span{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--concreto);font-weight:600}
 @media(max-width:360px){
@@ -525,7 +525,7 @@ html.reveal .trabajo-item.visible{opacity:1;transform:none;box-shadow:var(--shad
 /* Tarjetas pares: el corte se espeja para ritmo alternado. */
 .trabajo-item--espejo .trabajo-foto--a{clip-path:polygon(100% 0, 18px 0, 100% 100%)}
 .trabajo-item--espejo .trabajo-foto--b{clip-path:polygon(0 100%, 0 0, calc(100% - 18px) 100%)}
-/* Tarjeta de una sola foto: la imagen ocupa todo el marco, sin corte ni hueco. */
+/* Tarjeta de una sola foto: la imagen ocupa todo el marco, sin corte ni espacio vacío. */
 .trabajo-foto--unica{clip-path:none}
 .trabajo-img{
   display:block;width:100%;height:100%;
@@ -699,7 +699,7 @@ html.reveal .trabajo-item.visible{opacity:1;transform:none;box-shadow:var(--shad
 @media(max-width:860px){.nosotros{grid-template-columns:1fr;gap:34px}}
 @media(max-width:640px){.nosotros{gap:26px}}
 .placa-logo{background:var(--blanco);border:1px solid var(--linea);padding:34px;display:grid;place-items:center;border-radius:var(--radius);box-shadow:var(--shadow-sm)}
-.placa-logo img{max-width:260px;object-fit:contain}
+.placa-logo img{max-width:260px;height:auto;object-fit:contain}
 @media(max-width:640px){
   .placa-logo{padding:22px}
   .placa-logo img{max-width:200px}
@@ -754,7 +754,7 @@ footer a:hover{color:var(--amarillo)}
   footer .placa-logo{margin-bottom:12px}
 }
 footer .placa-logo{background:#fff;padding:16px;display:inline-grid;margin-bottom:16px;border-radius:var(--radius)}
-footer .placa-logo img{max-width:160px}
+footer .placa-logo img{max-width:160px;height:auto}
 .legal{border-top:1px solid #33373B;margin-top:34px;padding-top:18px;font-size:.8rem;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
 @media(max-width:760px){
   .legal{margin-top:24px;padding-top:16px;gap:10px}
