@@ -9,7 +9,8 @@
 <meta name="author" content="Movial">
 <meta name="theme-color" content="#16181A">
 <link rel="canonical" href="https://movial.com.co/cobertura/">
-<link rel="preload" as="image" href="../images/señales.webp" fetchpriority="high">
+<link rel="preload" as="image" href="../images/señales-hero.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="../images/señales.webp" media="(min-width:769px)" fetchpriority="high">
 <meta property="og:title" content="Servicios Viales en la Costa Atlántica | Movial">
 <meta property="og:description" content="Movial ofrece servicios en Atlántico, Bolívar, Magdalena, Cesar, La Guajira, Sucre y Córdoba desde su base en Barranquilla. Consulte el alcance por zona.">
 <meta property="og:type" content="website">
@@ -34,10 +35,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="shortcut icon" href="/favicon.ico" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/barlow-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/baloo2-var.woff2" crossorigin>
 <link rel="stylesheet" href="../css/estilos.css">
 <script src="../js/sitio.js" defer></script>
 </head>
@@ -46,7 +46,7 @@
 <header>
   <div class="wrap nav">
     <a class="marca" href="../">
-      <img src="../images/logo-movial.webp" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
+      <img src="../images/logo-movial.webp" srcset="../images/logo-movial-200.webp 200w, ../images/logo-movial.webp 300w" sizes="70px" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
       <span style="display:block"><b>MOVIAL</b><span>SOLUCIONES VIALES</span></span>
     </a>
     <button class="hamburguesa" id="abrirMenu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
@@ -70,7 +70,7 @@
 </header>
 <main id="contenido">
   <section class="hero" id="inicio">
-    <div class="hero-foto" aria-hidden="true" style="background-image:url('../images/señales.webp')"></div>
+    <div class="hero-foto hero-foto--senales" aria-hidden="true"></div>
     <div class="hero-velo" aria-hidden="true"></div>
     <div class="wrap">
       <nav class="migas" aria-label="Ruta de navegación">
@@ -79,7 +79,7 @@
         <span aria-current="page">Cobertura</span>
       </nav>
       <h1>Servicios viales en la Costa Atlántica</h1>
-      <p class="bajada">Nuestra base está en Barranquilla y ofrecemos nuestros servicios en siete departamentos. El alcance y la logística se confirman según el servicio y la ubicación.</p>
+      <p class="bajada">Nuestra base está en Barranquilla y ofrecemos nuestros cuatro servicios en siete departamentos. El alcance y la logística se definen según el servicio y la ubicación.</p>
       <div class="hero-acciones">
         <a class="btn btn-amarillo" href="https://wa.me/573138595695?text=Hola%20Movial%2C%20quiero%20cotizar%20un%20proyecto%20en%3A" target="_blank" rel="noopener">Consultar mi proyecto</a>
       </div>
@@ -92,7 +92,7 @@
     <div class="wrap">
       <div class="intro">
         <h2>Departamentos de cobertura</h2>
-        <p class="lead">Esta cobertura es comercial. No implica sedes, oficinas ni personal permanente en cada territorio, ni proyectos ejecutados en cada uno, y las condiciones pueden variar según el servicio.</p>
+        <p class="lead">Prestamos los cuatro servicios en estos departamentos y coordinamos la atención desde Barranquilla. Esto no implica sedes, oficinas ni personal permanente en cada territorio, ni proyectos ejecutados en cada uno, y las condiciones logísticas pueden variar según el servicio.</p>
       </div>
       <div class="tabla-wrap">
         <table class="tabla-datos tabla-bloques">
@@ -164,7 +164,7 @@
         </article>
         <article class="tarjeta">
           <h3>Alcance y logística</h3>
-          <p>Confirmamos qué servicios aplican, el desplazamiento y la disponibilidad. Si solo necesita señales o dispositivos, lo revisamos como suministro.</p>
+          <p>Definimos el alcance del servicio, el desplazamiento y la programación. Si solo necesita señales o dispositivos, lo revisamos como suministro.</p>
         </article>
       </div>
     </div>
@@ -191,7 +191,7 @@
     <span class="marcador" aria-hidden="true"></span>
     <div class="wrap">
       <div class="intro">
-        <h2>Servicios que puede consultar</h2>
+        <h2>Servicios que ofrecemos en los siete departamentos</h2>
         <p class="lead">Cada servicio tiene su propio alcance. Revise el detalle antes de escribirnos.</p>
       </div>
       <div class="rejilla g2">

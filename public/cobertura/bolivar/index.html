@@ -9,7 +9,8 @@
 <meta name="author" content="Movial">
 <meta name="theme-color" content="#16181A">
 <link rel="canonical" href="https://movial.com.co/cobertura/bolivar/">
-<link rel="preload" as="image" href="../../images/señales.webp" fetchpriority="high">
+<link rel="preload" as="image" href="../../images/señales-hero.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="../../images/señales.webp" media="(min-width:769px)" fetchpriority="high">
 <meta property="og:title" content="Señalización y Demarcación Vial en Bolívar | Movial">
 <meta property="og:description" content="Servicios viales para proyectos en Turbaco, Arjona, Magangué, Mompox y otros municipios de Bolívar. Señalización, demarcación, estudios y PMT.">
 <meta property="og:type" content="website">
@@ -27,7 +28,7 @@
 <meta name="twitter:image:alt" content="Señales de tránsito y dispositivos de señalización vial">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://movial.com.co/cobertura/bolivar/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://movial.com.co/"},{"@type":"ListItem","position":2,"name":"Cobertura","item":"https://movial.com.co/cobertura/"},{"@type":"ListItem","position":3,"name":"Bolívar","item":"https://movial.com.co/cobertura/bolivar/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://movial.com.co/cobertura/bolivar/#service","serviceType":["Señalización vial","Demarcación vial","Estudios de tránsito vehicular","Planes de manejo de tránsito"],"name":"Servicios viales en Bolívar","description":"Servicios viales para proyectos en Turbaco, Arjona, Magangué, Mompox y otros municipios de Bolívar. Señalización, demarcación, estudios y PMT.","provider":{"@type":"LocalBusiness","@id":"https://movial.com.co/#organization","name":"Movial","legalName":"Movial Sva Sas Soluciones Viales y Arquitectura Sas","taxID":"901.941.976-9","telephone":"+573138595695"},"areaServed":[{"@type":"AdministrativeArea","name":"Bolívar"}],"url":"https://movial.com.co/cobertura/bolivar/","mainEntityOfPage":"https://movial.com.co/cobertura/bolivar/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://movial.com.co/cobertura/bolivar/#faq","mainEntity":[{"@type":"Question","name":"¿Cartagena se atiende en esta página?","acceptedAnswer":{"@type":"Answer","text":"Los proyectos en la ciudad tienen su propia página de Cartagena. Esta página se centra en el resto del departamento y en las consultas generales de Bolívar."}},{"@type":"Question","name":"¿Las condiciones son iguales en el sur de Bolívar?","acceptedAnswer":{"@type":"Answer","text":"No necesariamente. La distancia y el tipo de obra influyen en la logística, por lo que la disponibilidad se confirma en cada cotización."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://movial.com.co/cobertura/bolivar/#faq","mainEntity":[{"@type":"Question","name":"¿Cartagena se atiende en esta página?","acceptedAnswer":{"@type":"Answer","text":"Los proyectos en la ciudad tienen su propia página de Cartagena. Esta página se centra en el resto del departamento y en las consultas generales de Bolívar."}},{"@type":"Question","name":"¿Las condiciones son iguales en el sur de Bolívar?","acceptedAnswer":{"@type":"Answer","text":"No necesariamente. Prestamos los mismos servicios, pero la distancia y el tipo de obra influyen en la logística, que se define en cada cotización."}}]}</script>
 <!-- Favicon e Icono para Google -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
@@ -35,10 +36,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="shortcut icon" href="/favicon.ico" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/barlow-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/baloo2-var.woff2" crossorigin>
 <link rel="stylesheet" href="../../css/estilos.css">
 <script src="../../js/sitio.js" defer></script>
 </head>
@@ -47,7 +47,7 @@
 <header>
   <div class="wrap nav">
     <a class="marca" href="../../">
-      <img src="../../images/logo-movial.webp" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
+      <img src="../../images/logo-movial.webp" srcset="../../images/logo-movial-200.webp 200w, ../../images/logo-movial.webp 300w" sizes="70px" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
       <span style="display:block"><b>MOVIAL</b><span>SOLUCIONES VIALES</span></span>
     </a>
     <button class="hamburguesa" id="abrirMenu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
@@ -71,7 +71,7 @@
 </header>
 <main id="contenido">
   <section class="hero" id="inicio">
-    <div class="hero-foto" aria-hidden="true" style="background-image:url('../../images/señales.webp')"></div>
+    <div class="hero-foto hero-foto--senales" aria-hidden="true"></div>
     <div class="hero-velo" aria-hidden="true"></div>
     <div class="wrap">
       <nav class="migas" aria-label="Ruta de navegación">
@@ -186,8 +186,8 @@
     <div class="wrap">
       <div class="intro">
         <h2>Cobertura y condiciones de atención</h2>
-        <p class="lead">Coordinamos la atención desde nuestra base en Barranquilla. Esta cobertura comercial no implica sedes, oficinas ni personal permanente en Bolívar.</p>
-        <p>Para el sur del departamento, los desplazamientos pueden pesar más en la propuesta. Por eso pedimos la ubicación exacta antes de cotizar. La disponibilidad, los tiempos y la logística dependen del servicio y se confirman en la cotización.</p>
+        <p class="lead">Prestamos los cuatro servicios en Bolívar y coordinamos la atención desde nuestra base en Barranquilla. Esta cobertura no implica sedes, oficinas ni personal permanente en Bolívar.</p>
+        <p>Para el sur del departamento, los desplazamientos pueden pesar más en la propuesta. Por eso pedimos la ubicación exacta antes de cotizar. Los tiempos y la logística se definen en la cotización según el servicio y la ubicación.</p>
       </div>
       <div class="cta-bloque"><p>¿Tiene un proyecto en Bolívar?</p><a class="btn btn-amarillo" href="https://wa.me/573138595695?text=Hola%20Movial%2C%20quiero%20cotizar%20un%20proyecto%20en%20Bol%C3%ADvar.%20Ubicaci%C3%B3n%20y%20necesidad%3A" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div>
     </div>
@@ -206,7 +206,7 @@
         </details>
         <details>
           <summary>¿Las condiciones son iguales en el sur de Bolívar?</summary>
-          <p>No necesariamente. La distancia y el tipo de obra influyen en la logística, por lo que la disponibilidad se confirma en cada cotización.</p>
+          <p>No necesariamente. Prestamos los mismos servicios, pero la distancia y el tipo de obra influyen en la logística, que se define en cada cotización.</p>
         </details>
       </div>
       <div class="nota-tecnica">

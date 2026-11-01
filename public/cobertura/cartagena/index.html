@@ -9,7 +9,8 @@
 <meta name="author" content="Movial">
 <meta name="theme-color" content="#16181A">
 <link rel="canonical" href="https://movial.com.co/cobertura/cartagena/">
-<link rel="preload" as="image" href="../../images/señales.webp" fetchpriority="high">
+<link rel="preload" as="image" href="../../images/señales-hero.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="../../images/señales.webp" media="(min-width:769px)" fetchpriority="high">
 <meta property="og:title" content="Señalización Vial y PMT en Cartagena | Movial">
 <meta property="og:description" content="Cotice señalización vial, demarcación, estudios de tránsito y PMT para obras, parqueaderos, zonas industriales y proyectos en Cartagena de Indias.">
 <meta property="og:type" content="website">
@@ -27,7 +28,7 @@
 <meta name="twitter:image:alt" content="Señales de tránsito y dispositivos de señalización vial">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://movial.com.co/cobertura/cartagena/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://movial.com.co/"},{"@type":"ListItem","position":2,"name":"Cobertura","item":"https://movial.com.co/cobertura/"},{"@type":"ListItem","position":3,"name":"Cartagena","item":"https://movial.com.co/cobertura/cartagena/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://movial.com.co/cobertura/cartagena/#service","serviceType":["Señalización vial","Demarcación vial","Estudios de tránsito vehicular","Planes de manejo de tránsito"],"name":"Servicios viales en Cartagena","description":"Cotice señalización vial, demarcación, estudios de tránsito y PMT para obras, parqueaderos, zonas industriales y proyectos en Cartagena de Indias.","provider":{"@type":"LocalBusiness","@id":"https://movial.com.co/#organization","name":"Movial","legalName":"Movial Sva Sas Soluciones Viales y Arquitectura Sas","taxID":"901.941.976-9","telephone":"+573138595695"},"areaServed":[{"@type":"City","name":"Cartagena de Indias"}],"url":"https://movial.com.co/cobertura/cartagena/","mainEntityOfPage":"https://movial.com.co/cobertura/cartagena/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://movial.com.co/cobertura/cartagena/#faq","mainEntity":[{"@type":"Question","name":"¿Tienen sede en Cartagena?","acceptedAnswer":{"@type":"Answer","text":"Nuestra base está en Barranquilla. Nuestra cobertura comercial en Cartagena no implica sede, oficina ni personal permanente en la ciudad."}},{"@type":"Question","name":"¿Pueden cotizar demarcación para un parqueadero en Cartagena?","acceptedAnswer":{"@type":"Answer","text":"Sí. Envíe ubicación, medidas o planos, y fotos del sitio. Confirmamos alcance, material y disponibilidad en la cotización."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://movial.com.co/cobertura/cartagena/#faq","mainEntity":[{"@type":"Question","name":"¿Tienen sede en Cartagena?","acceptedAnswer":{"@type":"Answer","text":"Nuestra base está en Barranquilla. Nuestra cobertura comercial en Cartagena no implica sede, oficina ni personal permanente en la ciudad."}},{"@type":"Question","name":"¿Pueden cotizar demarcación para un parqueadero en Cartagena?","acceptedAnswer":{"@type":"Answer","text":"Sí. Envíe ubicación, medidas o planos, y fotos del sitio. Definimos alcance y material en la cotización."}}]}</script>
 <!-- Favicon e Icono para Google -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
@@ -35,10 +36,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="shortcut icon" href="/favicon.ico" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/barlow-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/baloo2-var.woff2" crossorigin>
 <link rel="stylesheet" href="../../css/estilos.css">
 <script src="../../js/sitio.js" defer></script>
 </head>
@@ -47,7 +47,7 @@
 <header>
   <div class="wrap nav">
     <a class="marca" href="../../">
-      <img src="../../images/logo-movial.webp" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
+      <img src="../../images/logo-movial.webp" srcset="../../images/logo-movial-200.webp 200w, ../../images/logo-movial.webp 300w" sizes="70px" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
       <span style="display:block"><b>MOVIAL</b><span>SOLUCIONES VIALES</span></span>
     </a>
     <button class="hamburguesa" id="abrirMenu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
@@ -71,7 +71,7 @@
 </header>
 <main id="contenido">
   <section class="hero" id="inicio">
-    <div class="hero-foto" aria-hidden="true" style="background-image:url('../../images/señales.webp')"></div>
+    <div class="hero-foto hero-foto--senales" aria-hidden="true"></div>
     <div class="hero-velo" aria-hidden="true"></div>
     <div class="wrap">
       <nav class="migas" aria-label="Ruta de navegación">
@@ -186,8 +186,8 @@
     <div class="wrap">
       <div class="intro">
         <h2>Cobertura y condiciones de atención</h2>
-        <p class="lead">Coordinamos la atención desde nuestra base en Barranquilla. Esta cobertura comercial no implica sedes, oficinas ni personal permanente en Cartagena.</p>
-        <p>Cartagena se coordina desde nuestra base en Barranquilla. La disponibilidad y los tiempos dependen del servicio y se confirman en la cotización. La disponibilidad, los tiempos y la logística dependen del servicio y se confirman en la cotización.</p>
+        <p class="lead">Prestamos los cuatro servicios en Cartagena y coordinamos la atención desde nuestra base en Barranquilla. Esta cobertura no implica sedes, oficinas ni personal permanente en Cartagena.</p>
+        <p>Cada proyecto se programa según el servicio y el sector de la ciudad. Los tiempos y la logística se definen en la cotización según el servicio y la ubicación.</p>
       </div>
       <div class="cta-bloque"><p>¿Tiene un proyecto en Cartagena?</p><a class="btn btn-amarillo" href="https://wa.me/573138595695?text=Hola%20Movial%2C%20quiero%20cotizar%20un%20proyecto%20en%20Cartagena.%20Ubicaci%C3%B3n%20y%20necesidad%3A" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div>
     </div>
@@ -206,7 +206,7 @@
         </details>
         <details>
           <summary>¿Pueden cotizar demarcación para un parqueadero en Cartagena?</summary>
-          <p>Sí. Envíe ubicación, medidas o planos, y fotos del sitio. Confirmamos alcance, material y disponibilidad en la cotización.</p>
+          <p>Sí. Envíe ubicación, medidas o planos, y fotos del sitio. Definimos alcance y material en la cotización.</p>
         </details>
       </div>
       <div class="nota-tecnica">

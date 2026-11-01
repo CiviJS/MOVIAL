@@ -120,6 +120,16 @@ for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...pagina
     check(`${rel}: FAQ visible igual al schema`, distintas.length === 0, distintas.map(q => q.name).join(' | '));
   }
   check(`${rel}: sin afirmaciones comerciales pendientes`, !/acompaña la radicación|personal propio|cuadrilla especializada|lista para radicar|Elaboramos y acompañamos/i.test(html));
+  const srcsetRotos = [];
+  for (const m of html.matchAll(/srcset="([^"]+)"/g)) {
+    for (const c of m[1].split(',')) {
+      const ref = c.trim().split(/\s+/)[0];
+      if (!fileExists('public/' + decodeURI(path.posix.join(dir, ref)))) srcsetRotos.push(ref);
+    }
+  }
+  check(`${rel}: srcset existe en disco`, srcsetRotos.length === 0, srcsetRotos.join(', '));
+  check(`${rel}: sin depender de Google Fonts`, !/fonts\.(googleapis|gstatic)\.com/.test(html));
+  check(`${rel}: carga sitio.js para la vista previa local`, html.includes('js/sitio.js'));
   const rotas = [];
   for (const m of html.matchAll(/(?:href|src)="([^"#?]+)[^"]*"/g)) {
     const ref = m[1];
@@ -149,6 +159,7 @@ for (const rel of paginasTerritorio) {
   check(`${rel}: CTA a WhatsApp`, html.includes('wa.me/573138595695'));
   check(`${rel}: aclara condiciones de cobertura`, html.includes('no implica sedes, oficinas ni personal permanente'));
   check(`${rel}: sin dirección en schema`, !html.includes('streetAddress'));
+  check(`${rel}: no condiciona los servicios confirmados`, !/la disponibilidad(,| se | y la logística)/i.test(html));
   check(`public/cobertura/index.html enlaza a ${rel}`, (read('public/cobertura/index.html') || '').includes(`href="${rel.split('/')[1]}/"`));
 }
 check('territorios: titles únicos', titulos.size === paginasTerritorio.length);

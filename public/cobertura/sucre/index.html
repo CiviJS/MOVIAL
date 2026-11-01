@@ -9,7 +9,8 @@
 <meta name="author" content="Movial">
 <meta name="theme-color" content="#16181A">
 <link rel="canonical" href="https://movial.com.co/cobertura/sucre/">
-<link rel="preload" as="image" href="../../images/señales.webp" fetchpriority="high">
+<link rel="preload" as="image" href="../../images/señales-hero.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="../../images/señales.webp" media="(min-width:769px)" fetchpriority="high">
 <meta property="og:title" content="Señalización Vial en Sincelejo y Sucre | Movial">
 <meta property="og:description" content="Señalización, demarcación, estudios de tránsito y PMT para proyectos en Sincelejo, Corozal, Tolú, Coveñas y otros municipios de Sucre, Colombia.">
 <meta property="og:type" content="website">
@@ -35,10 +36,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="shortcut icon" href="/favicon.ico" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/barlow-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/baloo2-var.woff2" crossorigin>
 <link rel="stylesheet" href="../../css/estilos.css">
 <script src="../../js/sitio.js" defer></script>
 </head>
@@ -47,7 +47,7 @@
 <header>
   <div class="wrap nav">
     <a class="marca" href="../../">
-      <img src="../../images/logo-movial.webp" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
+      <img src="../../images/logo-movial.webp" srcset="../../images/logo-movial-200.webp 200w, ../../images/logo-movial.webp 300w" sizes="70px" alt="Movial - Soluciones viales, señalización y demarcación en Barranquilla" width="300" height="192">
       <span style="display:block"><b>MOVIAL</b><span>SOLUCIONES VIALES</span></span>
     </a>
     <button class="hamburguesa" id="abrirMenu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
@@ -71,7 +71,7 @@
 </header>
 <main id="contenido">
   <section class="hero" id="inicio">
-    <div class="hero-foto" aria-hidden="true" style="background-image:url('../../images/señales.webp')"></div>
+    <div class="hero-foto hero-foto--senales" aria-hidden="true"></div>
     <div class="hero-velo" aria-hidden="true"></div>
     <div class="wrap">
       <nav class="migas" aria-label="Ruta de navegación">
@@ -186,8 +186,8 @@
     <div class="wrap">
       <div class="intro">
         <h2>Cobertura y condiciones de atención</h2>
-        <p class="lead">Coordinamos la atención desde nuestra base en Barranquilla. Esta cobertura comercial no implica sedes, oficinas ni personal permanente en Sucre.</p>
-        <p>La atención a la capital y a la zona costera puede planearse de forma distinta. Las condiciones se confirman en cada cotización. La disponibilidad, los tiempos y la logística dependen del servicio y se confirman en la cotización.</p>
+        <p class="lead">Prestamos los cuatro servicios en Sucre y coordinamos la atención desde nuestra base en Barranquilla. Esta cobertura no implica sedes, oficinas ni personal permanente en Sucre.</p>
+        <p>La atención a la capital y a la zona costera puede planearse de forma distinta. Las condiciones logísticas se definen en cada cotización. Los tiempos y la logística se definen en la cotización según el servicio y la ubicación.</p>
       </div>
       <div class="cta-bloque"><p>¿Tiene un proyecto en Sucre?</p><a class="btn btn-amarillo" href="https://wa.me/573138595695?text=Hola%20Movial%2C%20quiero%20cotizar%20un%20proyecto%20en%20Sucre.%20Ubicaci%C3%B3n%20y%20necesidad%3A" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div>
     </div>

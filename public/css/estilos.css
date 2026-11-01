@@ -1,3 +1,8 @@
+@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url("../fonts/baloo2-var.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/barlow-400.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/barlow-500.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/barlow-600.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/barlow-700.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 /* ============================================================
    DESIGN TOKENS - Movial SVA
    ============================================================ */
@@ -249,6 +254,15 @@ header{
    ============================================================ */
 .hero{position:relative;background:var(--asfalto);color:#fff;overflow:hidden}
 .hero-foto{position:absolute;inset:0;background-image:url("../images/hero-bg.webp");background-size:cover;background-position:center 62%;opacity:.62}
+/* Fondos del hero: versión ligera en móvil, bajo el velo oscuro */
+.hero-foto--senales{background-image:url("../images/señales.webp")}
+@media(max-width:768px){.hero-foto--senales{background-image:url("../images/señales-hero.webp")}}
+.hero-foto--estudios{background-image:url("../images/servicios-estudios.webp")}
+@media(max-width:768px){.hero-foto--estudios{background-image:url("../images/servicios-estudios-hero.webp")}}
+.hero-foto--reductores{background-image:url("../images/trabajos/4TrabajadoresPoniendoReductoresDeVelocidad.webp")}
+@media(max-width:768px){.hero-foto--reductores{background-image:url("../images/trabajos/4TrabajadoresPoniendoReductoresDeVelocidad-hero.webp")}}
+.hero-foto--demarcacion{background-image:url("../images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas.webp")}
+@media(max-width:768px){.hero-foto--demarcacion{background-image:url("../images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas-hero.webp")}}
 .hero-velo{position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,16,18,.94) 0%,rgba(14,16,18,.80) 44%,rgba(14,16,18,.30) 100%)}
 @media(max-width:768px){
   .hero-foto{background-image:url("../images/hero-bg-mobile.webp")}
@@ -813,6 +827,7 @@ footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px;align-ite
 footer h3{font-family:var(--display);color:#fff;font-size:1rem;margin:0 0 12px}
 footer a{color:#D6D6D4;text-decoration:none;transition:color .2s var(--ease-out)}
 footer a:hover{color:var(--amarillo)}
+footer .cols a{display:inline-block;min-height:24px}
 @media(max-width:760px){
   footer a{display:inline-block;padding:5px 0}
   footer p{margin-bottom:0}
@@ -1599,3 +1614,6 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
   html.js .seccion.visible{transform:none}
   .hero h1,.frase-marca,.hero .bajada,.hero-acciones,.placas{animation-duration:.5s}
 }
+
+/* El alto ya está fijado, así que omitir el pintado no altera el scroll ni las anclas */
+.trabajo-diptico{content-visibility:auto}

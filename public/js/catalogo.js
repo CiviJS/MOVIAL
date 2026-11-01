@@ -622,7 +622,7 @@ coincidencias = CATALOGO_INDICE.filter(function(it){
   var catPestDer = document.getElementById('catPestDer');
 
   function actualizarFlechas(){
-  if(!catPest || !catPestWrap) return;
+  if(!catPest || !catPestWrap || !catAbierto) return;
   var max = catPest.scrollWidth - catPest.clientWidth;
   var dcha = max - catPest.scrollLeft;
   var hay = max > 2;
@@ -639,7 +639,7 @@ coincidencias = CATALOGO_INDICE.filter(function(it){
   /* Si la pestaña activa queda fuera de la vista, la Traemos. Con scroll por
      getBoundingClientRect y no offsetLeft, que depende del offsetParent. */
   function verPestanaActiva(b){
-  if(!catPest || !b) return;
+  if(!catPest || !b || !catAbierto) return;
   var pr = catPest.getBoundingClientRect(), br = b.getBoundingClientRect();
   if(br.left < pr.left + PEST_HOLGA - 12){
   catPest.scrollBy({ left: br.left - pr.left - PEST_HOLGA + 12, behavior: 'smooth' });

@@ -1,3 +1,11 @@
+// Vista previa local por file://: sin servidor, una carpeta no resuelve a su index.html.
+// En http(s) no hace nada, para que los enlaces conserven su URL canónica.
+if(location.protocol === 'file:'){
+  Array.prototype.forEach.call(document.links, function(a){
+    if(a.protocol === 'file:' && a.pathname.slice(-1) === '/') a.pathname += 'index.html';
+  });
+}
+
 // Mobile menu
 var boton = document.getElementById('abrirMenu');
 var menu = document.getElementById('menu');
