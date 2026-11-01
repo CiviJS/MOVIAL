@@ -91,6 +91,94 @@ for (const s of servicios) {
 }
 
 // ---------------------------------------------------------------------------
+// 5b. Páginas públicas: SEO básico y rutas locales
+// ---------------------------------------------------------------------------
+const sitemapXml = read('public/sitemap.xml') || '';
+const territorios = ["atlantico","bolivar","cesar","cordoba","la-guajira","magdalena","sucre","cartagena","santa-marta"];
+const paginasTerritorio = territorios.map(t => `cobertura/${t}/index.html`);
+for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...paginasTerritorio]) {
+  const html = read('public/' + rel);
+  check(`existe public/${rel}`, html !== null);
+  if (!html) continue;
+  const dir = path.posix.dirname(rel);
+  const url = 'https://movial.com.co/' + (dir === '.' ? '' : dir + '/');
+  check(`${rel}: canonical correcto`, html.includes(`<link rel="canonical" href="${url}">`));
+  check(`${rel}: está en sitemap.xml`, sitemapXml.includes(`<loc>${url}</loc>`));
+  check(`${rel}: un solo h1`, (html.match(/<h1[\s>]/g) || []).length === 1);
+  check(`${rel}: tiene id="anio"`, html.includes('id="anio"'));
+  check(`${rel}: atributos data-label bien formados`, !/data-label="[^"]*</.test(html));
+  check(`${rel}: sin afirmar presencia nacional`, !/presencia nacional/i.test(html));
+  const bloques = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+  let jsonOk = bloques.length > 0;
+  for (const b of bloques) { try { JSON.parse(b[1]); } catch (e) { jsonOk = false; } }
+  check(`${rel}: JSON-LD válido`, jsonOk);
+  const faqSchema = bloques.map(b => JSON.parse(b[1])).find(j => j['@type'] === 'FAQPage');
+  if (faqSchema) {
+    const visibles = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>/g)]
+      .map(m => [m[1].trim(), m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()]);
+    const distintas = faqSchema.mainEntity.filter(q => !visibles.some(([p, r]) => p === q.name && r === q.acceptedAnswer.text.replace(/\s+/g, ' ').trim()));
+    check(`${rel}: FAQ visible igual al schema`, distintas.length === 0, distintas.map(q => q.name).join(' | '));
+  }
+  check(`${rel}: sin afirmaciones comerciales pendientes`, !/acompaña la radicación|personal propio|cuadrilla especializada|lista para radicar|Elaboramos y acompañamos/i.test(html));
+  const rotas = [];
+  for (const m of html.matchAll(/(?:href|src)="([^"#?]+)[^"]*"/g)) {
+    const ref = m[1];
+    if (/^(?:[a-z]+:|\/\/)/i.test(ref)) continue;
+    const abs = ref.startsWith('/') ? ref.slice(1) : path.posix.join(dir, ref);
+    const destino = abs === '.' || abs.endsWith('/') || ref.endsWith('/') ? path.posix.join(abs, 'index.html') : abs;
+    if (!fileExists('public/' + decodeURI(destino))) rotas.push(ref);
+  }
+  check(`${rel}: rutas locales existen`, rotas.length === 0, rotas.join(', '));
+}
+
+// ---------------------------------------------------------------------------
+// 5b2. Páginas territoriales: estructura comercial y URLs de Barranquilla intactas
+// ---------------------------------------------------------------------------
+const titulos = new Set(), descripciones = new Set(), h1s = new Set();
+for (const rel of paginasTerritorio) {
+  const html = read('public/' + rel) || '';
+  titulos.add((html.match(/<title>([^<]*)/) || [])[1]);
+  descripciones.add((html.match(/name="description" content="([^"]*)/) || [])[1]);
+  h1s.add((html.match(/<h1>([^<]*)/) || [])[1]);
+  for (const id of ['senalizacion', 'demarcacion', 'estudios', 'pmt', 'municipios', 'condiciones', 'preguntas']) {
+    check(`${rel}: sección #${id}`, html.includes(`id="${id}"`));
+  }
+  for (const s of ['senalizacion-vial', 'demarcacion-vial', 'estudios-transito-barranquilla', 'planes-manejo-transito']) {
+    check(`${rel}: enlaza a ${s}`, html.includes(`../../servicios/${s}/`));
+  }
+  check(`${rel}: CTA a WhatsApp`, html.includes('wa.me/573138595695'));
+  check(`${rel}: aclara condiciones de cobertura`, html.includes('no implica sedes, oficinas ni personal permanente'));
+  check(`${rel}: sin dirección en schema`, !html.includes('streetAddress'));
+  check(`public/cobertura/index.html enlaza a ${rel}`, (read('public/cobertura/index.html') || '').includes(`href="${rel.split('/')[1]}/"`));
+}
+check('territorios: titles únicos', titulos.size === paginasTerritorio.length);
+check('territorios: descriptions únicas', descripciones.size === paginasTerritorio.length);
+check('territorios: H1 únicos', h1s.size === paginasTerritorio.length);
+const barranquilla = {
+  'servicios/demarcacion-vial/index.html': 'Demarcación Vial en Barranquilla | Pintura y Tachas | Movial',
+  'servicios/estudios-transito-barranquilla/index.html': 'Estudios de Tránsito en Barranquilla | Aforos y Movilidad | Movial',
+  'servicios/planes-manejo-transito/index.html': 'Planes de Manejo de Tránsito y PESV en Barranquilla | Movial',
+  'servicios/senalizacion-vial/index.html': 'Señalización Vial en Barranquilla | Señales y Dispositivos | Movial'
+};
+for (const [rel, titulo] of Object.entries(barranquilla)) {
+  check(`${rel}: title de Barranquilla intacto`, (read('public/' + rel) || '').includes(`<title>${titulo}</title>`));
+}
+
+// ---------------------------------------------------------------------------
+// 5c. Cobertura comercial coherente
+// ---------------------------------------------------------------------------
+for (const rel of ['index.html', ...servicios]) {
+  const html = read('public/' + rel) || '';
+  for (const depto of ['Atlántico', 'Bolívar', 'Magdalena', 'Cesar', 'La Guajira', 'Sucre', 'Córdoba']) {
+    check(`${rel}: areaServed incluye ${depto}`, new RegExp(`"AdministrativeArea",\\s*"name":\\s*"${depto}"`).test(html));
+  }
+  check(`${rel}: aclara que la cobertura no implica sedes`, html.includes('no implica sedes, oficinas ni personal permanente'));
+}
+for (const rel of ['cobertura/index.html', ...paginasTerritorio]) {
+  check(`${rel}: sin afirmar que el DATT interviene`, !/DATT/.test(read('public/' + rel) || ''));
+}
+
+// ---------------------------------------------------------------------------
 // 6. catalogo.js: validar cada familia con sus campos esperados
 //    Estructura real:
 //      CATALOGO       (60 reglamentarias)   id, img, nombre, categoria, subtipo

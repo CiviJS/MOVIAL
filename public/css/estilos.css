@@ -381,6 +381,16 @@ header{
 .tabla-datos td{color:var(--concreto)}
 .tabla-datos tr:last-child th,.tabla-datos tr:last-child td{border-bottom:0}
 @media(max-width:640px){.tabla-datos{min-width:600px;font-size:.86rem}.tabla-datos th,.tabla-datos td{padding:12px 14px}}
+@media(max-width:640px){
+  .tabla-bloques{min-width:0;display:block}
+  .tabla-bloques caption{display:block}
+  .tabla-bloques thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .tabla-bloques tbody,.tabla-bloques tr,.tabla-bloques th,.tabla-bloques td{display:block}
+  .tabla-bloques tr{padding:12px 14px;border-top:1px solid var(--linea)}
+  .tabla-bloques tbody th,.tabla-bloques tbody td{padding:3px 0;border:0;white-space:normal;overflow-wrap:anywhere}
+  .tabla-bloques tbody th{font-weight:700}
+  .tabla-bloques td[data-label]::before{content:attr(data-label) ": ";font-weight:600}
+}
 
 /* ============================================================
    FAQ

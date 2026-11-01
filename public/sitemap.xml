@@ -30,4 +30,44 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/santa-marta/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/atlantico/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/bolivar/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/cesar/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/cordoba/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/la-guajira/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/magdalena/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/sucre/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/cartagena/</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
 </urlset>
