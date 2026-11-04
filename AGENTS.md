@@ -10,6 +10,7 @@ Static marketing site for **Movial** (road safety / signaling, Barranquilla, Col
 - `public/js/catalogo.js` — `CATALOGO` array (signal data) + catalog/cotización logic; signal images under `public/SEÑALES/<categoria>/`
 - `public/servicios/<slug>/index.html` — 4 service sub-pages: `demarcacion-vial`, `estudios-transito-barranquilla`, `planes-manejo-transito`, `senalizacion-vial`
 - `public/images/` — `.webp` images, lazy-loaded
+- `public/css/estilos.min.css`, `public/js/sitio.min.js`, `public/js/catalogo.min.js` are generated and are what pages load. Never edit them: after changing the originals, run `node scripts/minificar.js` (uses `npx esbuild`, no local dependency). `tests/validate.js` fails if they are stale.
 
 ## Verification / deploy
 - No build step. Verify by opening `public/index.html` in a browser (desktop + mobile).

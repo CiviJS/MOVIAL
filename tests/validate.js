@@ -106,6 +106,7 @@ for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...pagina
   check(`${rel}: está en sitemap.xml`, sitemapXml.includes(`<loc>${url}</loc>`));
   check(`${rel}: un solo h1`, (html.match(/<h1[\s>]/g) || []).length === 1);
   check(`${rel}: tiene id="anio"`, html.includes('id="anio"'));
+  check(`${rel}: sin afirmar fabricación o venta propia`, !/fabric|fábrica|producimos|comprar señales|venta e instalación/i.test(html));
   const navegacion = (html.match(/<nav class="menu"[\s\S]*?<\/nav>/) || [''])[0];
   check(`${rel}: Cobertura aparece una vez en el menú`, (navegacion.match(/>Cobertura<\/a>/g) || []).length === 1);
   check(`${rel}: atributos data-label bien formados`, !/data-label="[^"]*</.test(html));
@@ -131,7 +132,9 @@ for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...pagina
   }
   check(`${rel}: srcset existe en disco`, srcsetRotos.length === 0, srcsetRotos.join(', '));
   check(`${rel}: sin depender de Google Fonts`, !/fonts\.(googleapis|gstatic)\.com/.test(html));
-  check(`${rel}: carga sitio.js para la vista previa local`, html.includes('js/sitio.js'));
+  check(`${rel}: carga sitio.min.js para la vista previa local`, html.includes('js/sitio.min.js'));
+  check(`${rel}: carga estilos.min.css`, html.includes('css/estilos.min.css'));
+  check(`${rel}: sin precargar fuentes`, !html.includes('as="font"'));
   const rotas = [];
   for (const m of html.matchAll(/(?:href|src)="([^"#?]+)[^"]*"/g)) {
     const ref = m[1];
@@ -171,11 +174,23 @@ const barranquilla = {
   'servicios/demarcacion-vial/index.html': 'Demarcación Vial en Barranquilla | Pintura y Tachas | Movial',
   'servicios/estudios-transito-barranquilla/index.html': 'Estudios de Tránsito en Barranquilla | Aforos y Movilidad | Movial',
   'servicios/planes-manejo-transito/index.html': 'Planes de Manejo de Tránsito y PESV en Barranquilla | Movial',
-  'servicios/senalizacion-vial/index.html': 'Señalización Vial en Barranquilla | Señales y Dispositivos | Movial'
+  'servicios/senalizacion-vial/index.html': 'Señalización Vial para Proyectos en Barranquilla | Movial'
 };
 for (const [rel, titulo] of Object.entries(barranquilla)) {
   check(`${rel}: title de Barranquilla intacto`, (read('public/' + rel) || '').includes(`<title>${titulo}</title>`));
 }
+
+// ---------------------------------------------------------------------------
+// 5b3. Archivos .min al día y regla del hero en orden
+// ---------------------------------------------------------------------------
+for (const rel of ['public/css/estilos.css', 'public/js/sitio.js', 'public/js/catalogo.js']) {
+  const original = (read(rel) || '').replace(/\r\n/g, '\n');
+  const min = read(rel.replace(/\.(css|js)$/, '.min.$1')) || '';
+  const hash = require('crypto').createHash('sha1').update(original).digest('hex');
+  check(`${rel}: .min actualizado (node scripts/minificar.js)`, min.includes('sha1:' + hash));
+}
+const cssFuente = read('public/css/estilos.css') || '';
+check('estilos.css: fondo móvil genérico antes de los fondos por página', cssFuente.indexOf('hero-bg-mobile.webp') > -1 && cssFuente.indexOf('hero-bg-mobile.webp') < cssFuente.indexOf('.hero-foto--senales{'));
 
 // ---------------------------------------------------------------------------
 // 5c. Cobertura comercial coherente

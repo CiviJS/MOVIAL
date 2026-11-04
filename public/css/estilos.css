@@ -254,6 +254,9 @@ header{
    ============================================================ */
 .hero{position:relative;background:var(--asfalto);color:#fff;overflow:hidden}
 .hero-foto{position:absolute;inset:0;background-image:url("../images/hero-bg.webp");background-size:cover;background-position:center 62%;opacity:.62}
+@media(max-width:768px){
+  .hero-foto{background-image:url("../images/hero-bg-mobile.webp")}
+}
 /* Fondos del hero: versión ligera en móvil, bajo el velo oscuro */
 .hero-foto--senales{background-image:url("../images/señales.webp")}
 @media(max-width:768px){.hero-foto--senales{background-image:url("../images/señales-hero.webp")}}
@@ -264,9 +267,6 @@ header{
 .hero-foto--demarcacion{background-image:url("../images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas.webp")}
 @media(max-width:768px){.hero-foto--demarcacion{background-image:url("../images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas-hero.webp")}}
 .hero-velo{position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,16,18,.94) 0%,rgba(14,16,18,.80) 44%,rgba(14,16,18,.30) 100%)}
-@media(max-width:768px){
-  .hero-foto{background-image:url("../images/hero-bg-mobile.webp")}
-}
 /* Soft side-to-side pan on phones — panoramic shot would otherwise feel cropped */
 @media(max-width:768px) and (prefers-reduced-motion:no-preference){
   .hero-foto{
