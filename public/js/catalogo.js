@@ -1153,7 +1153,7 @@ var SERVICIOS = {
   pesv: {
     etiqueta: 'Plan estratégico de seguridad vial',
     titulo: 'PESV · Resolución 40595 de 2022',
-    pagina: 'servicios/planes-manejo-transito/index.html#pesv',
+    pagina: 'servicios/planes-manejo-transito/#pesv',
     wa: 'Hola Movial, necesito asesoría para implementar el PESV (Resolución 40595 de 2022).',
     descripcion: 'El Plan Estratégico de Seguridad Vial (PESV) es un instrumento de planificación que contiene las acciones, mecanismos y estrategias orientadas a prevenir y disminuir la siniestralidad vial en el entorno corporativo. La Resolución 40595 de 2022 del Ministerio de Transporte adoptó la metodología actual para su diseño, implementación y verificación basada en el ciclo PHVA (Planear, Hacer, Verificar, Actuar).',
     puntos: [
@@ -1165,7 +1165,7 @@ var SERVICIOS = {
   pmt: {
     etiqueta: 'Movilidad y obra vial',
     titulo: 'Planes de Manejo de Tránsito',
-    pagina: 'servicios/planes-manejo-transito/index.html',
+    pagina: 'servicios/planes-manejo-transito/',
     wa: 'Hola Movial, necesito un Plan de Manejo de Tránsito (PMT).',
     descripcion: 'Un Plan de Manejo de Tránsito (PMT) es una herramienta técnica y de gestión de la movilidad que define las estrategias, desvíos y alternativas para mitigar el impacto generado por la ejecución de obras viales, civiles o la realización de eventos especiales en las vías. Su objetivo fundamental es garantizar la seguridad vial de los peatones, ciclistas, trabajadores y conductores de la zona.',
     puntos: [
@@ -1177,7 +1177,7 @@ var SERVICIOS = {
   estudios: {
     etiqueta: 'Análisis y modelación',
     titulo: 'Estudios de Tránsito',
-    pagina: 'servicios/estudios-transito-barranquilla/index.html',
+    pagina: 'servicios/estudios-transito-barranquilla/',
     wa: 'Hola Movial, necesito un estudio de tránsito.',
     descripcion: 'Un Estudio de Tránsito es un análisis técnico y predictivo que evalúa el comportamiento del flujo vehicular y peatonal en una red vial existente o futura. Se utiliza principalmente para medir el impacto en la movilidad provocado por el desarrollo de grandes proyectos urbanísticos (centros comerciales, complejos residenciales) o nuevas infraestructuras de transporte.',
     puntos: [
@@ -1189,7 +1189,7 @@ var SERVICIOS = {
   inventarios: {
     etiqueta: 'Levantamiento de información',
     titulo: 'Inventarios Georreferenciados',
-    pagina: 'servicios/estudios-transito-barranquilla/index.html#inventarios',
+    pagina: 'servicios/estudios-transito-barranquilla/#inventarios',
     wa: 'Hola Movial, necesito un inventario vial georreferenciado.',
     descripcion: 'Un Inventario Georreferenciado en el sector vial es una base de datos digitalizada que registra la localización geográfica exacta (mediante coordenadas cartográficas o GPS) y las características físicas de toda la infraestructura vial disponible. En Colombia, los datos recopilados alimentan plataformas nacionales como el SINC (Sistema Integral Nacional de Información de Carreteras) administrado por el Ministerio de Transporte.',
     puntos: [
@@ -1216,7 +1216,8 @@ function abrirServicio(id){
       s.wa || 'Hola Movial, quiero asesoría sobre un servicio.'
     );
   }
-  if(msPagina) msPagina.href = s.pagina || 'index.html';
+  /* En la vista previa local (file://) una carpeta no abre su index.html */
+  if(msPagina) msPagina.href = (s.pagina || './').replace(/\/(#|$)/, location.protocol === 'file:' ? '/index.html$1' : '/$1');
 
   msPuntos.textContent = '';
   s.puntos.forEach(function(texto){

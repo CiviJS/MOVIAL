@@ -106,6 +106,7 @@ for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...pagina
   check(`${rel}: está en sitemap.xml`, sitemapXml.includes(`<loc>${url}</loc>`));
   check(`${rel}: un solo h1`, (html.match(/<h1[\s>]/g) || []).length === 1);
   check(`${rel}: tiene id="anio"`, html.includes('id="anio"'));
+  check(`${rel}: enlaces internos sin index.html`, !/href="(?!https?:)[^"]*index\.html/.test(html));
   check(`${rel}: sin afirmar fabricación o venta propia`, !/fabric|fábrica|producimos|comprar señales|venta e instalación/i.test(html));
   const navegacion = (html.match(/<nav class="menu"[\s\S]*?<\/nav>/) || [''])[0];
   check(`${rel}: Cobertura aparece una vez en el menú`, (navegacion.match(/>Cobertura<\/a>/g) || []).length === 1);
