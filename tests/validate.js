@@ -85,7 +85,8 @@ const servicios = [
   'servicios/demarcacion-vial/index.html',
   'servicios/estudios-transito-barranquilla/index.html',
   'servicios/planes-manejo-transito/index.html',
-  'servicios/senalizacion-vial/index.html'
+  'servicios/senalizacion-vial/index.html',
+  'servicios/pesv-barranquilla/index.html'
 ];
 for (const s of servicios) {
   check(`existe public/${s}`, fileExists('public/' + s));

@@ -1149,7 +1149,7 @@ var SERVICIOS = {
   pesv: {
     etiqueta: 'Plan estratégico de seguridad vial',
     titulo: 'PESV · Resolución 40595 de 2022',
-    pagina: 'servicios/planes-manejo-transito/#pesv',
+    pagina: 'servicios/pesv-barranquilla/',
     wa: 'Hola Movial, necesito asesoría para implementar el PESV (Resolución 40595 de 2022).',
     descripcion: 'El Plan Estratégico de Seguridad Vial (PESV) es un instrumento de planificación que contiene las acciones, mecanismos y estrategias orientadas a prevenir y disminuir la siniestralidad vial en el entorno corporativo. La Resolución 40595 de 2022 del Ministerio de Transporte adoptó la metodología actual para su diseño, implementación y verificación basada en el ciclo PHVA (Planear, Hacer, Verificar, Actuar).',
     puntos: [
