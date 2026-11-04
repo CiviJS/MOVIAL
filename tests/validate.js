@@ -45,6 +45,7 @@ check('existe wrangler.json', fileExists('wrangler.json'));
 
 const indexHtml = read('public/index.html');
 const catalogoJs = read('public/js/catalogo.js');
+check('catalogo.js: trato de usted, sin tuteo', !/\b(tu cotización|has agregado|Elige los|necesites|asesorarte|requieres)\b/i.test(catalogoJs || ''));
 const sitioJs = read('public/js/sitio.js');
 
 // ---------------------------------------------------------------------------
@@ -106,6 +107,7 @@ for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...pagina
   check(`${rel}: está en sitemap.xml`, sitemapXml.includes(`<loc>${url}</loc>`));
   check(`${rel}: un solo h1`, (html.match(/<h1[\s>]/g) || []).length === 1);
   check(`${rel}: tiene id="anio"`, html.includes('id="anio"'));
+  check(`${rel}: trato de usted, sin tuteo`, !/\b(tu cotización|tu solicitud|tu proyecto|tu vía|necesitas|Elige |Escríbenos|Cuéntanos|puedes |te cotizamos|has agregado|Ábrelo|asesorarte|requieres)\b/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '')));
   check(`${rel}: enlaces internos sin index.html`, !/href="(?!https?:)[^"]*index\.html/.test(html));
   check(`${rel}: sin afirmar fabricación o venta propia`, !/fabric|fábrica|producimos|comprar señales|venta e instalación/i.test(html));
   const navegacion = (html.match(/<nav class="menu"[\s\S]*?<\/nav>/) || [''])[0];

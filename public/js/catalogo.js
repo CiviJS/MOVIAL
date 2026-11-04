@@ -708,7 +708,7 @@ buscar.addEventListener('input', filtrar);
 /* ---------- Modal de producto ---------- */
 /* El placeholder del textarea se cambia según se pida asesoría: si el cliente
    no conoce las especificaciones, lo que aporta es la ubicación, no el material. */
-var MP_PH_DETALLES = 'Ej: Tramo de la vía, estado del pavimento, si requieres aplicación/instalación, o cualquier duda para asesorarte...';
+var MP_PH_DETALLES = 'Ej: Tramo de la vía, estado del pavimento, si requiere aplicación o instalación, o cualquier duda para asesorarle...';
 var MP_PH_ASESORIA = 'Ej: ¿Dónde es la vía? Un asesor confirma medidas, pintura y material, y le cotiza sin compromiso.';
 
 function abrirProducto(id){
@@ -926,7 +926,7 @@ function textoReferencias(){
    queda en la sección de cotización, que sí tiene sitio y etiqueta. */
 function resumenBarra(){
   var n = numeroCarrito();
-  return n + ' ' + plural(n, 'ítem', 'ítems') + ' en tu cotización';
+  return n + ' ' + plural(n, 'ítem', 'ítems') + ' en su cotización';
 }
 /* En los contadores compactos (badge, header) no cabe "250 m · 8 unid": si hay
    unidades se muestra el número de referencias, que sí es comparable. */
@@ -1026,7 +1026,7 @@ function pintarCarrito(){
   cotCab.classList.toggle('lleno', hay);
   cotCabSub.textContent = hay
     ? textoReferencias() + ' · ' + resumen
-    : 'Aún no has agregado productos';
+    : 'Aún no ha agregado productos';
   cotCabAccion.textContent = cotCab.getAttribute('aria-expanded') === 'true' ? 'Ocultar' : (hay ? 'Ver detalle' : 'Abrir');
   navCotCount.textContent = n;
   navCot.classList.toggle('lleno', hay);
@@ -1039,8 +1039,8 @@ function pintarCarrito(){
 
   if(!carrito.length){
     lista.innerHTML = '<div class="drawer-vacio">' + ICO_CARRITO
-      + '<p>Aún no has agregado productos.</p>'
-      + '<p style="margin-bottom:0">Elige los que necesites y envía tu cotización por WhatsApp.</p></div>';
+      + '<p>Aún no ha agregado productos.</p>'
+      + '<p style="margin-bottom:0">Elija los que necesite y envíe su cotización por WhatsApp.</p></div>';
     cotLista.innerHTML = '';
     marcarTarjetas();
     return;
