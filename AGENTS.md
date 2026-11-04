@@ -11,6 +11,7 @@ Static marketing site for **Movial** (road safety / signaling, Barranquilla, Col
 - `public/servicios/<slug>/index.html` — 4 service sub-pages: `demarcacion-vial`, `estudios-transito-barranquilla`, `planes-manejo-transito`, `senalizacion-vial`
 - `public/images/` — `.webp` images, lazy-loaded
 - `public/css/estilos.min.css`, `public/js/sitio.min.js`, `public/js/catalogo.min.js` are generated and are what pages load. Never edit them: after changing the originals, run `node scripts/minificar.js` (uses `npx esbuild`, no local dependency). `tests/validate.js` fails if they are stale.
+- `public/sitemap.xml` is generated (pages + images, `lastmod` from git). Never edit it by hand: after adding/removing a page or changing images, run `node scripts/generar-sitemap.js` (no dependencies). Ideally run it after committing the page changes so `lastmod` takes the commit date. It is the only sitemap; `robots.txt` points to it. `tests/validate.js` fails if it is stale.
 
 ## Verification / deploy
 - No build step. Verify by opening `public/index.html` in a browser (desktop + mobile).

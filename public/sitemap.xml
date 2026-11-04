@@ -1,77 +1,1322 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://movial.com.co/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-03</lastmod>
+    <image:image>
+      <image:loc>https://movial.com.co/images/hero-bg.webp</image:loc>
+      <image:title>Soluciones viales y señalización en Barranquilla</image:title>
+      <image:caption>Imagen principal de la página: Soluciones viales y señalización en Barranquilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/logo-movial.webp</image:loc>
+      <image:title>Movial - Soluciones viales, señalización y demarcación en Barranquilla</image:title>
+      <image:caption>Movial - Soluciones viales, señalización y demarcación en Barranquilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-1.webp</image:loc>
+      <image:title>Carretera demarcada de noche</image:title>
+      <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-2.webp</image:loc>
+      <image:title>Carretera con señalización horizontal de noche</image:title>
+      <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/estoperoles-en-instalacion.webp</image:loc>
+      <image:title>Estoperoles plásticos siendo instalados en la vía</image:title>
+      <image:caption>Estoperoles reflectivos colocados y puestos en servicio en vía principal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-2.webp</image:loc>
+      <image:title>Estoperoles instalados en la vía</image:title>
+      <image:caption>Dispositivos de seguridad vial instalados en la calzada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/calle-con-reductores-velocidad.webp</image:loc>
+      <image:title>Vía con reductores de velocidad instalados vistos desde la distancia</image:title>
+      <image:caption>Dispositivos de seguridad vial instalados en la calzada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/trabajador-instalando-senal.webp</image:loc>
+      <image:title>Trabajador instalando señal de tránsito en vía pública</image:title>
+      <image:caption>Señales de tránsito instaladas por el personal de campo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/tres-trabajadores-instalando-senal.webp</image:loc>
+      <image:title>Tres trabajadores instalando señal de tránsito en vía pública</image:title>
+      <image:caption>Señales de tránsito instaladas por el personal de campo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/cuadrilla-iniciando-reductores.webp</image:loc>
+      <image:title>Cuatro trabajadores iniciando la instalación de reductores de velocidad</image:title>
+      <image:caption>Cuadrilla en obra durante la instalación de reductores de velocidad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/trabajador-colocando-senal.webp</image:loc>
+      <image:title>Trabajador colocando una señal de tránsito</image:title>
+      <image:caption>Señal de tránsito instalada y generador de apoyo para la cuadrilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/trabajador-cargando-generador.webp</image:loc>
+      <image:title>Trabajador cargando el generador de energía</image:title>
+      <image:caption>Señal de tránsito instalada y generador de apoyo para la cuadrilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-2-en-proceso.webp</image:loc>
+      <image:title>Andén para rampa de acceso en proceso de adecuación</image:title>
+      <image:caption>Adecuación y preparación de andenes para rampas de acceso</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-acceso-terminado.webp</image:loc>
+      <image:title>Andén para rampa de acceso terminado</image:title>
+      <image:caption>Adecuación y preparación de andenes para rampas de acceso</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/andenes-rampas-1-y-2-terminados.webp</image:loc>
+      <image:title>Andenes de acceso 1 y 2 terminados</image:title>
+      <image:caption>Andenes de acceso 1 y 2 terminados en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-1-terminado.webp</image:loc>
+      <image:title>Andén de la rampa de acceso 1 terminado</image:title>
+      <image:caption>Andenes de acceso 1 y 2 terminados en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/rampa-acceso-1-terminada.webp</image:loc>
+      <image:title>Rampa de acceso 1 terminada en obra</image:title>
+      <image:caption>Rampa de acceso 1 terminada en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/rampa-acceso-2-terminada.webp</image:loc>
+      <image:title>Rampa de acceso 2 terminada en obra</image:title>
+      <image:caption>Rampa de acceso 1 terminada en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/senales-transito.webp</image:loc>
+      <image:title>Señales de tránsito preventivas, reglamentarias e informativas</image:title>
+      <image:caption>Señales de tránsito preventivas, reglamentarias e informativas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/logo-movial-grande.webp</image:loc>
+      <image:title>Movial Soluciones Viales y Arquitectura</image:title>
+      <image:caption>Movial Soluciones Viales y Arquitectura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/AlturaMaximaPermitida.webp</image:loc>
+      <image:title>Altura máxima permitida</image:title>
+      <image:caption>Señal reglamentaria: Altura máxima permitida</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/AnchoMaximoPermitido.webp</image:loc>
+      <image:title>Ancho máximo permitido</image:title>
+      <image:caption>Señal reglamentaria: Ancho máximo permitido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/CarrilExclusivo.webp</image:loc>
+      <image:title>Carril exclusivo</image:title>
+      <image:caption>Señal reglamentaria: Carril exclusivo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/CirculacionEnAmbosSentidos.webp</image:loc>
+      <image:title>Circulación en ambos sentidos</image:title>
+      <image:caption>Señal reglamentaria: Circulación en ambos sentidos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/CirculacionConLucesBajas.webp</image:loc>
+      <image:title>Circulación con luces bajas</image:title>
+      <image:caption>Señal reglamentaria: Circulación con luces bajas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/CirculacionEnTresCarriles(DosEnContraflujo).webp</image:loc>
+      <image:title>Circulación en tres carriles (dos en contraflujo)</image:title>
+      <image:caption>Señal reglamentaria: Circulación en tres carriles (dos en contraflujo)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/CirculacionEnTresCarriles(unoEnContraFlujo).webp</image:loc>
+      <image:title>Circulación en tres carriles (uno en contraflujo)</image:title>
+      <image:caption>Señal reglamentaria: Circulación en tres carriles (uno en contraflujo)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ConservarEspaciamiento.webp</image:loc>
+      <image:title>Conservar espaciamiento</image:title>
+      <image:caption>Señal reglamentaria: Conservar espaciamiento</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/DireccionObligadaOsigaDeFrente.webp</image:loc>
+      <image:title>Dirección obligatoria o siga de frente</image:title>
+      <image:caption>Señal reglamentaria: Dirección obligatoria o siga de frente</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/DistanciaLateralDeSeguridad.webp</image:loc>
+      <image:title>Distancia lateral de seguridad</image:title>
+      <image:caption>Señal reglamentaria: Distancia lateral de seguridad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/FinProhibicion.webp</image:loc>
+      <image:title>Fin de prohibición</image:title>
+      <image:caption>Señal reglamentaria: Fin de prohibición</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/GiroAlaDerechaSolamente.webp</image:loc>
+      <image:title>Giro a la derecha solamente</image:title>
+      <image:caption>Señal reglamentaria: Giro a la derecha solamente</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/GiroAlaIzquierdaSolamente.webp</image:loc>
+      <image:title>Giro a la izquierda solamente</image:title>
+      <image:caption>Señal reglamentaria: Giro a la izquierda solamente</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/GiroEnUsolamenent.webp</image:loc>
+      <image:title>Giro en U solamente</image:title>
+      <image:caption>Señal reglamentaria: Giro en U solamente</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/IndicacionDeSeparadorDeTransitoAlaDerecha.webp</image:loc>
+      <image:title>Indicación de separador de tránsito a la derecha</image:title>
+      <image:caption>Señal reglamentaria: Indicación de separador de tránsito a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/IndicacionDeSeparadorDeTransitoAlaIzquierda.webp</image:loc>
+      <image:title>Indicación de separador de tránsito a la izquierda</image:title>
+      <image:caption>Señal reglamentaria: Indicación de separador de tránsito a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/LongitudMaximaPermitida.webp</image:loc>
+      <image:title>Longitud máxima permitida</image:title>
+      <image:caption>Señal reglamentaria: Longitud máxima permitida</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/NoAdelantar.webp</image:loc>
+      <image:title>No adelantar</image:title>
+      <image:caption>Señal reglamentaria: No adelantar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/NoBloquearInterseccion.webp</image:loc>
+      <image:title>No bloquear intersección</image:title>
+      <image:caption>Señal reglamentaria: No bloquear intersección</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/PeatonesAlaIzquierda.webp</image:loc>
+      <image:title>Peatones a la izquierda</image:title>
+      <image:caption>Señal reglamentaria: Peatones a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/PesoMaximoBrutoPermitido.webp</image:loc>
+      <image:title>Peso máximo bruto permitido</image:title>
+      <image:caption>Señal reglamentaria: Peso máximo bruto permitido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/PrioridadAlSentidoContrario.webp</image:loc>
+      <image:title>Prioridad al sentido contrario</image:title>
+      <image:caption>Señal reglamentaria: Prioridad al sentido contrario</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeBicilectasYmotociclos.webp</image:loc>
+      <image:title>Prohibida circulación de bicicletas y motociclos</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de bicicletas y motociclos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeBuses.webp</image:loc>
+      <image:title>Prohibida circulación de buses</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de buses</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeCabalgaduras.webp</image:loc>
+      <image:title>Prohibida circulación de cabalgaduras</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de cabalgaduras</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeCarrosDeManos.webp</image:loc>
+      <image:title>Prohibida circulación de carros de manos</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de carros de manos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeMotocarros.webp</image:loc>
+      <image:title>Prohibida circulación de motocarros</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de motocarros</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeMotocicletas.webp</image:loc>
+      <image:title>Prohibida circulación de motocicletas</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de motocicletas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDePeatones.webp</image:loc>
+      <image:title>Prohibida circulación de peatones</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de peatones</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeVehiculosAutomotores.webp</image:loc>
+      <image:title>Prohibida circulación de vehículos automotores</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de vehículos automotores</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeVehiculosConEjeAdicional.webp</image:loc>
+      <image:title>Prohibida circulación de vehículos con eje adicional</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de vehículos con eje adicional</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeVehiculosDeCarga.webp</image:loc>
+      <image:title>Prohibida circulación de vehículos de carga</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de vehículos de carga</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeVehiculosDestinadosAlTransporteDeMercanciasPeligrosas.webp</image:loc>
+      <image:title>Prohibida circulación de vehículos con mercancías peligrosas</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de vehículos con mercancías peligrosas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidaCirculacionDeVehiculosdeTraccionAnimal.webp</image:loc>
+      <image:title>Prohibida circulación de vehículos de tracción animal</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de vehículos de tracción animal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoCambioDeCalzadaDerechaAizquierda.webp</image:loc>
+      <image:title>Prohibido cambio de calzada de derecha a izquierda</image:title>
+      <image:caption>Señal reglamentaria: Prohibido cambio de calzada de derecha a izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoCambioDeCalzadaIzquierdaAderecha.webp</image:loc>
+      <image:title>Prohibido cambio de calzada de izquierda a derecha</image:title>
+      <image:caption>Señal reglamentaria: Prohibido cambio de calzada de izquierda a derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoCirculacionDeCuatrimotos.webp</image:loc>
+      <image:title>Prohibida circulación de cuatrimotos</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de cuatrimotos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoCirculacionDeMaquinariaAgricola.webp</image:loc>
+      <image:title>Prohibida circulación de maquinaria agrícola</image:title>
+      <image:caption>Señal reglamentaria: Prohibida circulación de maquinaria agrícola</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoElascensoYdescensoDePasajeros.webp</image:loc>
+      <image:title>Prohibido el ascenso y descenso de pasajeros</image:title>
+      <image:caption>Señal reglamentaria: Prohibido el ascenso y descenso de pasajeros</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoelCargueYdescargue.webp</image:loc>
+      <image:title>Prohibido el cargue y descargue</image:title>
+      <image:caption>Señal reglamentaria: Prohibido el cargue y descargue</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoGirarAlaDerecha.webp</image:loc>
+      <image:title>Prohibido girar a la derecha</image:title>
+      <image:caption>Señal reglamentaria: Prohibido girar a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/prohibidoGirarAlaDerechaConLuzRoja.webp</image:loc>
+      <image:title>Prohibido girar a la derecha con luz roja</image:title>
+      <image:caption>Señal reglamentaria: Prohibido girar a la derecha con luz roja</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoGirarAlaIzquierda.webp</image:loc>
+      <image:title>Prohibido girar a la izquierda</image:title>
+      <image:caption>Señal reglamentaria: Prohibido girar a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoGirarEnU.webp</image:loc>
+      <image:title>Prohibido girar en U</image:title>
+      <image:caption>Señal reglamentaria: Prohibido girar en U</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoParquear.webp</image:loc>
+      <image:title>Prohibido parquear</image:title>
+      <image:caption>Señal reglamentaria: Prohibido parquear</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoParquearOdetenerse.webp</image:loc>
+      <image:title>Prohibido parquear o detenerse</image:title>
+      <image:caption>Señal reglamentaria: Prohibido parquear o detenerse</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ProhibidoPitar.webp</image:loc>
+      <image:title>Prohibido pitar</image:title>
+      <image:caption>Señal reglamentaria: Prohibido pitar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/PropiedadPeatonal.webp</image:loc>
+      <image:title>Propiedad peatonal</image:title>
+      <image:caption>Señal reglamentaria: Propiedad peatonal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/Reten.webp</image:loc>
+      <image:title>Retén</image:title>
+      <image:caption>Señal reglamentaria: Retén</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/SentidoUnicoDeCirculacion.webp</image:loc>
+      <image:title>Sentido único de circulación</image:title>
+      <image:caption>Señal reglamentaria: Sentido único de circulación</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/Se%C3%B1alDeCedaElPaso.webp</image:loc>
+      <image:title>Ceda el paso</image:title>
+      <image:caption>Señal reglamentaria: Ceda el paso</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/Se%C3%B1alDeNoPase.webp</image:loc>
+      <image:title>No pase</image:title>
+      <image:caption>Señal reglamentaria: No pase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/Se%C3%B1alDePare.webp</image:loc>
+      <image:title>Pare</image:title>
+      <image:caption>Señal reglamentaria: Pare</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/VehiculosPesadosAlaDerecha.webp</image:loc>
+      <image:title>Vehículos pesados a la derecha</image:title>
+      <image:caption>Señal reglamentaria: Vehículos pesados a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/VelocidadMaximaPermitida.webp</image:loc>
+      <image:title>Velocidad máxima permitida</image:title>
+      <image:caption>Señal reglamentaria: Velocidad máxima permitida</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/VelocidadMaximaPermitidaSalida.webp</image:loc>
+      <image:title>Velocidad máxima permitida (salida)</image:title>
+      <image:caption>Señal reglamentaria: Velocidad máxima permitida (salida)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/VelocidadMinimaPermitida.webp</image:loc>
+      <image:title>Velocidad mínima permitida</image:title>
+      <image:caption>Señal reglamentaria: Velocidad mínima permitida</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ZonaDeCargueYdescargue.webp</image:loc>
+      <image:title>Zona de cargue y descargue</image:title>
+      <image:caption>Señal reglamentaria: Zona de cargue y descargue</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ZonaDeEstacionamientoDeTaxi.webp</image:loc>
+      <image:title>Zona de estacionamiento de taxi</image:title>
+      <image:caption>Señal reglamentaria: Zona de estacionamiento de taxi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesReglamentarias/ZonaExclusivaDeParadero.webp</image:loc>
+      <image:title>Zona exclusiva de paradero</image:title>
+      <image:caption>Señal reglamentaria: Zona exclusiva de paradero</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/AlturaLibre.webp</image:loc>
+      <image:title>Altura libre</image:title>
+      <image:caption>Señal preventiva: Altura libre</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/AnchoLibre.webp</image:loc>
+      <image:title>Ancho libre</image:title>
+      <image:caption>Señal preventiva: Ancho libre</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/Barrera.webp</image:loc>
+      <image:title>Barrera</image:title>
+      <image:caption>Señal preventiva: Barrera</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/BifurcacionALaDerecha.webp</image:loc>
+      <image:title>Bifurcación a la derecha</image:title>
+      <image:caption>Señal preventiva: Bifurcación a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/BifurcacionALaIzquierda.webp</image:loc>
+      <image:title>Bifurcación a la izquierda</image:title>
+      <image:caption>Señal preventiva: Bifurcación a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/BifurcacionEnY.webp</image:loc>
+      <image:title>Bifurcación en Y</image:title>
+      <image:caption>Señal preventiva: Bifurcación en Y</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CambioDeTexturaEnSuperficieRodadura.webp</image:loc>
+      <image:title>Cambio de textura en la superficie de rodadura</image:title>
+      <image:caption>Señal preventiva: Cambio de textura en la superficie de rodadura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CiclistasEnLaVia.webp</image:loc>
+      <image:title>Ciclistas en la vía</image:title>
+      <image:caption>Señal preventiva: Ciclistas en la vía</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CruceDeAnimalesEnLaVia.webp</image:loc>
+      <image:title>Cruce de animales en la vía</image:title>
+      <image:caption>Señal preventiva: Cruce de animales en la vía</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CruceFerroviarioANivelConBarrera.webp</image:loc>
+      <image:title>Cruce ferroviario a nivel con barrera</image:title>
+      <image:caption>Señal preventiva: Cruce ferroviario a nivel con barrera</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CruceFerroviarioANivelSinBarrera.webp</image:loc>
+      <image:title>Cruce ferroviario a nivel sin barrera</image:title>
+      <image:caption>Señal preventiva: Cruce ferroviario a nivel sin barrera</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CruceFerroviarioConDesnivelDeRasante.webp</image:loc>
+      <image:title>Cruce ferroviario con desnivel de rasante</image:title>
+      <image:caption>Señal preventiva: Cruce ferroviario con desnivel de rasante</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CruzDeSanAndres.webp</image:loc>
+      <image:title>Cruz de San Andrés</image:title>
+      <image:caption>Señal preventiva: Cruz de San Andrés</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaCerradaALaDerecha.webp</image:loc>
+      <image:title>Curva cerrada a la derecha</image:title>
+      <image:caption>Señal preventiva: Curva cerrada a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaCerradaALaIzquierda.webp</image:loc>
+      <image:title>Curva cerrada a la izquierda</image:title>
+      <image:caption>Señal preventiva: Curva cerrada a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaMuyCerradaALaDerecha.webp</image:loc>
+      <image:title>Curva muy cerrada a la derecha</image:title>
+      <image:caption>Señal preventiva: Curva muy cerrada a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaMuyCerradaALaIzquierda.webp</image:loc>
+      <image:title>Curva muy cerrada a la izquierda</image:title>
+      <image:caption>Señal preventiva: Curva muy cerrada a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaPronunciadaALaDerecha.webp</image:loc>
+      <image:title>Curva pronunciada a la derecha</image:title>
+      <image:caption>Señal preventiva: Curva pronunciada a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaPronunciadaALaIzquierda.webp</image:loc>
+      <image:title>Curva pronunciada a la izquierda</image:title>
+      <image:caption>Señal preventiva: Curva pronunciada a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaYContracurvaCerradaPrimeraALaDerecha.webp</image:loc>
+      <image:title>Curva y contracurva cerrada, primera a la derecha</image:title>
+      <image:caption>Señal preventiva: Curva y contracurva cerrada, primera a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaYContracurvaCerradaPrimeraALaIzquierda.webp</image:loc>
+      <image:title>Curva y contracurva cerrada, primera a la izquierda</image:title>
+      <image:caption>Señal preventiva: Curva y contracurva cerrada, primera a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaYContracurvaPronunciadaPrimeraALaDerecha.webp</image:loc>
+      <image:title>Curva y contracurva pronunciada, primera a la derecha</image:title>
+      <image:caption>Señal preventiva: Curva y contracurva pronunciada, primera a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/CurvaYContracurvaPronunciadaPrimeraALaIzquierda.webp</image:loc>
+      <image:title>Curva y contracurva pronunciada, primera a la izquierda</image:title>
+      <image:caption>Señal preventiva: Curva y contracurva pronunciada, primera a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/DelineadorDeCurvaHorizontal.webp</image:loc>
+      <image:title>Delineador de curva horizontal</image:title>
+      <image:caption>Señal preventiva: Delineador de curva horizontal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/Depresion.webp</image:loc>
+      <image:title>Depresión</image:title>
+      <image:caption>Señal preventiva: Depresión</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/DesnivelSevero.webp</image:loc>
+      <image:title>Desnivel severo</image:title>
+      <image:caption>Señal preventiva: Desnivel severo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/DosSentidosDeTransito.webp</image:loc>
+      <image:title>Dos sentidos de tránsito</image:title>
+      <image:caption>Señal preventiva: Dos sentidos de tránsito</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/EnsanchamientoDeLaCalzadaALaDerecha.webp</image:loc>
+      <image:title>Ensanchamiento de la calzada a la derecha</image:title>
+      <image:caption>Señal preventiva: Ensanchamiento de la calzada a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/EnsanchamientoDeLaCalzadaALaIzquierda.webp</image:loc>
+      <image:title>Ensanchamiento de la calzada a la izquierda</image:title>
+      <image:caption>Señal preventiva: Ensanchamiento de la calzada a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/EnsanchamientoDeLaCalzadaALaIzquierda2.webp</image:loc>
+      <image:title>Ensanchamiento de la calzada a la izquierda (variante 2)</image:title>
+      <image:caption>Señal preventiva: Ensanchamiento de la calzada a la izquierda (variante 2)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/EnsanchamientoSimetricoDeLaCalzada.webp</image:loc>
+      <image:title>Ensanchamiento simétrico de la calzada</image:title>
+      <image:caption>Señal preventiva: Ensanchamiento simétrico de la calzada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/FinalDePavimento.webp</image:loc>
+      <image:title>Final de pavimento</image:title>
+      <image:caption>Señal preventiva: Final de pavimento</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/Glorieta.webp</image:loc>
+      <image:title>Glorieta</image:title>
+      <image:caption>Señal preventiva: Glorieta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/IncorporacionDeTransitoDesdeLaDerecha.webp</image:loc>
+      <image:title>Incorporación de tránsito desde la derecha</image:title>
+      <image:caption>Señal preventiva: Incorporación de tránsito desde la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/IncorporacionDeTransitoDesdeLaIzquierda.webp</image:loc>
+      <image:title>Incorporación de tránsito desde la izquierda</image:title>
+      <image:caption>Señal preventiva: Incorporación de tránsito desde la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/IniciacionDeSeparadorDosSentidos.webp</image:loc>
+      <image:title>Iniciación de separador de dos sentidos</image:title>
+      <image:caption>Señal preventiva: Iniciación de separador de dos sentidos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/IniciacionDeSeparadorUnSentido.webp</image:loc>
+      <image:title>Iniciación de separador de un sentido</image:title>
+      <image:caption>Señal preventiva: Iniciación de separador de un sentido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/InterseccionDeVias.webp</image:loc>
+      <image:title>Intersección de vías</image:title>
+      <image:caption>Señal preventiva: Intersección de vías</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/InterseccionEnT.webp</image:loc>
+      <image:title>Intersección en T</image:title>
+      <image:caption>Señal preventiva: Intersección en T</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/InterseccionEscalonadaPrimeraALaDerecha.webp</image:loc>
+      <image:title>Intersección escalonada, primera a la derecha</image:title>
+      <image:caption>Señal preventiva: Intersección escalonada, primera a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/InterseccionEscalonadaPrimeraALaIzquierda.webp</image:loc>
+      <image:title>Intersección escalonada, primera a la izquierda</image:title>
+      <image:caption>Señal preventiva: Intersección escalonada, primera a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/LongitudMaximaPermitida.webp</image:loc>
+      <image:title>Longitud máxima permitida</image:title>
+      <image:caption>Señal preventiva: Longitud máxima permitida</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/MaquinariaAgricolaEnLaVia.webp</image:loc>
+      <image:title>Maquinaria agrícola en la vía</image:title>
+      <image:caption>Señal preventiva: Maquinaria agrícola en la vía</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/NinosJugando.webp</image:loc>
+      <image:title>Niños jugando</image:title>
+      <image:caption>Señal preventiva: Niños jugando</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/PendienteFuerteDeAscenso.webp</image:loc>
+      <image:title>Pendiente fuerte de ascenso</image:title>
+      <image:caption>Señal preventiva: Pendiente fuerte de ascenso</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/PendienteFuerteDeDescenso.webp</image:loc>
+      <image:title>Pendiente fuerte de descenso</image:title>
+      <image:caption>Señal preventiva: Pendiente fuerte de descenso</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/PesoMaximoBrutoVehicularPermitido.webp</image:loc>
+      <image:title>Peso máximo bruto vehicular permitido</image:title>
+      <image:caption>Señal preventiva: Peso máximo bruto vehicular permitido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadACruceDeCiclistas.webp</image:loc>
+      <image:title>Proximidad a cruce de ciclistas</image:title>
+      <image:caption>Señal preventiva: Proximidad a cruce de ciclistas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadAReductorTrapezoidalPompeyano.webp</image:loc>
+      <image:title>Proximidad a reductor trapezoidal pompeyano</image:title>
+      <image:caption>Señal preventiva: Proximidad a reductor trapezoidal pompeyano</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadASenalDePare.webp</image:loc>
+      <image:title>Proximidad a señal de pare</image:title>
+      <image:caption>Señal preventiva: Proximidad a señal de pare</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadDeCruceEscolar.webp</image:loc>
+      <image:title>Proximidad de cruce escolar</image:title>
+      <image:caption>Señal preventiva: Proximidad de cruce escolar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadDeCrucePeatonal.webp</image:loc>
+      <image:title>Proximidad de cruce peatonal</image:title>
+      <image:caption>Señal preventiva: Proximidad de cruce peatonal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadDeResalto.webp</image:loc>
+      <image:title>Proximidad de resalto</image:title>
+      <image:caption>Señal preventiva: Proximidad de resalto</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadDeSemaforo.webp</image:loc>
+      <image:title>Proximidad de semáforo</image:title>
+      <image:caption>Señal preventiva: Proximidad de semáforo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProximidadDeSenalCedaElPaso.webp</image:loc>
+      <image:title>Proximidad de señal ceda el paso</image:title>
+      <image:caption>Señal preventiva: Proximidad de señal ceda el paso</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ProyeccionDeGravilla.webp</image:loc>
+      <image:title>Proyección de gravilla</image:title>
+      <image:caption>Señal preventiva: Proyección de gravilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/PuenteAngosto.webp</image:loc>
+      <image:title>Puente angosto</image:title>
+      <image:caption>Señal preventiva: Puente angosto</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/PuenteLevadizo.webp</image:loc>
+      <image:title>Puente levadizo</image:title>
+      <image:caption>Señal preventiva: Puente levadizo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/RafagasDeVientoLateral.webp</image:loc>
+      <image:title>Ráfagas de viento lateral</image:title>
+      <image:caption>Señal preventiva: Ráfagas de viento lateral</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ReduccionDeCalzadaAAmbosLados.webp</image:loc>
+      <image:title>Reducción de calzada a ambos lados</image:title>
+      <image:caption>Señal preventiva: Reducción de calzada a ambos lados</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ReduccionDeCalzadaALaDerecha.webp</image:loc>
+      <image:title>Reducción de calzada a la derecha</image:title>
+      <image:caption>Señal preventiva: Reducción de calzada a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ReduccionDeCalzadaALaIzquierda.webp</image:loc>
+      <image:title>Reducción de calzada a la izquierda</image:title>
+      <image:caption>Señal preventiva: Reducción de calzada a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/RiesgoDeSiniestro.webp</image:loc>
+      <image:title>Riesgo de siniestro</image:title>
+      <image:caption>Señal preventiva: Riesgo de siniestro</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/SalidaDeVehiculosDeBomberos.webp</image:loc>
+      <image:title>Salida de vehículos de bomberos</image:title>
+      <image:caption>Señal preventiva: Salida de vehículos de bomberos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/SuperficieDeslizante.webp</image:loc>
+      <image:title>Superficie deslizante</image:title>
+      <image:caption>Señal preventiva: Superficie deslizante</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/SuperficieRizada.webp</image:loc>
+      <image:title>Superficie rizada</image:title>
+      <image:caption>Señal preventiva: Superficie rizada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/TerminacionDeViaConSeparadorDosSentidos.webp</image:loc>
+      <image:title>Terminación de vía con separador de dos sentidos</image:title>
+      <image:caption>Señal preventiva: Terminación de vía con separador de dos sentidos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/TerminacionDeViaConSeparadorUnSentido.webp</image:loc>
+      <image:title>Terminación de vía con separador de un sentido</image:title>
+      <image:caption>Señal preventiva: Terminación de vía con separador de un sentido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/TresCarrilesDeTransitoDosEnContraflujo.webp</image:loc>
+      <image:title>Tres carriles de tránsito, dos en contraflujo</image:title>
+      <image:caption>Señal preventiva: Tres carriles de tránsito, dos en contraflujo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/TresCarrilesDeTransitoUnoEnContraflujo.webp</image:loc>
+      <image:title>Tres carriles de tránsito, uno en contraflujo</image:title>
+      <image:caption>Señal preventiva: Tres carriles de tránsito, uno en contraflujo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/TricimovilesEnLaVia.webp</image:loc>
+      <image:title>Tricimoviles en la vía</image:title>
+      <image:caption>Señal preventiva: Tricimoviles en la vía</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/Tunel.webp</image:loc>
+      <image:title>Túnel</image:title>
+      <image:caption>Señal preventiva: Túnel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/UbicacionDeCruceDeCiclistas.webp</image:loc>
+      <image:title>Ubicación de cruce de ciclistas</image:title>
+      <image:caption>Señal preventiva: Ubicación de cruce de ciclistas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/UbicacionDeCruceEscolar.webp</image:loc>
+      <image:title>Ubicación de cruce escolar</image:title>
+      <image:caption>Señal preventiva: Ubicación de cruce escolar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/UbicacionDeCrucePeatonal.webp</image:loc>
+      <image:title>Ubicación de cruce peatonal</image:title>
+      <image:caption>Señal preventiva: Ubicación de cruce peatonal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/UbicacionDeReductorTrapezoidalPompeyano.webp</image:loc>
+      <image:title>Ubicación de reductor trapezoidal pompeyano</image:title>
+      <image:caption>Señal preventiva: Ubicación de reductor trapezoidal pompeyano</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/UbicacionDeResalto.webp</image:loc>
+      <image:title>Ubicación de resalto</image:title>
+      <image:caption>Señal preventiva: Ubicación de resalto</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/VehiculosDeCargaOExtraDimensionados.webp</image:loc>
+      <image:title>Vehículos de carga o extra dimensionados</image:title>
+      <image:caption>Señal preventiva: Vehículos de carga o extra dimensionados</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ViaLateralDerecha.webp</image:loc>
+      <image:title>Vía lateral derecha</image:title>
+      <image:caption>Señal preventiva: Vía lateral derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ViaLateralIzquierda.webp</image:loc>
+      <image:title>Vía lateral izquierda</image:title>
+      <image:caption>Señal preventiva: Vía lateral izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaConPrioridadPeatonal.webp</image:loc>
+      <image:title>Zona con prioridad peatonal</image:title>
+      <image:caption>Señal preventiva: Zona con prioridad peatonal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaDeCurvasSucesivasLaPrimeraALaDerecha.webp</image:loc>
+      <image:title>Zona de curvas sucesivas, la primera a la derecha</image:title>
+      <image:caption>Señal preventiva: Zona de curvas sucesivas, la primera a la derecha</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaDeCurvasSucesivasLaPrimeraALaIzquierda.webp</image:loc>
+      <image:title>Zona de curvas sucesivas, la primera a la izquierda</image:title>
+      <image:caption>Señal preventiva: Zona de curvas sucesivas, la primera a la izquierda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaDeDesprendimientoDeRocas.webp</image:loc>
+      <image:title>Zona de desprendimiento de rocas</image:title>
+      <image:caption>Señal preventiva: Zona de desprendimiento de rocas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaDeNiebla.webp</image:loc>
+      <image:title>Zona de niebla</image:title>
+      <image:caption>Señal preventiva: Zona de niebla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaDePeatones.webp</image:loc>
+      <image:title>Zona de peatones</image:title>
+      <image:caption>Señal preventiva: Zona de peatones</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesPreventivas/ZonaEscolar.webp</image:loc>
+      <image:title>Zona escolar</image:title>
+      <image:caption>Señal preventiva: Zona escolar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/sitioDeParqueo.webp</image:loc>
+      <image:title>Sitio de parqueo</image:title>
+      <image:caption>Señal informativa: Sitio de parqueo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonasEspecialesDeParqueo.webp</image:loc>
+      <image:title>Zonas especiales de parqueo</image:title>
+      <image:caption>Señal informativa: Zonas especiales de parqueo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonasEspecialesDeParqueoDeBicicletas.webp</image:loc>
+      <image:title>Zonas especiales de parqueo de bicicletas</image:title>
+      <image:caption>Señal informativa: Zonas especiales de parqueo de bicicletas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonasEspecialesDeParqueoDeVehiculosElectricos.webp</image:loc>
+      <image:title>Zonas especiales de parqueo de vehículos eléctricos</image:title>
+      <image:caption>Señal informativa: Zonas especiales de parqueo de vehículos eléctricos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/paraderoDeBuses.webp</image:loc>
+      <image:title>Paradero de buses</image:title>
+      <image:caption>Señal informativa: Paradero de buses</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/estacionamientoDeTaxis.webp</image:loc>
+      <image:title>Estacionamiento de taxis</image:title>
+      <image:caption>Señal informativa: Estacionamiento de taxis</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/estacionamientoDeTricimoviles.webp</image:loc>
+      <image:title>Estacionamiento de tricimóviles</image:title>
+      <image:caption>Señal informativa: Estacionamiento de tricimóviles</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/servicioDeTransbordador.webp</image:loc>
+      <image:title>Servicio de transbordador</image:title>
+      <image:caption>Señal informativa: Servicio de transbordador</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/confirmacion.webp</image:loc>
+      <image:title>Confirmación</image:title>
+      <image:caption>Señal informativa: Confirmación</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/localizacion.webp</image:loc>
+      <image:title>Localización</image:title>
+      <image:caption>Señal informativa: Localización</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/nombreDeCallesYNomenclatura.webp</image:loc>
+      <image:title>Nombre de calles y nomenclatura</image:title>
+      <image:caption>Señal informativa: Nombre de calles y nomenclatura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/postesDeReferencia.webp</image:loc>
+      <image:title>Postes de referencia</image:title>
+      <image:caption>Señal informativa: Postes de referencia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/serviciosGenerales.webp</image:loc>
+      <image:title>Servicios generales</image:title>
+      <image:caption>Señal informativa: Servicios generales</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/turisticas.webp</image:loc>
+      <image:title>Turísticas</image:title>
+      <image:caption>Señal informativa: Turísticas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/transporteFerroviario.webp</image:loc>
+      <image:title>Transporte ferroviario</image:title>
+      <image:caption>Señal informativa: Transporte ferroviario</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/transporteMasivo.webp</image:loc>
+      <image:title>Transporte masivo</image:title>
+      <image:caption>Señal informativa: Transporte masivo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/transportePorCable.webp</image:loc>
+      <image:title>Transporte por cable</image:title>
+      <image:caption>Señal informativa: Transporte por cable</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonaRecreativa.webp</image:loc>
+      <image:title>Zona recreativa</image:title>
+      <image:caption>Señal informativa: Zona recreativa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/tsunamiRutaDeEvacuacion.webp</image:loc>
+      <image:title>Tsunami ruta de evacuación</image:title>
+      <image:caption>Señal informativa: Tsunami ruta de evacuación</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonaDeRiesgoPorTsunami.webp</image:loc>
+      <image:title>Zona de riesgo por tsunami</image:title>
+      <image:caption>Señal informativa: Zona de riesgo por tsunami</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/puntoDeEncuentroPorTsunami.webp</image:loc>
+      <image:title>Punto de encuentro por tsunami</image:title>
+      <image:caption>Señal informativa: Punto de encuentro por tsunami</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/sistemaParaDeteccionElectronica.webp</image:loc>
+      <image:title>Sistema para detección electrónica</image:title>
+      <image:caption>Señal informativa: Sistema para detección electrónica</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonaDeControlConSistemaTecnologicoDeDeteccion.webp</image:loc>
+      <image:title>Zona de control con sistema tecnológico de detección</image:title>
+      <image:caption>Señal informativa: Zona de control con sistema tecnológico de detección</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/viaParaCiclistas.webp</image:loc>
+      <image:title>Vía para ciclistas</image:title>
+      <image:caption>Señal informativa: Vía para ciclistas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/prioridadViaParaCiclistas.webp</image:loc>
+      <image:title>Prioridad vía para ciclistas</image:title>
+      <image:caption>Señal informativa: Prioridad vía para ciclistas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/zonaMilitar.webp</image:loc>
+      <image:title>Zona militar</image:title>
+      <image:caption>Señal informativa: Zona militar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/aeropuerto.webp</image:loc>
+      <image:title>Aeropuerto</image:title>
+      <image:caption>Señal informativa: Aeropuerto</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/hospedaje.webp</image:loc>
+      <image:title>Hospedaje</image:title>
+      <image:caption>Señal informativa: Hospedaje</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/primerosAuxilios.webp</image:loc>
+      <image:title>Primeros auxilios</image:title>
+      <image:caption>Señal informativa: Primeros auxilios</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/hospital.webp</image:loc>
+      <image:title>Hospital</image:title>
+      <image:caption>Señal informativa: Hospital</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/serviciosSanitarios.webp</image:loc>
+      <image:title>Servicios sanitarios</image:title>
+      <image:caption>Señal informativa: Servicios sanitarios</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/restaurante.webp</image:loc>
+      <image:title>Restaurante</image:title>
+      <image:caption>Señal informativa: Restaurante</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/telefono.webp</image:loc>
+      <image:title>Teléfono</image:title>
+      <image:caption>Señal informativa: Teléfono</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/iglesia.webp</image:loc>
+      <image:title>Iglesia</image:title>
+      <image:caption>Señal informativa: Iglesia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/taller.webp</image:loc>
+      <image:title>Taller</image:title>
+      <image:caption>Señal informativa: Taller</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/estacionDeServicio.webp</image:loc>
+      <image:title>Estación de servicio</image:title>
+      <image:caption>Señal informativa: Estación de servicio</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/estacionDeCargaDeVehiculosElectricos.webp</image:loc>
+      <image:title>Estación de carga de vehículos eléctricos</image:title>
+      <image:caption>Señal informativa: Estación de carga de vehículos eléctricos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/montallantas.webp</image:loc>
+      <image:title>Montallantas</image:title>
+      <image:caption>Señal informativa: Montallantas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/pasoOInstalacionAccesible.webp</image:loc>
+      <image:title>Paso o instalación accesible</image:title>
+      <image:caption>Señal informativa: Paso o instalación accesible</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cruceDePersonasConDiscapacidadVisual.webp</image:loc>
+      <image:title>Cruce de personas con discapacidad visual</image:title>
+      <image:caption>Señal informativa: Cruce de personas con discapacidad visual</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/seguridadVial.webp</image:loc>
+      <image:title>Seguridad vial</image:title>
+      <image:caption>Señal informativa: Seguridad vial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/seguridadVialEnInterseccionesSemaforizadas.webp</image:loc>
+      <image:title>Seguridad vial en intersecciones semaforizadas</image:title>
+      <image:caption>Señal informativa: Seguridad vial en intersecciones semaforizadas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/radarPedagogico.webp</image:loc>
+      <image:title>Radar pedagógico</image:title>
+      <image:caption>Señal informativa: Radar pedagógico</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/nombreOCodigoDeLaCicloInfraestructura.webp</image:loc>
+      <image:title>Nombre o código de la ciclo-infraestructura</image:title>
+      <image:caption>Señal informativa: Nombre o código de la ciclo-infraestructura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/direccionInmediataDeLaCicloInfraestructura.webp</image:loc>
+      <image:title>Dirección inmediata de la ciclo-infraestructura</image:title>
+      <image:caption>Señal informativa: Dirección inmediata de la ciclo-infraestructura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/ubicacionYDireccionAnticipada.webp</image:loc>
+      <image:title>Ubicación y dirección anticipada</image:title>
+      <image:caption>Señal informativa: Ubicación y dirección anticipada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/direccionEsquematica.webp</image:loc>
+      <image:title>Dirección esquemática</image:title>
+      <image:caption>Señal informativa: Dirección esquemática</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/finDeCiclorruta.webp</image:loc>
+      <image:title>Fin de ciclorruta</image:title>
+      <image:caption>Señal informativa: Fin de ciclorruta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/inicioDeCiclorruta.webp</image:loc>
+      <image:title>Inicio de ciclorruta</image:title>
+      <image:caption>Señal informativa: Inicio de ciclorruta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/zonaCompartidaCiclistasPeatones.webp</image:loc>
+      <image:title>Zona compartida ciclistas-peatones</image:title>
+      <image:caption>Señal informativa: Zona compartida ciclistas-peatones</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/viaExclusiva.webp</image:loc>
+      <image:title>Vía exclusiva</image:title>
+      <image:caption>Señal informativa: Vía exclusiva</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/paraderoEnLaCicloInfraestructura.webp</image:loc>
+      <image:title>Paradero en la ciclo-infraestructura</image:title>
+      <image:caption>Señal informativa: Paradero en la ciclo-infraestructura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/confirmacionDeDestino.webp</image:loc>
+      <image:title>Confirmación de destino</image:title>
+      <image:caption>Señal informativa: Confirmación de destino</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/confirmacionDeUbicacion.webp</image:loc>
+      <image:title>Confirmación de ubicación</image:title>
+      <image:caption>Señal informativa: Confirmación de ubicación</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/se%C3%B1alesInformativas/cicloInfraestructura/taller.webp</image:loc>
+      <image:title>Taller</image:title>
+      <image:caption>Señal informativa: Taller</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/BordilloNoTranspasable.webp</image:loc>
+      <image:title>Bordillo no traspasable</image:title>
+      <image:caption>Dispositivo vial: Bordillo no traspasable</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/BordilloTranspasable.webp</image:loc>
+      <image:title>Bordillo traspasable</image:title>
+      <image:caption>Dispositivo vial: Bordillo traspasable</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/Boya.webp</image:loc>
+      <image:title>Boya</image:title>
+      <image:caption>Dispositivo vial: Boya</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/DelinadorTubularSimple.webp</image:loc>
+      <image:title>Delineador tubular simple</image:title>
+      <image:caption>Dispositivo vial: Delineador tubular simple</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/EspejosDeTransito.webp</image:loc>
+      <image:title>Espejos de tránsito</image:title>
+      <image:caption>Dispositivo vial: Espejos de tránsito</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/Estoperol.webp</image:loc>
+      <image:title>Estoperol</image:title>
+      <image:caption>Dispositivo vial: Estoperol</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/LimitadorDeGalibo.webp</image:loc>
+      <image:title>Limitador de gálibo</image:title>
+      <image:caption>Dispositivo vial: Limitador de gálibo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/ResaltoPortatil.webp</image:loc>
+      <image:title>Resalto portátil</image:title>
+      <image:caption>Dispositivo vial: Resalto portátil</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/ResaltoTipoCojin.webp</image:loc>
+      <image:title>Resalto tipo cojín</image:title>
+      <image:caption>Dispositivo vial: Resalto tipo cojín</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/SegregadoresTemporales.webp</image:loc>
+      <image:title>Segregadores temporales</image:title>
+      <image:caption>Dispositivo vial: Segregadores temporales</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/Se%C3%B1alesInformativasDeDireccionamientoEnZonasPeatonales.webp</image:loc>
+      <image:title>Señales informativas de direccionamiento en zonas peatonales</image:title>
+      <image:caption>Dispositivo vial: Señales informativas de direccionamiento en zonas peatonales</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/SistemasPortatilesTipoBeefed-upBuffers.webp</image:loc>
+      <image:title>Sistemas portátiles tipo beefed-up buffers</image:title>
+      <image:caption>Dispositivo vial: Sistemas portátiles tipo beefed-up buffers</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/Tachon.webp</image:loc>
+      <image:title>Tachón</image:title>
+      <image:caption>Dispositivo vial: Tachón</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/TopeVehicularVerticalTipoArco.webp</image:loc>
+      <image:title>Tope vehicular vertical tipo arco</image:title>
+      <image:caption>Dispositivo vial: Tope vehicular vertical tipo arco</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/delineadorTipoOla.webp</image:loc>
+      <image:title>Delineador tipo ola</image:title>
+      <image:caption>Dispositivo vial: Delineador tipo ola</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/hitosDeVertice.webp</image:loc>
+      <image:title>Hitos de vértice</image:title>
+      <image:caption>Dispositivo vial: Hitos de vértice</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/marcadorCilindricoOhitoTubular.webp</image:loc>
+      <image:title>Marcador cilíndrico o hito tubular</image:title>
+      <image:caption>Dispositivo vial: Marcador cilíndrico o hito tubular</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/marcadorDoble.webp</image:loc>
+      <image:title>Marcador doble</image:title>
+      <image:caption>Dispositivo vial: Marcador doble</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/marcadorSimple.webp</image:loc>
+      <image:title>Marcador simple</image:title>
+      <image:caption>Dispositivo vial: Marcador simple</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/mobiliarioUrbano.webp</image:loc>
+      <image:title>Mobiliario urbano</image:title>
+      <image:caption>Dispositivo vial: Mobiliario urbano</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/sistemasDeContencionVehicularTipoPerfilFNewJerseyOBarrerasTemporales.webp</image:loc>
+      <image:title>Sistemas de contención vehicular tipo perfil F, New Jersey o barreras temporales</image:title>
+      <image:caption>Dispositivo vial: Sistemas de contención vehicular tipo perfil F, New Jersey o barreras temporales</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/SE%C3%91ALES/dispositivosViales/topeVehicularHorizontal.webp</image:loc>
+      <image:title>Tope vehicular horizontal</image:title>
+      <image:caption>Dispositivo vial: Tope vehicular horizontal</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/demarcacion-vial/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-03</lastmod>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/bifurcacion-vial-cebreado-nocturno.webp</image:loc>
+      <image:title>Cebreado en una bifurcación vial durante la noche</image:title>
+      <image:caption>Cebreado en bifurcación y refuerzo visual.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/demarcacion-cruces-cebra-nocturna.webp</image:loc>
+      <image:title>Demarcación vial en Barranquilla</image:title>
+      <image:caption>Imagen principal de la página: Demarcación vial en Barranquilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/demarcacion-flecha.webp</image:loc>
+      <image:title>Flecha y líneas de demarcación vial sobre el pavimento</image:title>
+      <image:caption>Flechas y líneas direccionales.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/estudios-transito-barranquilla/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://movial.com.co/servicios/planes-manejo-transito/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://movial.com.co/servicios/senalizacion-vial/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/santa-marta/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/atlantico/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/bolivar/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/cesar/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/cordoba/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/la-guajira/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/magdalena/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/sucre/</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://movial.com.co/cobertura/cartagena/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <image:image>
+      <image:loc>https://movial.com.co/images/servicios-estudios.webp</image:loc>
+      <image:title>Estudios de tránsito y movilidad en Barranquilla</image:title>
+      <image:caption>Imagen principal de la página: Estudios de tránsito y movilidad en Barranquilla</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/pesv-barranquilla/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/servicios/planes-manejo-transito/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/cuadrilla-instalando-reductores.webp</image:loc>
+      <image:title>Planes de Manejo de Tránsito (PMT) y PESV en Barranquilla</image:title>
+      <image:caption>Imagen principal de la página: Planes de Manejo de Tránsito (PMT) y PESV en Barranquilla</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://movial.com.co/servicios/senalizacion-vial/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-1.webp</image:loc>
+      <image:title>Estoperoles reflectivos instalados sobre el pavimento</image:title>
+      <image:caption>Estoperoles instalados en campo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/reductores-velocidad.webp</image:loc>
+      <image:title>Reductores de velocidad instalados en una vía</image:title>
+      <image:caption>Reductores de velocidad y control de tránsito.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/atlantico/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/bolivar/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/cartagena/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/cesar/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/cordoba/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/la-guajira/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/magdalena/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/santa-marta/</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://movial.com.co/cobertura/sucre/</loc>
     <lastmod>2026-11-03</lastmod>
   </url>
 </urlset>

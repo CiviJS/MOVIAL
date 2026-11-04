@@ -98,6 +98,18 @@ for (const s of servicios) {
 // 5b. Páginas públicas: SEO básico y rutas locales
 // ---------------------------------------------------------------------------
 const sitemapXml = read('public/sitemap.xml') || '';
+{
+  // Sitemap único, generado por scripts/generar-sitemap.js (lastmod se compara aparte: depende de git)
+  const sinFechas = s => s.replace(/\r\n/g, '\n').replace(/<lastmod>[^<]*<\/lastmod>/g, '');
+  let esperado = '';
+  try { esperado = require('../scripts/generar-sitemap.js').generar().xml; } catch (e) { console.log('  generar-sitemap:', e.message); }
+  check('sitemap.xml al día (node scripts/generar-sitemap.js)', esperado !== '' && sinFechas(esperado) === sinFechas(sitemapXml));
+  check('sitemap.xml: lastmod en formato AAAA-MM-DD en cada URL', (sitemapXml.match(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g) || []).length === (sitemapXml.match(/<url>/g) || []).length);
+  check('sitemap.xml: sin changefreq ni priority', !/<(changefreq|priority)>/.test(sitemapXml));
+  const robots = read('public/robots.txt') || '';
+  check('robots.txt declara solo https://movial.com.co/sitemap.xml', /^Sitemap: https:\/\/movial\.com\.co\/sitemap\.xml$/m.test(robots) && (robots.match(/^Sitemap:/gm) || []).length === 1);
+  check('no queda un segundo sitemap (MySites.xml)', !fs.existsSync(path.join(ROOT, 'public/MySites.xml')));
+}
 const territorios = ["atlantico","bolivar","cesar","cordoba","la-guajira","magdalena","sucre","cartagena","santa-marta"];
 const paginasTerritorio = territorios.map(t => `cobertura/${t}/index.html`);
 for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...paginasTerritorio]) {
