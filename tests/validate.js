@@ -47,6 +47,8 @@ const indexHtml = read('public/index.html');
 const catalogoJs = read('public/js/catalogo.js');
 check('catalogo.js: trato de usted, sin tuteo', !/\b(tu cotización|has agregado|Elige los|necesites|asesorarte|requieres)\b/i.test(catalogoJs || ''));
 const sitioJs = read('public/js/sitio.js');
+check('sitio.js: GA4 con ID válido o marcador, cargado tras la página', /var GA_ID = '(G-[A-Z0-9]+|\[PENDIENTE: G-XXXXXXX\])';/.test(sitioJs || '') && /addEventListener\('load'/.test(sitioJs || ''));
+check('catalogo.js: registra el envío de la cotización', (catalogoJs || '').includes("movialEvento('envio_cotizacion'"));
 
 // ---------------------------------------------------------------------------
 // 2. IDs que el JS referencia deben existir en el HTML

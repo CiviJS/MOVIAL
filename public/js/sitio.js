@@ -200,3 +200,37 @@ if(tarjetas.length){
     }
   });
 })();
+
+
+// Google Analytics 4. Reemplace el marcador por el ID real (G-XXXXXXXXXX).
+// Mientras el ID no sea válido no se carga nada ni se envían datos.
+var GA_ID = '[PENDIENTE: G-XXXXXXX]';
+var GA_ACTIVO = /^G-[A-Z0-9]+$/.test(GA_ID);
+window.dataLayer = window.dataLayer || [];
+function gtag(){ window.dataLayer.push(arguments); }
+if(GA_ACTIVO){
+  gtag('js', new Date());
+  gtag('config', GA_ID);
+  /* Después de la carga de la página: no compite con el contenido visible */
+  window.addEventListener('load', function(){
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  });
+}
+/* Eventos de conversión. Se marcan como eventos clave en el panel de GA4. */
+window.movialEvento = function(nombre, datos){
+  if(GA_ACTIVO) gtag('event', nombre, datos || {});
+};
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href*="wa.me/"]') : null;
+  if(!a) return;
+  var boton = a.getAttribute('aria-label') || a.textContent.replace(/\s+/g, ' ').trim() || 'WhatsApp';
+  var zona = a.closest('header, footer, section[id], .flotante, .modal, [role="dialog"]');
+  window.movialEvento('clic_whatsapp', {
+    boton: boton.slice(0, 100),
+    seccion: zona ? (zona.id || zona.className || zona.tagName).toString().split(' ')[0].toLowerCase() : 'pagina',
+    pagina: location.pathname
+  });
+}, true);
