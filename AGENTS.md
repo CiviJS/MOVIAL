@@ -15,7 +15,7 @@ Static marketing site for **Movial** (road safety / signaling, Barranquilla, Col
 ## Verification / deploy
 - No build step. Verify by opening `public/index.html` in a browser (desktop + mobile).
 - **Tests (run before committing after touching HTML/CSS/JS):**
-  - `node tests/validate.js` — validates IDs/classes referenced by JS, catalog structure (5 families, 232 items, unique IDs, images on disk), WhatsApp links, service sub-pages, and that `sitio.js` references resolve in HTML. Exit code 1 on failure.
+  - `node tests/validate.js` — validates IDs/classes referenced by JS, catalog structure (5 families, 228 items, unique IDs, images on disk), WhatsApp links, service sub-pages, and that `sitio.js` references resolve in HTML. Exit code 1 on failure.
   - Open `tests/runner.html` in the browser — functional suite for the catalog (counts per category, required fields, lazy images).
 - `wrangler` is not installed locally. Install with `npm i -g wrangler` (or `npx wrangler`), then `wrangler deploy` publishes `./public` per `wrangler.json` (project `movial`, compatibility_date 2026-10-01).
 - Gitignored scratch files safe to create/delete locally, never commit: `__dom.html`, `__diag.html`. Also ignored: `.agents/`, `~/`, `skills-lock.json`, `.wrangler/`, `node_modules/`.
@@ -32,5 +32,5 @@ Static marketing site for **Movial** (road safety / signaling, Barranquilla, Col
 ## Site specifics
 - WhatsApp lead: `+573138595695` (used in `wa.me` links across HTML/JS).
 - Normative reference: Resolución 40595 de 2022 + Manual de Señalización Vial (in copy and Schema.org markup).
-- Catalog counts shown in `index.html` (87 preventivas, 60 reglamentarias, 59 informativas, 22 dispositivos, 4 demarcación) must match `catalogo.js` if you change signal data.
+- Catalog counts are computed from `catalogo.js` at runtime (`data-cuenta`); the numbers written in `index.html` (87 preventivas, 60 reglamentarias, 55 informativas, 22 dispositivos, 4 demarcación) are the no-JS fallback and `tests/validate.js` checks they match.
 - Commit style: Spanish, conventional-ish prefixes (`fix:`, `feat:`, `improveimprovement:`). Branch: `main`.

@@ -84,7 +84,7 @@
   var esperados = {
     Reglamentarias: 60,
     Preventivas: 87,
-    Informativas: 59,
+    Informativas: 55,
     'Dispositivos Viales': 22,
     'Demarcación Vial': 4
   };

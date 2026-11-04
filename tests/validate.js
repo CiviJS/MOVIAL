@@ -212,14 +212,14 @@ for (const rel of ['cobertura/index.html', ...paginasTerritorio]) {
 //    Estructura real:
 //      CATALOGO       (60 reglamentarias)   id, img, nombre, categoria, subtipo
 //      CATALOGO_PREV  (87 preventivas)      id, imagePath, nombre
-//      CATALOGO_INFO  (59 informativas)     id, imagePath, nombre
+//      CATALOGO_INFO  (55 informativas)     id, imagePath, nombre
 //      CATALOGO_DISP  (22 dispositivos)     id, imagePath, nombre
 //      CATALOGO_DEM   (4 demarcación)       id, nombre           (sin imagen)
 // ---------------------------------------------------------------------------
 const esperados = {
   CATALOGO: { count: 60, imgField: 'img', campos: ['id', 'img', 'nombre'] },
   CATALOGO_PREV: { count: 87, imgField: 'imagePath', campos: ['id', 'imagePath', 'nombre'] },
-  CATALOGO_INFO: { count: 59, imgField: 'imagePath', campos: ['id', 'imagePath', 'nombre'] },
+  CATALOGO_INFO: { count: 55, imgField: 'imagePath', campos: ['id', 'imagePath', 'nombre'] },
   CATALOGO_DISP: { count: 22, imgField: 'imagePath', campos: ['id', 'imagePath', 'nombre'] },
   CATALOGO_DEM: { count: 4, imgField: null, campos: ['id', 'nombre'] }
 };
@@ -281,7 +281,12 @@ if (!catalogoJs) {
     }
   }
 
-  check(`total ítems catálogo: ${totalItems} (esperados 232)`, totalItems === 232);
+  check(`total ítems catálogo: ${totalItems} (esperados 228)`, totalItems === 228);
+  const indexCat = read('public/index.html') || '';
+  const cuentas = { prev: esperados.CATALOGO_PREV.count, reg: esperados.CATALOGO.count, info: esperados.CATALOGO_INFO.count, disp: esperados.CATALOGO_DISP.count, dem: esperados.CATALOGO_DEM.count };
+  for (const [k, n] of Object.entries(cuentas)) check(`contador HTML de respaldo "${k}" = ${n}`, indexCat.includes(`data-cuenta="${k}">${n}<`));
+  check(`total HTML de respaldo = ${totalItems}`, indexCat.includes(`<b id="catTotal">${totalItems}</b>`));
+  check('catálogo sin nombres duplicados por familia', !Object.keys(esperados).some(n => { const m = catalogoJs.match(new RegExp('var ' + n + ' = (\\[[\\s\\S]*?\\]);')); if (!m) return false; const nombres = [...m[1].matchAll(/nombre:'([^']+)'/g)].map(x => x[1]); const repetidos = nombres.filter((x, i) => nombres.indexOf(x) !== i && x !== 'Taller'); return repetidos.length > 0; }));
   check(`todas las imágenes del catálogo existen en disco`, imagenesFaltantes === 0, `${imagenesFaltantes} faltantes`);
 }
 

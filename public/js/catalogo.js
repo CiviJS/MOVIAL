@@ -208,10 +208,6 @@ var CATALOGO_INFO = [
   {id:'i52',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/paraderoEnLaCicloInfraestructura.webp',nombre:'Paradero en la ciclo-infraestructura'},
   {id:'i53',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/confirmacionDeDestino.webp',nombre:'Confirmación de destino'},
   {id:'i54',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/confirmacionDeUbicacion.webp',nombre:'Confirmación de ubicación'},
-  {id:'i55',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/zonasEspecialesDeParqueoDeBicicletas.webp',nombre:'Zonas especiales de parqueo de bicicletas'},
-  {id:'i56',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/zonasEspecialesDeVehiculosElectricos.webp',nombre:'Zonas especiales de vehículos eléctricos'},
-  {id:'i57',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/viaParaCiclistas.webp',nombre:'Vía para ciclistas'},
-  {id:'i58',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/prioridadViaParaCiclistas.webp',nombre:'Prioridad vía para ciclistas'},
   {id:'i59',imagePath:'SEÑALES/señalesInformativas/cicloInfraestructura/taller.webp',nombre:'Taller'}
 ];
 
@@ -219,8 +215,8 @@ var CATALOGO_INFO = [
    elementos de vía. Los nombres se derivan del archivo, separando palabras y
    restituyendo las tildes que el nombre de archivo no lleva. */
 var CATALOGO_DISP = [
-  {id:'d01',imagePath:'SEÑALES/dispositivosViales/BordilloNoTranspasable.webp',nombre:'Bordillo no transpasable'},
-  {id:'d02',imagePath:'SEÑALES/dispositivosViales/BordilloTranspasable.webp',nombre:'Bordillo transpasable'},
+  {id:'d01',imagePath:'SEÑALES/dispositivosViales/BordilloNoTranspasable.webp',nombre:'Bordillo no traspasable'},
+  {id:'d02',imagePath:'SEÑALES/dispositivosViales/BordilloTranspasable.webp',nombre:'Bordillo traspasable'},
   {id:'d03',imagePath:'SEÑALES/dispositivosViales/Boya.webp',nombre:'Boya'},
   {id:'d04',imagePath:'SEÑALES/dispositivosViales/DelinadorTubularSimple.webp',nombre:'Delineador tubular simple'},
   {id:'d05',imagePath:'SEÑALES/dispositivosViales/EspejosDeTransito.webp',nombre:'Espejos de tránsito'},
@@ -1481,6 +1477,16 @@ document.getElementById('meEnviar').addEventListener('click', function(){
 });
 
 /* ---------- Init ---------- */
+/* Contadores visibles calculados desde los datos: el HTML trae el mismo número
+   solo como respaldo sin JavaScript (tests/validate.js comprueba que coincidan). */
+(function(){
+  var cuentas = { todos: CATALOGO.length };
+  CATALOGO.forEach(function(p){ cuentas[p.grupo] = (cuentas[p.grupo] || 0) + 1; });
+  document.querySelectorAll('[data-cuenta]').forEach(function(el){
+    var n = cuentas[el.getAttribute('data-cuenta')];
+    if(typeof n === 'number') el.textContent = n;
+  });
+})();
 var CAT_ACTIVA_INIT = CAT_ACTIVA;
 activarCategoria(CAT_ACTIVA_INIT);
 // Don't auto-render full catalog on load - wait for user interaction
