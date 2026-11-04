@@ -258,14 +258,14 @@ header{
   .hero-foto{background-image:url("../images/hero-bg-mobile.webp")}
 }
 /* Fondos del hero: versión ligera en móvil, bajo el velo oscuro */
-.hero-foto--senales{background-image:url("../images/señales.webp")}
-@media(max-width:768px){.hero-foto--senales{background-image:url("../images/señales-hero.webp")}}
+.hero-foto--senales{background-image:url("../images/senales-transito.webp")}
+@media(max-width:768px){.hero-foto--senales{background-image:url("../images/senales-transito-hero.webp")}}
 .hero-foto--estudios{background-image:url("../images/servicios-estudios.webp")}
 @media(max-width:768px){.hero-foto--estudios{background-image:url("../images/servicios-estudios-hero.webp")}}
-.hero-foto--reductores{background-image:url("../images/trabajos/4TrabajadoresPoniendoReductoresDeVelocidad.webp")}
-@media(max-width:768px){.hero-foto--reductores{background-image:url("../images/trabajos/4TrabajadoresPoniendoReductoresDeVelocidad-hero.webp")}}
-.hero-foto--demarcacion{background-image:url("../images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas.webp")}
-@media(max-width:768px){.hero-foto--demarcacion{background-image:url("../images/trabajos/DemarcacionvialyCrucesDeCebraNocturnas-hero.webp")}}
+.hero-foto--reductores{background-image:url("../images/trabajos/cuadrilla-instalando-reductores.webp")}
+@media(max-width:768px){.hero-foto--reductores{background-image:url("../images/trabajos/cuadrilla-instalando-reductores-hero.webp")}}
+.hero-foto--demarcacion{background-image:url("../images/trabajos/demarcacion-cruces-cebra-nocturna.webp")}
+@media(max-width:768px){.hero-foto--demarcacion{background-image:url("../images/trabajos/demarcacion-cruces-cebra-nocturna-hero.webp")}}
 .hero-velo{position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,16,18,.94) 0%,rgba(14,16,18,.80) 44%,rgba(14,16,18,.30) 100%)}
 /* Soft side-to-side pan on phones — panoramic shot would otherwise feel cropped */
 @media(max-width:768px) and (prefers-reduced-motion:no-preference){
@@ -878,7 +878,7 @@ footer .placa-logo img{max-width:160px;height:auto}
 .mapa{
   background:var(--asfalto);position:relative;overflow:hidden;
   min-height:320px;display:flex;flex-direction:column;
-  background-image:url("../images/delineacionVial.webp");background-size:cover;background-position:center;
+  background-image:url("../images/delineacion-vial.webp");background-size:cover;background-position:center;
 }
 .mapa-overlay{
   position:relative;flex:1;padding:64px 0;
