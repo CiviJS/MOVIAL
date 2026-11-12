@@ -126,6 +126,7 @@ for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...pagina
   check(`${rel}: trato de usted, sin tuteo`, !/\b(tu cotización|tu solicitud|tu proyecto|tu vía|necesitas|Elige |Escríbenos|Cuéntanos|puedes |te cotizamos|has agregado|Ábrelo|asesorarte|requieres)\b/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '')));
   check(`${rel}: enlaces internos sin index.html`, !/href="(?!https?:)[^"]*index\.html/.test(html));
   check(`${rel}: sin afirmar fabricación o venta propia`, !/fabric|fábrica|producimos|comprar señales|venta e instalación/i.test(html));
+  check(`${rel}: sin mencionar certificaciones (pedido del cliente: MOVIAL no está certificada)`, !/certific|acreditad|cumplimiento normativo|según norma|criterios de calidad/i.test(html));
   const navegacion = (html.match(/<nav class="menu"[\s\S]*?<\/nav>/) || [''])[0];
   check(`${rel}: Cobertura aparece una vez en el menú`, (navegacion.match(/>Cobertura<\/a>/g) || []).length === 1);
   check(`${rel}: atributos data-label bien formados`, !/data-label="[^"]*</.test(html));
