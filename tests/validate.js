@@ -112,7 +112,9 @@ const sitemapXml = read('public/sitemap.xml') || '';
 }
 const territorios = ["atlantico","bolivar","cesar","cordoba","la-guajira","magdalena","sucre","cartagena","santa-marta"];
 const paginasTerritorio = territorios.map(t => `cobertura/${t}/index.html`);
-for (const rel of ['index.html', ...servicios, 'cobertura/index.html', ...paginasTerritorio]) {
+const paginasCiudad = ['senalizacion-vial-barranquilla/index.html', 'senalizacion-vial-santander/index.html'];
+const todasLasPaginas = ['index.html', ...servicios, 'cobertura/index.html', ...paginasTerritorio, ...paginasCiudad];
+for (const rel of todasLasPaginas) {
   const html = read('public/' + rel);
   check(`existe public/${rel}`, html !== null);
   if (!html) continue;
@@ -191,13 +193,59 @@ check('territorios: titles únicos', titulos.size === paginasTerritorio.length);
 check('territorios: descriptions únicas', descripciones.size === paginasTerritorio.length);
 check('territorios: H1 únicos', h1s.size === paginasTerritorio.length);
 const barranquilla = {
-  'servicios/demarcacion-vial/index.html': 'Demarcación Vial en Barranquilla | Pintura y Tachas | Movial',
-  'servicios/estudios-transito-barranquilla/index.html': 'Estudios de Tránsito en Barranquilla | Aforos y Movilidad | Movial',
-  'servicios/planes-manejo-transito/index.html': 'Planes de Manejo de Tránsito y PESV en Barranquilla | Movial',
-  'servicios/senalizacion-vial/index.html': 'Señalización Vial para Proyectos en Barranquilla | Movial'
+  'servicios/demarcacion-vial/index.html': 'Demarcación Vial en Barranquilla | Pintura y Tachas | Movial SVA',
+  'servicios/estudios-transito-barranquilla/index.html': 'Estudios de Tránsito en Barranquilla | Aforos y Movilidad | Movial SVA',
+  'servicios/planes-manejo-transito/index.html': 'Planes de Manejo de Tránsito y PESV en Barranquilla | Movial SVA',
+  'servicios/senalizacion-vial/index.html': 'Señalización Vial para Proyectos en Barranquilla | Movial SVA'
 };
 for (const [rel, titulo] of Object.entries(barranquilla)) {
   check(`${rel}: title de Barranquilla intacto`, (read('public/' + rel) || '').includes(`<title>${titulo}</title>`));
+}
+
+// ---------------------------------------------------------------------------
+// 5b2b. Marca "Movial SVA", pie con cobertura, páginas de ciudad y videos
+// ---------------------------------------------------------------------------
+for (const rel of todasLasPaginas) {
+  const html = read('public/' + rel) || '';
+  const pie = (html.match(/<footer>[\s\S]*?<\/footer>/) || [''])[0];
+  check(`${rel}: title con la marca "Movial SVA"`, /<title>(Movial SVA \||[^<]*\| Movial SVA<\/title>)/.test(html));
+  check(`${rel}: description sin "Movial" suelto`, !/name="description" content="[^"]*\bMovial\b(?! SVA)/.test(html));
+  check(`${rel}: schema sin NIT ni razón social`, !/"(legalName|taxID)"/.test(html));
+  check(`${rel}: schema sin name "Movial" suelto`, !/"name":\s*"Movial( SVA SAS)?"/.test(html));
+  check(`${rel}: pie con "© Movial SVA" y sin NIT ni razón social`, pie.includes('2026</span> Movial SVA</span>') && !/NIT|Sva Sas/.test(pie));
+  check(`${rel}: pie enlaza Barranquilla y Santander`, pie.includes('senalizacion-vial-barranquilla/">Barranquilla</a>') && pie.includes('senalizacion-vial-santander/">Santander</a>') && pie.includes('Todo Colombia'));
+  // Videos: no se publica una tarjeta que no reproduce
+  const seccion = (html.match(/<section[^>]*id="videos"[\s\S]*?<\/section>/) || [''])[0];
+  if (seccion) {
+    const tarjetas = [...seccion.matchAll(/<div class="video"([^>]*)>/g)].map(m => m[1]);
+    const visibles = tarjetas.filter(a => !/\shidden\b/.test(a));
+    check(`${rel}: toda tarjeta de video visible tiene data-ig o data-yt`, visibles.every(a => /data-(ig|yt)="[^"\s]+"/.test(a)));
+    check(`${rel}: la sección de videos solo se muestra con al menos un video`, /<section[^>]*\shidden[\s>]/.test(seccion) || visibles.length > 0);
+    check(`${rel}: sin MP4 alojados en el sitio`, !/\.mp4\b/i.test(seccion));
+  }
+}
+check('index.html: línea de cobertura bajo el encabezado', (indexHtml || '').includes('Base en <a href="senalizacion-vial-barranquilla/">Barranquilla</a>. Atendemos proyectos en la Costa Caribe, <a href="senalizacion-vial-santander/">Santander</a> y el resto de Colombia.'));
+check('index.html: sección de videos entre servicios y cotización', (() => { const h = indexHtml || ''; const v = h.indexOf('id="videos"'); return v > h.indexOf('id="servicios"') && v < h.indexOf('id="cotizacion"'); })());
+check('index.html: contacto y FAQ con la cobertura nueva', !/cobertura comercial en la Costa Atlántica|servicios en la Costa Atlántica:/.test(indexHtml || '') && (indexHtml || '').includes('Base en Barranquilla. Atendemos proyectos en la Costa Caribe, Santander y el resto de Colombia. Cuéntenos'));
+check('index.html: areaServed incluye Santander y Colombia', /"name": "Santander"/.test(indexHtml || '') && /"Country", "name": "Colombia"/.test(indexHtml || ''));
+check('cobertura/index.html enlaza Barranquilla y Santander', ['../senalizacion-vial-barranquilla/', '../senalizacion-vial-santander/'].every(u => (read('public/cobertura/index.html') || '').includes(`href="${u}"`)));
+{
+  const bq = read('public/senalizacion-vial-barranquilla/index.html') || '';
+  const san = read('public/senalizacion-vial-santander/index.html') || '';
+  check('Barranquilla: title pedido', bq.includes('<title>Señalización vial y demarcación en Barranquilla | Movial SVA</title>'));
+  check('Santander: title pedido', san.includes('<title>Señalización vial y demarcación en Santander | Movial SVA</title>'));
+  check('Barranquilla: incluye la sección de videos', bq.includes('id="videos"'));
+  check('Barranquilla: foto real con alt', /<img[^>]+trabajos\/demarcacion-celdas-motos-barranquilla\.webp[^>]+alt="Demarcación de parqueadero en Barranquilla - Movial SVA"/.test(bq));
+  check('Barranquilla: CTA de WhatsApp con mensaje propio', bq.includes('wa.me/573138595695?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20Barranquilla%20y%20quiero%20cotizar'));
+  check('Santander: CTA de WhatsApp con mensaje propio', san.includes('wa.me/573138595695?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20Santander%20y%20quiero%20cotizar'));
+  check('Santander: sin fotos de obra (no parecer tomadas allá)', !/images\/trabajos\//.test(san));
+  check('Santander: aclara en las preguntas que no hay sede', san.includes('<summary>¿Tienen sede en Santander?</summary>') && san.includes('No. Nuestra base está en Barranquilla'));
+  for (const [n, h] of [['Barranquilla', bq], ['Santander', san]]) check(`${n}: atiende desde la base de Barranquilla`, h.includes('Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra.'));
+  for (const [n, h] of [['Barranquilla', bq], ['Santander', san]]) {
+    check(`${n}: CTA "Cotice su proyecto hoy"`, h.includes('Cotice su proyecto hoy'));
+    check(`${n}: sin palabras prohibidas`, !/certific|cumplimiento normativo|huecos/i.test(h));
+    check(`${n}: schema con name "Movial SVA" sin dirección exacta ni NIT`, h.includes('"name":"Movial SVA"') && !/streetAddress|taxID|legalName/.test(h));
+  }
 }
 
 // ---------------------------------------------------------------------------

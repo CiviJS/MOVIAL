@@ -1623,3 +1623,49 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
 
 /* El alto ya está fijado, así que omitir el pintado no altera el scroll ni las anclas */
 .trabajo-diptico{content-visibility:auto}
+
+/* ============================================================
+   COBERTURA - Línea del hero y del pie
+   ============================================================ */
+.hero-cobertura{position:relative;max-width:60ch;margin-top:14px;padding-left:22px;font-size:.98rem;font-weight:600;color:#fff}
+.hero-cobertura::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--amarillo);box-shadow:0 0 0 4px rgba(230,180,22,.25)}
+.hero-cobertura a{color:#fff;text-decoration:underline;text-decoration-color:var(--amarillo);text-underline-offset:3px;text-decoration-thickness:2px}
+.hero-cobertura a:hover,.hero-cobertura a:focus-visible{color:var(--amarillo)}
+@media(max-width:640px){.hero-cobertura{font-size:.94rem}}
+.pie-cobertura a{color:#D6D6D4}
+
+/* ============================================================
+   VIDEOS - Miniatura liviana; el reproductor (YouTube o Instagram)
+   se carga solo al tocarla. Los MP4 no se alojan en el sitio.
+   ============================================================ */
+.videos[hidden],.video[hidden]{display:none!important}
+.videos{overflow:hidden;--wrap-pad:22px}
+@media(max-width:400px){.videos{--wrap-pad:16px}}
+/* Reemplaza la línea punteada lateral de .seccion por la franja de peligro */
+.videos::before{content:"";display:block;position:absolute;inset:0 0 auto 0;width:auto;height:10px;opacity:1;
+  background:repeating-linear-gradient(-45deg,var(--amarillo) 0 14px,var(--asfalto) 14px 28px)}
+.videos-grid{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,280px));justify-content:center;margin-top:36px}
+@media(max-width:860px){
+  .videos-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;justify-content:start;
+    overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none;
+    margin-left:calc(-1 * var(--wrap-pad,20px));margin-right:calc(-1 * var(--wrap-pad,20px));padding-left:var(--wrap-pad,20px);padding-right:var(--wrap-pad,20px);scroll-padding:0 var(--wrap-pad,20px)}
+  .videos-grid::-webkit-scrollbar{display:none}
+  .video{scroll-snap-align:start}
+}
+.video{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow-lg)}
+/* El embed de Instagram suma la cabecera y la barra de acciones al video */
+.video.video--ig{aspect-ratio:9/20;background:#fff}
+.video-btn{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:none;cursor:pointer;font:inherit}
+.video img,.video iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;display:block}
+.video-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;
+  background:var(--amarillo);box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .2s var(--ease-out)}
+.video-play::after{content:"";position:absolute;left:27px;top:21px;border-style:solid;
+  border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--asfalto)}
+.video-btn:hover .video-play,.video-btn:focus-visible .video-play{transform:scale(1.08)}
+.video-btn:focus-visible{outline:3px solid var(--amarillo);outline-offset:-3px}
+.video-titulo{position:absolute;left:0;right:0;bottom:0;padding:32px 14px 14px;text-align:left;
+  font-family:var(--texto);font-weight:700;font-size:1rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+
+/* Páginas de ciudad: pasos en tres columnas */
+@media(min-width:901px){.proceso-pasos--3{grid-template-columns:repeat(3,1fr)}}
+.tarjeta a.tarjeta-enlace{display:inline-block;margin-top:12px;font-weight:700;color:var(--asfalto);text-decoration:underline;text-decoration-color:var(--amarillo);text-underline-offset:3px;text-decoration-thickness:2px}

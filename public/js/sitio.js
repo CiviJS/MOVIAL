@@ -234,3 +234,32 @@ document.addEventListener('click', function(e){
     pagina: location.pathname
   });
 }, true);
+
+// Videos (#videos): al tocar la miniatura se carga el reproductor de YouTube o
+// Instagram. Antes no se descarga nada de terceros. Si hay data-yt, se usa YouTube.
+(function(){
+  var tarjetas = document.querySelectorAll('.video');
+  for(var i = 0; i < tarjetas.length; i++){
+    (function(tarjeta){
+      var btn = tarjeta.querySelector('.video-btn');
+      if(!btn) return;
+      btn.addEventListener('click', function(){
+        var yt = (tarjeta.getAttribute('data-yt') || '').trim();
+        var ig = (tarjeta.getAttribute('data-ig') || '').trim();
+        var src = yt
+          ? 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(yt) + '?autoplay=1&playsinline=1&rel=0'
+          : ig ? 'https://www.instagram.com/reel/' + encodeURIComponent(ig) + '/embed/' : '';
+        if(!src) return;
+        var titulo = btn.getAttribute('aria-label') || 'Video de Movial SVA';
+        var f = document.createElement('iframe');
+        f.src = src;
+        f.title = titulo;
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.setAttribute('allowfullscreen', '');
+        if(!yt) tarjeta.classList.add('video--ig');
+        tarjeta.replaceChildren(f);
+        window.movialEvento('ver_video', { video: titulo.replace(/^Ver video:\s*/, '').slice(0, 100), plataforma: yt ? 'youtube' : 'instagram', pagina: location.pathname });
+      });
+    })(tarjetas[i]);
+  }
+})();
