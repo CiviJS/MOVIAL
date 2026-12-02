@@ -1335,6 +1335,10 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://movial.com.co/proyectos-en-colombia/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://movial.com.co/senalizacion-vial-barranquilla/</loc>
     <lastmod>2026-12-01</lastmod>
     <image:image>
@@ -1352,9 +1356,5 @@
       <image:title>Celda para personas con discapacidad demarcada en Barranquilla - Movial SVA</image:title>
       <image:caption>Celda para personas con discapacidad y paso peatonal.</image:caption>
     </image:image>
-  </url>
-  <url>
-    <loc>https://movial.com.co/senalizacion-vial-santander/</loc>
-    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

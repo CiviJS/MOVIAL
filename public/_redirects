@@ -1,0 +1,3 @@
+# Redirecciones de Cloudflare (Workers static assets)
+/senalizacion-vial-santander/ /proyectos-en-colombia/ 301
+/senalizacion-vial-santander /proyectos-en-colombia/ 301
