@@ -1644,9 +1644,11 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
 /* Reemplaza la línea punteada lateral de .seccion por la franja de peligro */
 .videos::before{content:"";display:block;position:absolute;inset:0 0 auto 0;width:auto;height:10px;opacity:1;
   background:repeating-linear-gradient(-45deg,var(--amarillo) 0 14px,var(--asfalto) 14px 28px)}
-.videos-grid{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,280px));justify-content:center;margin-top:36px}
+/* Escritorio: filas de hasta 3, la última centrada (5 videos = 3 + 2) */
+.videos-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;max-width:880px;margin:36px auto 0}
+.videos-grid>.video{flex:0 1 280px}
 @media(max-width:860px){
-  .videos-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;justify-content:start;
+  .videos-grid{display:grid;max-width:none;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;justify-content:start;
     overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none;
     margin-left:calc(-1 * var(--wrap-pad,20px));margin-right:calc(-1 * var(--wrap-pad,20px));padding-left:var(--wrap-pad,20px);padding-right:var(--wrap-pad,20px);scroll-padding:0 var(--wrap-pad,20px)}
   .videos-grid::-webkit-scrollbar{display:none}

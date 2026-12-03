@@ -62,6 +62,7 @@
       </div>
       <a href="../cobertura/">Cobertura</a>
       <a href="../#proyectos">Proyectos</a>
+      <a href="#videos">Videos</a>
       <a href="../#nosotros">Nosotros</a>
       <a href="../#contacto">Contacto</a>
       <a href="../#cotizacion" class="menu-cot" id="navCot">Cotización <span class="menu-cot-cnt" id="navCotCount" aria-hidden="true">0</span><span class="sr-only" id="navCotEstado">, vacía</span></a>
@@ -165,12 +166,11 @@
     </div>
   </section>
 
-  <!-- VIDEOS: se reproducen desde Instagram o YouTube, no se alojan en el sitio.
-       Para activar una tarjeta: llene data-ig="CODIGO" (de instagram.com/reel/CODIGO/)
-       o data-yt="ID" (de youtube.com/shorts/ID) y quite su atributo hidden.
-       Con al menos una tarjeta activa, quite también el hidden de la sección.
+  <!-- VIDEOS: se reproducen desde YouTube (data-yt) o Instagram (data-ig), no se alojan en el sitio.
+       Para activar una tarjeta: llene data-yt="ID" (de youtube.com/shorts/ID)
+       o data-ig="CODIGO" (de instagram.com/reel/CODIGO/) y quite su atributo hidden.
        tests/validate.js falla si queda visible una tarjeta sin enlace. -->
-  <section class="seccion oscuro videos" id="videos" aria-labelledby="videos-titulo" hidden>
+  <section class="seccion oscuro videos" id="videos" aria-labelledby="videos-titulo">
     <span class="marcador" aria-hidden="true"></span>
     <div class="wrap">
       <div class="intro">
@@ -178,21 +178,43 @@
         <p class="lead">Así resolvemos la señalización y la demarcación en Barranquilla y la Costa.</p>
       </div>
       <div class="videos-grid">
+        <!-- Video 6 (va de primero): falta el enlace de YouTube -->
         <div class="video" data-ig="" data-yt="" hidden>
+          <button class="video-btn" type="button" aria-label="Ver video: En diciembre los niños juegan en el conjunto. ¿Los carros lo saben?">
+            <img src="../images/videos/poster-ninos-vacaciones.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+            <span class="video-play" aria-hidden="true"></span>
+            <span class="video-titulo">Niños de vacaciones en el conjunto</span>
+          </button>
+        </div>
+        <div class="video" data-ig="" data-yt="e42zT4A7nJI">
+          <button class="video-btn" type="button" aria-label="Ver video: ¿Dónde parquea alguien en silla de ruedas?">
+            <img src="../images/videos/poster-silla-de-ruedas.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+            <span class="video-play" aria-hidden="true"></span>
+            <span class="video-titulo">Parqueadero para silla de ruedas</span>
+          </button>
+        </div>
+        <div class="video" data-ig="" data-yt="Ff22J2m8BjA">
+          <button class="video-btn" type="button" aria-label="Ver video: ¿Un reductor hecho por los vecinos?">
+            <img src="../images/videos/poster-reductor-vecinos.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+            <span class="video-play" aria-hidden="true"></span>
+            <span class="video-titulo">Reductores bien hechos</span>
+          </button>
+        </div>
+        <div class="video" data-ig="" data-yt="mJAoyoBu6zM">
           <button class="video-btn" type="button" aria-label="Ver video: ¿Su parqueadero es un caos?">
             <img src="../images/videos/poster-parqueadero-caos-a.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
             <span class="video-play" aria-hidden="true"></span>
             <span class="video-titulo">Demarcación de parqueaderos</span>
           </button>
         </div>
-        <div class="video" data-ig="" data-yt="" hidden>
+        <div class="video" data-ig="" data-yt="62m-QbRTMz8">
           <button class="video-btn" type="button" aria-label="Ver video: ¿Aquí los carros pasan volando?">
             <img src="../images/videos/poster-velocidad-conjunto.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
             <span class="video-play" aria-hidden="true"></span>
             <span class="video-titulo">Reductores de velocidad</span>
           </button>
         </div>
-        <div class="video" data-ig="" data-yt="" hidden>
+        <div class="video" data-ig="" data-yt="MP0ghVsOIZU">
           <button class="video-btn" type="button" aria-label="Ver video: Cómo cotizar una señal de PARE en la página">
             <img src="../images/videos/poster-cotizador-pare.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
             <span class="video-play" aria-hidden="true"></span>

@@ -239,6 +239,16 @@ check('cobertura/index.html enlaza Barranquilla y Colombia', ['../senalizacion-v
   check('Colombia: title pedido', col.includes('<title>Señalización vial y demarcación en toda Colombia | Movial SVA</title>'));
   check('Colombia: H1 pedido', col.includes('<h1>Señalización vial y demarcación en toda Colombia</h1>'));
   check('Barranquilla: incluye la sección de videos', bq.includes('id="videos"'));
+  // Videos de YouTube activos, en el orden pedido (el de niños de vacaciones va de primero cuando llegue su enlace)
+  const ordenYT = ['e42zT4A7nJI', 'Ff22J2m8BjA', 'mJAoyoBu6zM', '62m-QbRTMz8', 'MP0ghVsOIZU'];
+  for (const [nombre, h] of [['index.html', indexHtml || ''], ['Barranquilla', bq]]) {
+    const sec = (h.match(/<section[^>]*id="videos"[\s\S]*?<\/section>/) || [''])[0];
+    const yts = [...sec.matchAll(/<div class="video"[^>]*data-yt="([^"]+)"(?![^>]*\shidden)/g)].map(m => m[1]);
+    check(`${nombre}: sección de videos visible`, sec !== '' && !/<section[^>]*\shidden[\s>]/.test(sec));
+    check(`${nombre}: los 5 videos de YouTube en orden`, yts.join(',') === ordenYT.join(','));
+    check(`${nombre}: posters de los videos existen`, [...sec.matchAll(/src="(?:\.\.\/)?(images\/videos\/[^"]+)"/g)].every(m => fileExists('public/' + m[1])));
+  }
+  check('todas las páginas tienen "Videos" en el menú', todasLasPaginas.every(rel => /<nav class="menu"[\s\S]*?#videos">Videos<\/a>/.test(read('public/' + rel) || '')));
   check('Barranquilla: foto real con alt', /<img[^>]+trabajos\/demarcacion-celdas-motos-barranquilla\.webp[^>]+alt="Demarcación de parqueadero en Barranquilla - Movial SVA"/.test(bq));
   check('Barranquilla: CTA de WhatsApp con mensaje propio', bq.includes('wa.me/573138595695?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20Barranquilla%20y%20quiero%20cotizar'));
   check('Colombia: CTA de WhatsApp con mensaje propio', col.includes('wa.me/573138595695?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20proyectos%20en%20Colombia%20y%20quiero%20cotizar'));
