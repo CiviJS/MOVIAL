@@ -230,6 +230,14 @@ check('index.html: contacto y FAQ con la cobertura nueva', !/cobertura comercial
 check('index.html: areaServed incluye Colombia', /"Country", "name": "Colombia"/.test(indexHtml || ''));
 check('ninguna página nombra Santander (pedido de Jaime)', todasLasPaginas.every(rel => !/santander/i.test(read('public/' + rel) || '')) && !/santander/i.test(sitemapXml));
 check('_redirects: /senalizacion-vial-santander/ va a /proyectos-en-colombia/ con 301', (read('public/_redirects') || '').split(/\r?\n/).includes('/senalizacion-vial-santander/ /proyectos-en-colombia/ 301'));
+// Videos de YouTube: sin Referer el reproductor muestra "Error 153"
+check('_headers: Referrer-Policy strict-origin-when-cross-origin en todo el sitio', /^\/\*\s*\r?\n\s+Referrer-Policy: strict-origin-when-cross-origin\s*$/m.test(read('public/_headers') || ''));
+check('ninguna página restringe el Referer (meta referrer)', todasLasPaginas.every(rel => !/<meta[^>]+name="referrer"[^>]+content="(no-referrer|same-origin|origin|unsafe-url)"/i.test(read('public/' + rel) || '')));
+{
+  const sjs = read('public/js/sitio.js') || '';
+  check('sitio.js: iframe de YouTube con referrerpolicy y /embed/ de youtube-nocookie', sjs.includes("'strict-origin-when-cross-origin'") && sjs.includes('https://www.youtube-nocookie.com/embed/') && sjs.includes('autoplay=1') && sjs.includes("'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'") && sjs.includes("setAttribute('allowfullscreen'"));
+  check('los reproductores no vienen en el HTML (se cargan al tocar el poster)', ['index.html', 'senalizacion-vial-barranquilla/index.html'].every(rel => !/<iframe/i.test(((read('public/' + rel) || '').match(/<section[^>]*id="videos"[\s\S]*?<\/section>/) || [''])[0])));
+}
 check('no queda la página de Santander', !fileExists('public/senalizacion-vial-santander/index.html'));
 check('cobertura/index.html enlaza Barranquilla y Colombia', ['../senalizacion-vial-barranquilla/', '../proyectos-en-colombia/'].every(u => (read('public/cobertura/index.html') || '').includes(`href="${u}"`)));
 {

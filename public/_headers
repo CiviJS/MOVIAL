@@ -1,0 +1,4 @@
+# Encabezados de Cloudflare (Workers static assets)
+# YouTube necesita el Referer del sitio para reproducir los videos embebidos (Error 153 sin él).
+/*
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -251,10 +251,19 @@ document.addEventListener('click', function(e){
           : ig ? 'https://www.instagram.com/reel/' + encodeURIComponent(ig) + '/embed/' : '';
         if(!src) return;
         var titulo = btn.getAttribute('aria-label') || 'Video de Movial SVA';
+        // Sin servidor (página abierta como archivo) no hay Referer y YouTube
+        // responde "Error 153": en ese caso se abre el video en YouTube.
+        if(yt && location.protocol === 'file:'){
+          window.open('https://www.youtube.com/shorts/' + encodeURIComponent(yt), '_blank', 'noopener');
+          return;
+        }
         var f = document.createElement('iframe');
+        // YouTube exige el Referer del sitio para reproducir embebido (Error 153 sin él)
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
         f.src = src;
         f.title = titulo;
-        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         f.setAttribute('allowfullscreen', '');
         if(!yt) tarjeta.classList.add('video--ig');
         tarjeta.replaceChildren(f);
