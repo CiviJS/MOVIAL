@@ -290,7 +290,13 @@ for (const rel of ['index.html', ...servicios]) {
   for (const depto of ['Atlántico', 'Bolívar', 'Magdalena', 'Cesar', 'La Guajira', 'Sucre', 'Córdoba']) {
     check(`${rel}: areaServed incluye ${depto}`, new RegExp(`"AdministrativeArea",\\s*"name":\\s*"${depto}"`).test(html));
   }
-  check(`${rel}: aclara que la cobertura no implica sedes`, html.includes('no implica sedes, oficinas ni personal permanente'));
+  if (rel === 'index.html') {
+    // FAQ del inicio (HTML y schema): frase pedida en vez de la aclaración de sedes
+    const frase = 'Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra.';
+    check(`${rel}: FAQ de cobertura con "llevamos el equipo hasta su obra" (HTML y schema)`, html.split(frase).length - 1 === 2 && !html.includes('no implica sedes'));
+  } else {
+    check(`${rel}: aclara que la cobertura no implica sedes`, html.includes('no implica sedes, oficinas ni personal permanente'));
+  }
 }
 for (const rel of ['cobertura/index.html', ...paginasTerritorio]) {
   check(`${rel}: sin afirmar que el DATT interviene`, !/DATT/.test(read('public/' + rel) || ''));
