@@ -218,8 +218,11 @@ for (const [rel, titulo] of Object.entries(barranquilla)) {
   check('galería: fotos en disco', imgs.every(i => fileExists('public/' + (i.match(/src="([^"]+)"/) || [])[1])));
   check('galería: sin fotos achurado-* (marcadas NO USAR)', !/achurado/i.test(sec));
   check('galería: categoría y H3 en cada tarjeta', items.every(a => cat(a) && titulo(a)));
-  const ad = items.filter(a => a.includes('data-par="antes-despues"')).map(titulo);
-  check(`galería: "Antes / Después" solo en cuadrilla de reductores y andén para rampa (${ad.join(', ')})`, ad.join('|') === 'Cuadrilla instalando reductores|Andenes de acceso 1 y 2');
+  // Regla: "Antes / Después" solo si la segunda foto se ve claramente terminada. Hoy ningún par lo cumple.
+  const ad = items.filter(a => a.includes('data-par="antes-despues"') || /data-etiqueta="(Antes|Después)"/.test(a)).map(titulo);
+  check(`galería: ninguna tarjeta dice "Antes / Después" (ningún par muestra la obra terminada) (${ad.join(', ') || 'ninguna'})`, ad.length === 0);
+  check('galería: cuadrilla de reductores y andenes 1 y 2 con "1 de 2" y categoría "Obra en curso"', ['Cuadrilla instalando reductores', 'Andenes de acceso 1 y 2'].every(t => { const a = items.find(x => titulo(x) === t) || ''; return a.includes('data-par="fotos"') && a.includes('trabajo-cambiar-txt">1 de 2') && cat(a) === 'Obra en curso'; }));
+  check('galería: ninguna foto en obra dice "terminado" en el alt (andenes 1 y 2)', !/alt="[^"]*terminad/i.test(items.find(x => titulo(x) === 'Andenes de acceso 1 y 2') || 'alt="terminad'));
   const pares = items.filter(a => (a.match(/class="trabajo-img"/g) || []).length === 2);
   check('galería: las tarjetas de dos fotos tienen etiqueta y botón para cambiar', pares.every(a => a.includes('class="trabajo-cambiar"') && (a.includes('data-etiqueta="Después"') ? a.includes('data-etiqueta="Antes"') : a.includes('data-etiqueta="1 de 2"') && a.includes('data-etiqueta="2 de 2"'))));
   const bq = items.filter(a => a.includes('<span class="trabajo-lugar">Barranquilla</span>'));
@@ -230,6 +233,8 @@ for (const [rel, titulo] of Object.entries(barranquilla)) {
   check('galería: contador del carrusel y botón "Ver más trabajos"', /<p class="trabajos-contador"[^>]*><span class="trabajos-actual">1<\/span> \/ 14<\/p>/.test(sec) && /<button class="btn btn-linea trabajos-mas"[^>]*>Ver más trabajos<\/button>/.test(sec));
   check('galería: "Cotizar un proyecto similar" al final de la sección', sec.lastIndexOf('Cotizar un proyecto similar') > sec.lastIndexOf('</article>') && sec.lastIndexOf('Cotizar un proyecto similar') > sec.indexOf('trabajos-mas'));
   const css = read('public/css/estilos.css') || '';
+  const hoverNone = [...css.matchAll(/@media\(hover:none\)\{[\s\S]*?\n\}/g)].map(m => m[0]).filter(b => b.includes('.trabajo-ver')).join('\n');
+  check('galería: en pantallas táctiles la flecha no queda blanca sin ícono al tocar', hoverNone.length > 0 && !/\.trabajo-ver\{[^}]*background:var\(--blanco\)/.test(hoverNone) && /\.trabajo-item:hover \.trabajo-ver\{[^}]*color:#fff/.test(hoverNone));
   check('galería: carrusel con scroll-snap al 85 % en celular y 3 columnas en computador', /@media\(max-width:767px\)\{[^}]*\.trabajos-red\{display:flex;[^}]*scroll-snap-type:x mandatory/.test(css) && css.includes('.trabajo-item{flex:0 0 85vw;scroll-snap-align:start}') && css.includes('@media(min-width:1024px){.trabajos-red{grid-template-columns:repeat(3,1fr)}}'));
 }
 

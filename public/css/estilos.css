@@ -1559,7 +1559,7 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
   .cat-card:hover .cat-card-img img{transform:none}
   .tarjeta:hover,.trabajo-item:hover,.producto:hover,
   .cat-card:hover{box-shadow:var(--shadow-sm)}
-  .trabajo-item:hover .trabajo-ver{transform:none;background:var(--blanco);border-color:var(--linea)}
+  .trabajo-item:hover .trabajo-ver{transform:none;background:rgba(22,24,26,.4);color:#fff;border-color:rgba(255,255,255,.35)}
   .cat-carrito:hover{box-shadow:var(--shadow-sm);background:var(--asfalto)}
   /* los chips del hero ahora son botones: necesitan objetivo táctil mínimo */
   .placa{min-height:44px}
