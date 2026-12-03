@@ -14,36 +14,6 @@
       <image:caption>Movial - Soluciones viales, señalización y demarcación en Barranquilla</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/videos/poster-ninos-vacaciones.webp</image:loc>
-      <image:title>poster-ninos-vacaciones</image:title>
-      <image:caption></image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/videos/poster-silla-de-ruedas.webp</image:loc>
-      <image:title>poster-silla-de-ruedas</image:title>
-      <image:caption></image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/videos/poster-reductor-vecinos.webp</image:loc>
-      <image:title>poster-reductor-vecinos</image:title>
-      <image:caption></image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/videos/poster-parqueadero-caos-a.webp</image:loc>
-      <image:title>poster-parqueadero-caos-a</image:title>
-      <image:caption></image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/videos/poster-velocidad-conjunto.webp</image:loc>
-      <image:title>poster-velocidad-conjunto</image:title>
-      <image:caption></image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/videos/poster-cotizador-pare.webp</image:loc>
-      <image:title>poster-cotizador-pare</image:title>
-      <image:caption></image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-1.webp</image:loc>
       <image:title>Carretera demarcada de noche</image:title>
       <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
@@ -127,6 +97,31 @@
       <image:loc>https://movial.com.co/images/senales-transito.webp</image:loc>
       <image:title>Señales de tránsito preventivas, reglamentarias e informativas</image:title>
       <image:caption>Señales de tránsito preventivas, reglamentarias e informativas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/gancho-parqueadero-caos.webp</image:loc>
+      <image:title>gancho-parqueadero-caos</image:title>
+      <image:caption></image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/gancho-silla-de-ruedas.webp</image:loc>
+      <image:title>gancho-silla-de-ruedas</image:title>
+      <image:caption></image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/gancho-ninos-vacaciones.webp</image:loc>
+      <image:title>gancho-ninos-vacaciones</image:title>
+      <image:caption></image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/gancho-velocidad-conjunto.webp</image:loc>
+      <image:title>gancho-velocidad-conjunto</image:title>
+      <image:caption></image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/gancho-reductor-vecinos.webp</image:loc>
+      <image:title>gancho-reductor-vecinos</image:title>
+      <image:caption></image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/logo-movial-grande.webp</image:loc>

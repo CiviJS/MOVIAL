@@ -235,8 +235,44 @@ document.addEventListener('click', function(e){
   });
 }, true);
 
-// Videos (#videos): al tocar la miniatura se carga el reproductor de YouTube o
-// Instagram. Antes no se descarga nada de terceros. Si hay data-yt, se usa YouTube.
+// Video de portada (MP4 propio, sin audio): con prefers-reduced-motion no
+// arranca solo (queda el poster con el botón de play). Fuera de la pantalla
+// se pausa para no gastar batería; al volver sigue, salvo que el usuario no
+// lo haya iniciado.
+(function(){
+  var v = document.querySelector('.hero-video-el');
+  if(!v) return;
+  var btn = document.querySelector('.hero-video-play');
+  var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var permitido = !quieto;
+  if(quieto){
+    v.removeAttribute('autoplay');
+    v.autoplay = false;
+    v.pause();
+    if(btn) btn.hidden = false;
+  }
+  if(btn){
+    btn.addEventListener('click', function(){
+      permitido = true;
+      btn.hidden = true;
+      v.setAttribute('controls', '');
+      var p = v.play();
+      if(p && p.catch) p.catch(function(){});
+    });
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!permitido) return;
+        if(e.isIntersecting){ var p = v.play(); if(p && p.catch) p.catch(function(){}); }
+        else v.pause();
+      });
+    }, {threshold: 0.15}).observe(v);
+  }
+})();
+
+// Videos en tarjeta (.video): al tocar la miniatura se carga el reproductor de
+// YouTube o Instagram. Antes no se descarga nada de terceros. Si hay data-yt, se usa YouTube.
 (function(){
   var tarjetas = document.querySelectorAll('.video');
   for(var i = 0; i < tarjetas.length; i++){

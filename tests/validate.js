@@ -214,18 +214,45 @@ for (const rel of todasLasPaginas) {
   check(`${rel}: schema sin name "Movial" suelto`, !/"name":\s*"Movial( SVA SAS)?"/.test(html));
   check(`${rel}: pie con "© Movial SVA" y sin NIT ni razón social`, pie.includes('2026</span> Movial SVA</span>') && !/NIT|Sva Sas/.test(pie));
   check(`${rel}: pie enlaza Barranquilla, Costa Caribe y Todo Colombia`, pie.includes('senalizacion-vial-barranquilla/">Barranquilla</a>') && pie.includes('cobertura/">Costa Caribe</a>') && pie.includes('proyectos-en-colombia/">Todo Colombia</a>'));
-  // Videos: no se publica una tarjeta que no reproduce
-  const seccion = (html.match(/<section[^>]*id="videos"[\s\S]*?<\/section>/) || [''])[0];
-  if (seccion) {
-    const tarjetas = [...seccion.matchAll(/<div class="video"([^>]*)>/g)].map(m => m[1]);
-    const visibles = tarjetas.filter(a => !/\shidden\b/.test(a));
-    check(`${rel}: toda tarjeta de video visible tiene data-ig o data-yt`, visibles.every(a => /data-(ig|yt)="[^"\s]+"/.test(a)));
-    check(`${rel}: la sección de videos solo se muestra con al menos un video`, /<section[^>]*\shidden[\s>]/.test(seccion) || visibles.length > 0);
-    check(`${rel}: sin MP4 alojados en el sitio`, !/\.mp4\b/i.test(seccion));
-  }
+  // Videos: no se publica una tarjeta que no reproduce; ya no hay bloque #videos ni "Videos" en el menú
+  const tarjetas = [...html.matchAll(/<div class="video"([^>]*)>/g)].map(m => m[1]);
+  const visibles = tarjetas.filter(a => !/\shidden\b/.test(a));
+  check(`${rel}: toda tarjeta de video visible tiene data-ig o data-yt`, visibles.every(a => /data-(ig|yt)="[^"\s]+"/.test(a)));
+  check(`${rel}: posters de las tarjetas de video existen`, [...html.matchAll(/src="((?:\.\.\/)*)(images\/videos\/[^"]+)"/g)].every(m => fileExists('public/' + m[2])));
+  check(`${rel}: sin bloque #videos ni "Videos" en el menú`, !html.includes('id="videos"') && !/#videos"/.test(html));
+  check(`${rel}: el único MP4 es el de la portada del inicio`, rel === 'index.html' ? (html.match(/\.mp4\b/gi) || []).length === 1 : !/\.mp4\b/i.test(html));
+  check(`${rel}: los reproductores de YouTube no vienen en el HTML`, !/<iframe/i.test(html));
+  check(`${rel}: pie con "Ver todos en YouTube"`, pie.includes('<a href="https://www.youtube.com/@MovialSVA" target="_blank" rel="noopener">Ver todos en YouTube</a>'));
 }
 check('index.html: línea de cobertura bajo el encabezado', (indexHtml || '').includes('Base en <a href="senalizacion-vial-barranquilla/">Barranquilla</a>. Atendemos proyectos en la Costa Caribe y en el <a href="proyectos-en-colombia/">resto del país</a>.'));
-check('index.html: sección de videos entre servicios y cotización', (() => { const h = indexHtml || ''; const v = h.indexOf('id="videos"'); return v > h.indexOf('id="servicios"') && v < h.indexOf('id="cotizacion"'); })());
+// Videos dentro de la sección que explican (pedido 2026-12-02)
+{
+  const h = indexHtml || '';
+  const seccionDe = id => (h.match(new RegExp(`<section[^>]*id="${id}"[\\s\\S]*?</section>`)) || [''])[0];
+  const hero = seccionDe('inicio');
+  const video = (hero.match(/<video[^>]*>/) || [''])[0];
+  check('portada: <video> autoplay muted loop playsinline preload="metadata" con poster', ['autoplay', 'muted', 'loop', 'playsinline', 'preload="metadata"', 'poster="images/videos/hero-cotizador.webp"'].every(a => video.includes(a)) && fileExists('public/images/videos/hero-cotizador.webp'));
+  check('portada: MP4 propio, no YouTube', hero.includes('<source src="images/videos/hero-cotizador.mp4" type="video/mp4">') && !/data-yt=|youtube-nocookie/.test(hero));
+  const mp4 = path.join(ROOT, 'public/images/videos/hero-cotizador.mp4');
+  const pesoMp4 = fs.existsSync(mp4) ? fs.statSync(mp4).size : Infinity;
+  check(`portada: video de menos de 2 MB (${(pesoMp4 / 1048576).toFixed(2)} MB)`, pesoMp4 < 2 * 1048576);
+  check('portada: "Ver con sonido" abre el Short en YouTube y enlace a "Cotizar en el catálogo"', hero.includes('href="https://www.youtube.com/shorts/MP0ghVsOIZU" target="_blank" rel="noopener">Ver con sonido</a>') && hero.includes('href="#catBloque">Cotizar en el catálogo</a>'));
+  check('portada: H1 y línea de cobertura sin cambios', hero.includes('<h1>Soluciones viales y señalización en Barranquilla</h1>') && hero.includes('class="hero-cobertura"'));
+  const sjs = read('public/js/sitio.js') || '';
+  check('sitio.js: el video de portada no arranca solo con prefers-reduced-motion', sjs.includes("v.removeAttribute('autoplay')") && sjs.includes('(prefers-reduced-motion: reduce)'));
+  // Cada video junto a su servicio
+  const productos = seccionDe('productos');
+  const filas = [...productos.matchAll(/<div class="sv-fila">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/g)].map(m => m[0]);
+  const fila = t => filas.find(f => f.includes(`<h3>${t}</h3>`)) || '';
+  check('productos: parqueadero caos y silla de ruedas en demarcación de parqueaderos', ['mJAoyoBu6zM', 'e42zT4A7nJI'].every(id => fila('Demarcación de parqueaderos').includes(`data-yt="${id}"`)));
+  check('productos: carros pasan volando en reductores', fila('Reductores de velocidad y dispositivos').includes('data-yt="62m-QbRTMz8"'));
+  check('productos: niños de vacaciones junto a reductores, oculto hasta tener enlace', /<div class="video" data-yt="" hidden>\s*<button[^>]*>\s*<img src="images\/videos\/gancho-ninos-vacaciones\.webp"/.test(fila('Reductores de velocidad y dispositivos')));
+  const faq = seccionDe('preguntas');
+  const det = (faq.match(/<details[^>]*>\s*<summary>¿Por qué no hacer un reductor por nuestra cuenta\?<\/summary>[\s\S]*?<\/details>/) || [''])[0];
+  check('FAQ: reductor por nuestra cuenta, con el video de los vecinos', det.includes('data-yt="Ff22J2m8BjA"') && det.includes('según el Manual de Señalización Vial'));
+  check('FAQ: la pregunta nueva también está en el schema', h.includes('"name": "¿Por qué no hacer un reductor por nuestra cuenta?"'));
+  check('inicio: tarjetas de YouTube solo en su sección (ninguna en servicios ni portada)', !seccionDe('servicios').includes('class="video"') && !hero.includes('class="video"'));
+}
 check('index.html: contacto y FAQ con la cobertura nueva', !/cobertura comercial en la Costa Atlántica|servicios en la Costa Atlántica:/.test(indexHtml || '') && (indexHtml || '').includes('Base en Barranquilla. Atendemos proyectos en la Costa Caribe y en el resto del país. Cuéntenos'));
 check('index.html: areaServed incluye Colombia', /"Country", "name": "Colombia"/.test(indexHtml || ''));
 check('ninguna página nombra Santander (pedido de Jaime)', todasLasPaginas.every(rel => !/santander/i.test(read('public/' + rel) || '')) && !/santander/i.test(sitemapXml));
@@ -236,7 +263,7 @@ check('ninguna página restringe el Referer (meta referrer)', todasLasPaginas.ev
 {
   const sjs = read('public/js/sitio.js') || '';
   check('sitio.js: iframe de YouTube con referrerpolicy y /embed/ de youtube-nocookie', sjs.includes("'strict-origin-when-cross-origin'") && sjs.includes('https://www.youtube-nocookie.com/embed/') && sjs.includes('autoplay=1') && sjs.includes("'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'") && sjs.includes("setAttribute('allowfullscreen'"));
-  check('los reproductores no vienen en el HTML (se cargan al tocar el poster)', ['index.html', 'senalizacion-vial-barranquilla/index.html'].every(rel => !/<iframe/i.test(((read('public/' + rel) || '').match(/<section[^>]*id="videos"[\s\S]*?<\/section>/) || [''])[0])));
+  check('sitio.js: si la página se abre como archivo, el video se abre en YouTube', sjs.includes("location.protocol === 'file:'") && sjs.includes("'https://www.youtube.com/shorts/'"));
 }
 check('no queda la página de Santander', !fileExists('public/senalizacion-vial-santander/index.html'));
 check('cobertura/index.html enlaza Barranquilla y Colombia', ['../senalizacion-vial-barranquilla/', '../proyectos-en-colombia/'].every(u => (read('public/cobertura/index.html') || '').includes(`href="${u}"`)));
@@ -246,17 +273,10 @@ check('cobertura/index.html enlaza Barranquilla y Colombia', ['../senalizacion-v
   check('Barranquilla: title pedido', bq.includes('<title>Señalización vial y demarcación en Barranquilla | Movial SVA</title>'));
   check('Colombia: title pedido', col.includes('<title>Señalización vial y demarcación en toda Colombia | Movial SVA</title>'));
   check('Colombia: H1 pedido', col.includes('<h1>Señalización vial y demarcación en toda Colombia</h1>'));
-  check('Barranquilla: incluye la sección de videos', bq.includes('id="videos"'));
-  // Videos de YouTube activos, en el orden pedido (el de niños de vacaciones va de primero cuando llegue su enlace)
-  const ordenYT = ['e42zT4A7nJI', 'Ff22J2m8BjA', 'mJAoyoBu6zM', '62m-QbRTMz8', 'MP0ghVsOIZU'];
-  for (const [nombre, h] of [['index.html', indexHtml || ''], ['Barranquilla', bq]]) {
-    const sec = (h.match(/<section[^>]*id="videos"[\s\S]*?<\/section>/) || [''])[0];
-    const yts = [...sec.matchAll(/<div class="video"[^>]*data-yt="([^"]+)"(?![^>]*\shidden)/g)].map(m => m[1]);
-    check(`${nombre}: sección de videos visible`, sec !== '' && !/<section[^>]*\shidden[\s>]/.test(sec));
-    check(`${nombre}: los 5 videos de YouTube en orden`, yts.join(',') === ordenYT.join(','));
-    check(`${nombre}: posters de los videos existen`, [...sec.matchAll(/src="(?:\.\.\/)?(images\/videos\/[^"]+)"/g)].every(m => fileExists('public/' + m[1])));
+  {
+    const lo = (bq.match(/<section[^>]*id="servicios"[\s\S]*?<\/section>/) || [''])[0];
+    check('Barranquilla: parqueadero caos y silla de ruedas dentro de "Lo que hacemos en Barranquilla"', lo.includes('<h2>Lo que hacemos en Barranquilla</h2>') && ['mJAoyoBu6zM', 'e42zT4A7nJI'].every(id => lo.includes(`data-yt="${id}"`)));
   }
-  check('todas las páginas tienen "Videos" en el menú', todasLasPaginas.every(rel => /<nav class="menu"[\s\S]*?#videos">Videos<\/a>/.test(read('public/' + rel) || '')));
   check('Barranquilla: foto real con alt', /<img[^>]+trabajos\/demarcacion-celdas-motos-barranquilla\.webp[^>]+alt="Demarcación de parqueadero en Barranquilla - Movial SVA"/.test(bq));
   check('Barranquilla: CTA de WhatsApp con mensaje propio', bq.includes('wa.me/573138595695?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20Barranquilla%20y%20quiero%20cotizar'));
   check('Colombia: CTA de WhatsApp con mensaje propio', col.includes('wa.me/573138595695?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20proyectos%20en%20Colombia%20y%20quiero%20cotizar'));
@@ -294,6 +314,7 @@ for (const rel of ['index.html', ...servicios]) {
     // FAQ del inicio (HTML y schema): frase pedida en vez de la aclaración de sedes
     const frase = 'Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra.';
     check(`${rel}: FAQ de cobertura con "llevamos el equipo hasta su obra" (HTML y schema)`, html.split(frase).length - 1 === 2 && !html.includes('no implica sedes'));
+    check(`${rel}: FAQ de cobertura menciona la base una sola vez`, !html.includes('Nuestra base está en Barranquilla y atendemos') && html.split('Sí, en la Costa Caribe (Atlántico, Bolívar, Magdalena, Cesar, La Guajira, Sucre y Córdoba) y en el resto del país. ' + frase).length - 1 === 2);
   } else {
     check(`${rel}: aclara que la cobertura no implica sedes`, html.includes('no implica sedes, oficinas ni personal permanente'));
   }

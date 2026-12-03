@@ -121,7 +121,7 @@
       "name": "¿Atienden proyectos fuera de Barranquilla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nuestra base está en Barranquilla y atendemos proyectos en la Costa Caribe (Atlántico, Bolívar, Magdalena, Cesar, La Guajira, Sucre y Córdoba) y en el resto del país. Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra."
+        "text": "Sí, en la Costa Caribe (Atlántico, Bolívar, Magdalena, Cesar, La Guajira, Sucre y Córdoba) y en el resto del país. Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra."
       }
     },
     {
@@ -154,6 +154,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Indique la ubicación, el tipo de vía o parqueadero, los metros lineales o el área aproximada y si requiere pintura en frío o termoplástico. Si no tiene las especificaciones, solicite asesoría técnica y las definimos con usted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué no hacer un reductor por nuestra cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un reductor hecho sin medidas ni señal es un riesgo para motos y carros: el conductor no lo ve a tiempo y puede perder el control. Nosotros lo hacemos según el Manual de Señalización Vial, con su señal."
       }
     },
     {
@@ -208,7 +216,6 @@
         </div>
         <a href="cobertura/">Cobertura</a>
         <a href="#proyectos">Proyectos</a>
-        <a href="#videos">Videos</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
         <a href="#cotizacion" class="menu-cot" id="navCot">
@@ -227,10 +234,11 @@
 <main id="contenido">
 
   <!-- HERO -->
-  <section class="hero" id="inicio">
+  <section class="hero hero--video" id="inicio">
     <div class="hero-foto" aria-hidden="true"></div>
     <div class="hero-velo" aria-hidden="true"></div>
-    <div class="wrap">
+    <div class="wrap hero-grid">
+      <div class="hero-texto">
       <h1>Soluciones viales y señalización en Barranquilla</h1>
       <p class="frase-marca">"Hacemos que la seguridad vial se entienda, se vea y se viva."</p>
       <p class="bajada">Demarcación, señalización vertical y horizontal, dispositivos viales e ingeniería de tránsito para municipios, concesiones, contratistas y empresas. Del diagnóstico en campo a la obra terminada.</p>
@@ -241,6 +249,21 @@
           Solicitar asesoría
         </a>
         <a class="btn btn-borde" href="#contacto">Cotizar un proyecto</a>
+      </div>
+      </div>
+      <!-- Video de portada: versión web propia (sin audio, H.264, 720x1280), no YouTube.
+           Con prefers-reduced-motion no arranca solo: sitio.js muestra el botón de play. -->
+      <div class="hero-video">
+        <div class="hero-movil">
+          <video class="hero-video-el" autoplay muted loop playsinline preload="metadata" poster="images/videos/hero-cotizador.webp" width="720" height="1280" aria-label="Video: así se cotiza una señal de PARE en el catálogo de movial.com.co">
+            <source src="images/videos/hero-cotizador.mp4" type="video/mp4">
+          </video>
+          <button class="hero-video-play" type="button" aria-label="Reproducir el video" hidden><span class="video-play" aria-hidden="true"></span></button>
+        </div>
+        <p class="hero-video-acc">
+          <a class="hero-video-sonido" href="https://www.youtube.com/shorts/MP0ghVsOIZU" target="_blank" rel="noopener">Ver con sonido</a>
+          <a class="hero-video-cat" href="#catBloque">Cotizar en el catálogo</a>
+        </p>
       </div>
       <div class="placas">
         <button type="button" class="placa" data-servicio="pesv" aria-haspopup="dialog" aria-expanded="false">
@@ -340,64 +363,6 @@
     </div>
   </section>
 
-  <!-- VIDEOS: se reproducen desde YouTube (data-yt) o Instagram (data-ig), no se alojan en el sitio.
-       Para activar una tarjeta: llene data-yt="ID" (de youtube.com/shorts/ID)
-       o data-ig="CODIGO" (de instagram.com/reel/CODIGO/) y quite su atributo hidden.
-       tests/validate.js falla si queda visible una tarjeta sin enlace. -->
-  <section class="seccion oscuro videos" id="videos" aria-labelledby="videos-titulo">
-    <span class="marcador" aria-hidden="true"></span>
-    <div class="wrap">
-      <div class="intro">
-        <h2 id="videos-titulo">Nuestros trabajos en video</h2>
-        <p class="lead">Así resolvemos la señalización y la demarcación en Barranquilla y la Costa.</p>
-      </div>
-      <div class="videos-grid">
-        <!-- Video 6 (va de primero): falta el enlace de YouTube -->
-        <div class="video" data-ig="" data-yt="" hidden>
-          <button class="video-btn" type="button" aria-label="Ver video: En diciembre los niños juegan en el conjunto. ¿Los carros lo saben?">
-            <img src="images/videos/poster-ninos-vacaciones.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-            <span class="video-play" aria-hidden="true"></span>
-            <span class="video-titulo">Niños de vacaciones en el conjunto</span>
-          </button>
-        </div>
-        <div class="video" data-ig="" data-yt="e42zT4A7nJI">
-          <button class="video-btn" type="button" aria-label="Ver video: ¿Dónde parquea alguien en silla de ruedas?">
-            <img src="images/videos/poster-silla-de-ruedas.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-            <span class="video-play" aria-hidden="true"></span>
-            <span class="video-titulo">Parqueadero para silla de ruedas</span>
-          </button>
-        </div>
-        <div class="video" data-ig="" data-yt="Ff22J2m8BjA">
-          <button class="video-btn" type="button" aria-label="Ver video: ¿Un reductor hecho por los vecinos?">
-            <img src="images/videos/poster-reductor-vecinos.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-            <span class="video-play" aria-hidden="true"></span>
-            <span class="video-titulo">Reductores bien hechos</span>
-          </button>
-        </div>
-        <div class="video" data-ig="" data-yt="mJAoyoBu6zM">
-          <button class="video-btn" type="button" aria-label="Ver video: ¿Su parqueadero es un caos?">
-            <img src="images/videos/poster-parqueadero-caos-a.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-            <span class="video-play" aria-hidden="true"></span>
-            <span class="video-titulo">Demarcación de parqueaderos</span>
-          </button>
-        </div>
-        <div class="video" data-ig="" data-yt="62m-QbRTMz8">
-          <button class="video-btn" type="button" aria-label="Ver video: ¿Aquí los carros pasan volando?">
-            <img src="images/videos/poster-velocidad-conjunto.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-            <span class="video-play" aria-hidden="true"></span>
-            <span class="video-titulo">Reductores de velocidad</span>
-          </button>
-        </div>
-        <div class="video" data-ig="" data-yt="MP0ghVsOIZU">
-          <button class="video-btn" type="button" aria-label="Ver video: Cómo cotizar una señal de PARE en la página">
-            <img src="images/videos/poster-cotizador-pare.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-            <span class="video-play" aria-hidden="true"></span>
-            <span class="video-titulo">Cotice su señal en 1 minuto</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- NUESTRO TRABAJO EN CAMPO (proyectos realizados + galería de campo) -->
   <section class="seccion blanco" id="proyectos">
@@ -777,6 +742,59 @@
 
           <p>Delineadores, reductores de velocidad, estoperoles, tachas, bolardos y paraderos, instalados con referencia al Manual de Señalización Vial.</p>
         </article>
+      </div>
+
+      <!-- Videos junto al servicio que explican: el reproductor de YouTube se carga solo al tocar la miniatura -->
+      <div class="servicio-videos">
+        <div class="sv-fila">
+          <div class="sv-texto">
+            <p class="sv-cat">Demarcación</p>
+            <h3>Demarcación de parqueaderos</h3>
+            <p>Celdas para carros y motos, pasos peatonales, senderos y la celda para personas con discapacidad cerca de la entrada. Cada vehículo tiene su lugar y el peatón llega seguro a la puerta.</p>
+            <a class="sv-enlace" href="servicios/demarcacion-vial/">Ver el servicio de demarcación</a>
+          </div>
+          <div class="sv-videos">
+            <div class="video" data-yt="mJAoyoBu6zM">
+              <button class="video-btn" type="button" aria-label="Ver video: ¿Su parqueadero es un caos?">
+                <img src="images/videos/gancho-parqueadero-caos.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+                <span class="video-play" aria-hidden="true"></span>
+                <span class="video-titulo">Así se organiza un parqueadero</span>
+              </button>
+            </div>
+            <div class="video" data-yt="e42zT4A7nJI">
+              <button class="video-btn" type="button" aria-label="Ver video: ¿Dónde parquea alguien en silla de ruedas?">
+                <img src="images/videos/gancho-silla-de-ruedas.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+                <span class="video-play" aria-hidden="true"></span>
+                <span class="video-titulo">Celda para silla de ruedas</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="sv-fila">
+          <div class="sv-texto">
+            <p class="sv-cat">Dispositivos</p>
+            <h3>Reductores de velocidad y dispositivos</h3>
+            <p>Reductores de velocidad, estoperoles y tachas con su señal, instalados según el Manual de Señalización Vial para que los carros bajen la velocidad en conjuntos y vías internas.</p>
+            <a class="sv-enlace" href="servicios/senalizacion-vial/">Ver dispositivos de seguridad vial</a>
+          </div>
+          <div class="sv-videos">
+            <!-- Falta el enlace de YouTube: llene data-yt y quite hidden -->
+            <div class="video" data-yt="" hidden>
+              <button class="video-btn" type="button" aria-label="Ver video: En diciembre los niños juegan en el conjunto. ¿Los carros lo saben?">
+                <img src="images/videos/gancho-ninos-vacaciones.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+                <span class="video-play" aria-hidden="true"></span>
+                <span class="video-titulo">Niños de vacaciones en el conjunto</span>
+              </button>
+            </div>
+            <div class="video" data-yt="62m-QbRTMz8">
+              <button class="video-btn" type="button" aria-label="Ver video: ¿Aquí los carros pasan volando?">
+                <img src="images/videos/gancho-velocidad-conjunto.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+                <span class="video-play" aria-hidden="true"></span>
+                <span class="video-titulo">Reductores de velocidad</span>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- CATÁLOGO INTERACTIVO — Preventivas / Reglamentarias / Informativas / Dispositivos / Demarcación -->
@@ -1243,7 +1261,7 @@
         </details>
         <details>
           <summary>¿Atienden proyectos fuera de Barranquilla?</summary>
-          <p>Nuestra base está en Barranquilla y atendemos proyectos en la Costa Caribe (Atlántico, Bolívar, Magdalena, Cesar, La Guajira, Sucre y Córdoba) y en el resto del país. Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra.</p>
+          <p>Sí, en la Costa Caribe (Atlántico, Bolívar, Magdalena, Cesar, La Guajira, Sucre y Córdoba) y en el resto del país. Atendemos desde nuestra base en Barranquilla y llevamos el equipo hasta su obra.</p>
           <p><a href="cobertura/">Consultar zonas de cobertura</a></p>
         </details>
         <details>
@@ -1261,6 +1279,19 @@
         <details>
           <summary>¿Qué necesito para cotizar demarcación vial?</summary>
           <p>Indique la ubicación, el tipo de vía o parqueadero, los metros lineales o el área aproximada y si requiere pintura en frío o termoplástico. Si no tiene las especificaciones, solicite asesoría técnica y las definimos con usted.</p>
+        </details>
+        <details class="faq-video">
+          <summary>¿Por qué no hacer un reductor por nuestra cuenta?</summary>
+          <p>Un reductor hecho sin medidas ni señal es un riesgo para motos y carros: el conductor no lo ve a tiempo y puede perder el control. Nosotros lo hacemos según el Manual de Señalización Vial, con su señal.</p>
+          <div class="sv-videos sv-videos--faq">
+            <div class="video" data-yt="Ff22J2m8BjA">
+              <button class="video-btn" type="button" aria-label="Ver video: ¿Un reductor hecho por los vecinos?">
+                <img src="images/videos/gancho-reductor-vecinos.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+                <span class="video-play" aria-hidden="true"></span>
+                <span class="video-titulo">¿Un reductor hecho por los vecinos?</span>
+              </button>
+            </div>
+          </div>
         </details>
         <details>
           <summary>¿Qué normativa aplican?</summary>
@@ -1311,6 +1342,7 @@
         <h3>Contacto</h3>
         <p><a href="https://wa.me/573138595695?text=Hola%20Movial%2C%20quiero%20asesor%C3%ADa%20sobre%20seguridad%20vial." target="_blank" rel="noopener">WhatsApp +57 313 859 5695</a><br>
         <a href="https://instagram.com/movial_SVA" target="_blank" rel="noopener">@movial_SVA</a><br>
+        <a href="https://www.youtube.com/@MovialSVA" target="_blank" rel="noopener">Ver todos en YouTube</a><br>
         <a href="mailto:contacto@movial.com.co">contacto@movial.com.co</a><br>
         Barranquilla, Atlántico</p>
       </div>

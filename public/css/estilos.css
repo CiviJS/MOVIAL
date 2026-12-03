@@ -1635,24 +1635,65 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
 .pie-cobertura a{color:#D6D6D4}
 
 /* ============================================================
-   VIDEOS - Miniatura liviana; el reproductor (YouTube o Instagram)
-   se carga solo al tocarla. Los MP4 no se alojan en el sitio.
+   VIDEOS - Cada video va en la sección que explica. Miniatura liviana;
+   el reproductor de YouTube se carga solo al tocarla. El único MP4 del
+   sitio es el de la portada (versión web propia, sin audio).
    ============================================================ */
-.videos[hidden],.video[hidden]{display:none!important}
-.videos{overflow:hidden;--wrap-pad:22px}
-@media(max-width:400px){.videos{--wrap-pad:16px}}
-/* Reemplaza la línea punteada lateral de .seccion por la franja de peligro */
-.videos::before{content:"";display:block;position:absolute;inset:0 0 auto 0;width:auto;height:10px;opacity:1;
-  background:repeating-linear-gradient(-45deg,var(--amarillo) 0 14px,var(--asfalto) 14px 28px)}
-/* Escritorio: filas de hasta 3, la última centrada (5 videos = 3 + 2) */
-.videos-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;max-width:880px;margin:36px auto 0}
-.videos-grid>.video{flex:0 1 280px}
-@media(max-width:860px){
-  .videos-grid{display:grid;max-width:none;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;justify-content:start;
-    overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none;
-    margin-left:calc(-1 * var(--wrap-pad,20px));margin-right:calc(-1 * var(--wrap-pad,20px));padding-left:var(--wrap-pad,20px);padding-right:var(--wrap-pad,20px);scroll-padding:0 var(--wrap-pad,20px)}
-  .videos-grid::-webkit-scrollbar{display:none}
-  .video{scroll-snap-align:start}
+.video[hidden]{display:none!important}
+
+/* --- Portada con video (solo el inicio: .hero--video) --- */
+.hero--video .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"texto video" "placas video";column-gap:56px;align-items:center}
+.hero--video .hero-texto{grid-area:texto;min-width:0}
+.hero--video .placas{grid-area:placas;align-self:start}
+.hero-video{grid-area:video;display:flex;flex-direction:column;align-items:center;gap:14px}
+/* Marco tipo celular; el alto nunca pasa del de la pantalla */
+.hero-movil{position:relative;padding:22px 9px;border-radius:36px;background:#0B0C0D;
+  box-shadow:0 0 0 2px rgba(255,255,255,.16),0 28px 60px rgba(0,0,0,.55)}
+.hero-movil::before{content:"";position:absolute;top:9px;left:50%;width:54px;height:5px;margin-left:-27px;border-radius:3px;background:#2B2E32}
+.hero-video-el{display:block;height:max(340px,min(560px,calc(100svh - 300px)));width:auto;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:#F1EFE9}
+.hero-video-play{position:absolute;inset:22px 9px;border:0;padding:0;border-radius:24px;background:rgba(0,0,0,.12);cursor:pointer}
+.hero-video-play:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px}
+.hero-video-acc{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;margin:0;font-size:.88rem;font-weight:600}
+.hero-video-sonido{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:5px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.4);color:#fff;text-decoration:none;transition:background .18s var(--ease-out),color .18s var(--ease-out)}
+.hero-video-sonido::before{content:"";width:0;height:0;border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent var(--amarillo)}
+.hero-video-sonido:hover,.hero-video-sonido:focus-visible{background:var(--amarillo);color:var(--asfalto)}
+.hero-video-sonido:hover::before,.hero-video-sonido:focus-visible::before{border-left-color:var(--asfalto)}
+.hero-video-cat{color:#fff;text-decoration:underline;text-decoration-color:var(--amarillo);text-underline-offset:3px;text-decoration-thickness:2px}
+.hero-video-cat:hover,.hero-video-cat:focus-visible{color:var(--amarillo)}
+@media(max-width:900px){
+  /* Celular y tableta: título y botones primero, el video debajo y luego las placas */
+  .hero--video .hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"texto" "video" "placas"}
+  .hero-video{margin-top:30px}
+  .hero-movil{padding:16px 7px;border-radius:30px}
+  .hero-movil::before{top:6px;width:44px;height:4px;margin-left:-22px}
+  .hero-video-el{width:min(72vw,330px);height:auto;border-radius:20px}
+  .hero-video-play{inset:16px 7px;border-radius:20px}
+}
+
+/* --- Tarjeta de video al lado del texto del servicio --- */
+.servicio-videos{display:grid;gap:24px;margin-top:40px}
+.sv-fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:center;padding:28px 32px;
+  background:var(--hueso);border:1px solid var(--linea);border-radius:16px}
+.sv-cat{margin:0 0 6px;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--concreto)}
+.sv-cat::before{content:"";display:inline-block;width:18px;height:4px;margin-right:8px;vertical-align:middle;border-radius:2px;background:var(--amarillo)}
+.sv-texto h3{margin:0}
+.sv-texto p:not(.sv-cat){margin:10px 0 0;color:var(--concreto);max-width:56ch;line-height:1.65}
+/* Subrayado dibujado (no text-decoration): una sola línea continua, sin cortes entre palabras */
+.sv-enlace{display:inline-block;margin-top:14px;padding-bottom:3px;font-weight:700;color:var(--asfalto);text-decoration:none;
+  background:linear-gradient(var(--amarillo),var(--amarillo)) left bottom/100% 2px no-repeat}
+.sv-enlace:hover,.sv-enlace:focus-visible{background-size:100% 4px}
+.sv-videos{display:flex;gap:16px}
+.sv-videos .video{flex:none;width:190px}
+.sv-videos--faq{margin:0 0 20px}
+.sv-videos--faq .video{width:200px}
+@media(max-width:767px){
+  /* Celular: debajo del texto, cada video a ~60% del ancho y centrado; si hay dos, se deslizan de lado */
+  .sv-fila{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px 18px}
+  .sv-videos{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -18px;padding:4px 18px 8px}
+  .sv-videos::-webkit-scrollbar{display:none}
+  .sv-videos::before,.sv-videos::after{content:"";flex:1 0 0}
+  .sv-videos .video,.sv-videos--faq .video{width:60vw;max-width:300px;scroll-snap-align:center}
+  .sv-videos--faq{margin:0 -16px 20px;padding:4px 16px 8px}
 }
 .video{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow-lg)}
 /* El embed de Instagram suma la cabecera y la barra de acciones al video */
