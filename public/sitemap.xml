@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://movial.com.co/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <image:image>
       <image:loc>https://movial.com.co/images/hero-bg.webp</image:loc>
       <image:title>Soluciones viales y señalización en Barranquilla</image:title>
@@ -12,6 +12,21 @@
       <image:loc>https://movial.com.co/images/logo-movial.webp</image:loc>
       <image:title>Movial - Soluciones viales, señalización y demarcación en Barranquilla</image:title>
       <image:caption>Movial - Soluciones viales, señalización y demarcación en Barranquilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/poster-ninos-vacaciones.webp</image:loc>
+      <image:title>poster-ninos-vacaciones</image:title>
+      <image:caption></image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/poster-silla-de-ruedas.webp</image:loc>
+      <image:title>poster-silla-de-ruedas</image:title>
+      <image:caption></image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/videos/poster-reductor-vecinos.webp</image:loc>
+      <image:title>poster-reductor-vecinos</image:title>
+      <image:caption></image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/videos/poster-parqueadero-caos-a.webp</image:loc>
@@ -1241,7 +1256,7 @@
   </url>
   <url>
     <loc>https://movial.com.co/servicios/demarcacion-vial/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/bifurcacion-vial-cebreado-nocturno.webp</image:loc>
       <image:title>Cebreado en una bifurcación vial durante la noche</image:title>
@@ -1260,7 +1275,7 @@
   </url>
   <url>
     <loc>https://movial.com.co/servicios/estudios-transito-barranquilla/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <image:image>
       <image:loc>https://movial.com.co/images/servicios-estudios.webp</image:loc>
       <image:title>Estudios de tránsito y movilidad en Barranquilla</image:title>
@@ -1269,11 +1284,11 @@
   </url>
   <url>
     <loc>https://movial.com.co/servicios/pesv-barranquilla/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/servicios/planes-manejo-transito/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/cuadrilla-instalando-reductores.webp</image:loc>
       <image:title>Planes de Manejo de Tránsito (PMT) y PESV en Barranquilla</image:title>
@@ -1282,7 +1297,7 @@
   </url>
   <url>
     <loc>https://movial.com.co/servicios/senalizacion-vial/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-1.webp</image:loc>
       <image:title>Estoperoles reflectivos instalados sobre el pavimento</image:title>
@@ -1296,51 +1311,51 @@
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/atlantico/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/bolivar/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/cartagena/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/cesar/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/cordoba/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/la-guajira/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/magdalena/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/santa-marta/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/cobertura/sucre/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/proyectos-en-colombia/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://movial.com.co/senalizacion-vial-barranquilla/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/demarcacion-celdas-motos-barranquilla.webp</image:loc>
       <image:title>Demarcación de parqueadero en Barranquilla - Movial SVA</image:title>
