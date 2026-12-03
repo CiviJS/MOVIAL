@@ -554,117 +554,80 @@ header{
 }
 
 /* ============================================================
-   PROYECTOS - Tarjetas partidas en diagonal (split diagonal)
-   Cada tarjeta es un "cuadro partido": dos fotos de campo enmascaradas
-   con clip-path forman dos mitades triangulares (superior/izquierda y
-   inferior/derecha) separadas por una banda diagonal de espacio
-   negativo (el fondo del dipitico se asoma en la costura). El titulo
-   y la categoria flotan en la parte inferior sobre un degradado sutil.
-   En escritorio: rejilla fluida de 2 columnas con corte alternado
-   (espejo en las tarjetas pares). En movil: 1 columna, mismo corte.
-   Entrada con fade-in + translateY(32px) escalonado (--i) al hacer
-   scroll. Hover: las mitades se separan + zoom coordinado 1.05.
-   Clic en cualquier mitad o icono = lightbox.
+   NUESTRO TRABAJO EN CAMPO - una tarjeta por trabajo.
+   Foto 4:3 con categoría y título sobre un degradado. En las tarjetas
+   de dos fotos, tocar la foto cambia entre ellas (etiqueta "Antes /
+   Después" o "1 de 2"). Celular (< 768 px): carrusel horizontal con
+   scroll-snap y contador. Desde 768 px: rejilla (2 columnas; 3 desde
+   1024 px) con 6 tarjetas visibles y "Ver más trabajos".
+   La flecha amplía la foto visible en el lightbox.
    ============================================================ */
-.trabajos-red{
-  display:grid;grid-template-columns:1fr;gap:24px;margin-top:40px;
-}
-.trabajo-item{
-  position:relative;
-  background:var(--blanco);border:1px solid var(--linea);
-  border-radius:14px;overflow:hidden;
-  box-shadow:var(--shadow-sm);
-}
-/* Oculta las tarjetas SOLO cuando el JS activo lo pide (html.reveal):
-   sin JS o con movimiento reducido quedan siempre visibles. */
-html.reveal .trabajo-item{
-  opacity:0;transform:translateY(32px);
-  transition:opacity .7s ease-out, transform .7s ease-out, box-shadow .35s ease-out;
-  transition-delay:calc(var(--i,0)*80ms);
-}
-html.reveal .trabajo-item.visible{opacity:1;transform:none;box-shadow:var(--shadow-sm)}
+.trabajos-red{display:grid;grid-template-columns:1fr;gap:24px;margin-top:40px}
+.trabajo-item{position:relative;background:var(--asfalto);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+/* Entrada al hacer scroll (solo en rejilla; sin JS o con movimiento reducido quedan visibles) */
+html.reveal .trabajo-item{opacity:0;transform:translateY(32px);
+  transition:opacity .7s ease-out, transform .7s ease-out, box-shadow .35s ease-out;transition-delay:calc(var(--i,0)*80ms)}
+html.reveal .trabajo-item.visible{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   .trabajo-item{opacity:1 !important;transform:none !important;transition:none !important}
-  .trabajo-item:hover .trabajo-foto{transform:none !important}
-  .trabajo-item:hover .trabajo-img{transform:none !important}
+  .trabajo-img,.trabajo-foto{transition:none !important}
 }
-/* Dipitico: caja de las dos fotos; su fondo se asoma en la costura. */
-.trabajo-diptico{
-  position:relative;height:280px;margin:0;overflow:hidden;
-  background:var(--linea);
-}
-.trabajo-foto{
-  position:absolute;inset:0;margin:0;overflow:hidden;
-  background:var(--asfalto);
-}
-/* Corte diagonal superior/izquierda: la hipotenusa retrocede 18px
-   dejando una banda de espacio negativo entre las dos mitades. */
-.trabajo-foto--a{clip-path:polygon(0 0, calc(100% - 18px) 0, 0 100%)}
-.trabajo-foto--b{clip-path:polygon(100% 0, 100% 100%, 18px 100%)}
-/* Tarjetas pares: el corte se espeja para ritmo alternado. */
-.trabajo-item--espejo .trabajo-foto--a{clip-path:polygon(100% 0, 18px 0, 100% 100%)}
-.trabajo-item--espejo .trabajo-foto--b{clip-path:polygon(0 100%, 0 0, calc(100% - 18px) 100%)}
-/* Tarjeta de una sola foto: la imagen ocupa todo el marco, sin corte ni espacio vacío. */
-.trabajo-foto--unica{clip-path:none}
-.trabajo-img{
-  display:block;width:100%;height:100%;
-  object-fit:cover;object-position:center;
-  cursor:zoom-in;
-  transition:transform .5s ease;
-}
-.trabajo-foto{
-  transition:transform .45s ease;
-}
-/* Texto flotante en la parte inferior sobre un degradado sutil. */
-.trabajo-info{
-  position:absolute;left:0;right:0;bottom:0;
-  display:flex;align-items:flex-end;gap:14px;
-  padding:24px 20px 18px;
-  background:linear-gradient(to top, rgba(22,24,26,.82), rgba(22,24,26,.35) 62%, rgba(22,24,26,0));
-  color:#fff;
-}
+.trabajo-marco{position:relative;aspect-ratio:4/3;overflow:hidden}
+.trabajo-foto{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .35s ease}
+.trabajo-foto--activa{opacity:1}
+.trabajo-img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .5s ease}
+.trabajo-item--par .trabajo-marco{cursor:pointer}
+.trabajo-item:not(.trabajo-item--par) .trabajo-img{cursor:zoom-in}
+/* Etiqueta "Antes / Después" o "1 de 2": también es el botón para cambiar de foto */
+.trabajo-cambiar{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:5px 11px;
+  border:0;border-radius:999px;background:var(--amarillo);color:var(--asfalto);font:700 .76rem/1 var(--texto);letter-spacing:.02em;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.trabajo-cambiar:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.trabajo-lugar{position:absolute;top:12px;right:12px;z-index:2;padding:5px 11px;border-radius:999px;background:rgba(22,24,26,.78);color:#fff;font:700 .76rem/1 var(--texto);letter-spacing:.02em;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.trabajo-info{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;align-items:flex-end;gap:14px;padding:34px 18px 16px;
+  background:linear-gradient(to top, rgba(22,24,26,.88), rgba(22,24,26,.4) 62%, rgba(22,24,26,0));color:#fff;pointer-events:none}
 .trabajo-info-bloque{flex:1;min-width:0}
+.trabajo-ver{pointer-events:auto}
 /* Datos del proyecto: se muestran solo cuando se quita el atributo hidden */
 .trabajo-meta:not([hidden]){display:flex;flex-wrap:wrap;gap:2px 10px;margin:6px 0 0;font-size:.78rem;color:#D6D6D4}
 .trabajo-meta dt{font-weight:600}
 .trabajo-meta dt::after{content:":"}
 .trabajo-meta dd{margin:0}
 #testimonios blockquote{margin:0 0 14px;font-style:italic}
-.trabajo-cat{
-  margin:0 0 4px;font-size:.75rem;font-weight:700;line-height:1.3;
-  letter-spacing:.1em;text-transform:uppercase;color:var(--amarillo);
-}
-.trabajo-titulo{
-  margin:0;font-size:1.05rem;line-height:1.3;color:#fff;
-  text-shadow:0 1px 2px rgba(0,0,0,.4);
-}
-.trabajo-ver{
-  flex:none;width:40px;height:40px;border-radius:50%;
-  display:grid;place-items:center;cursor:pointer;
-  padding:0;border:1px solid rgba(255,255,255,.35);
-  background:rgba(22,24,26,.4);color:#fff;font:inherit;
+.trabajo-cat{margin:0 0 4px;font-size:.75rem;font-weight:700;line-height:1.3;letter-spacing:.1em;text-transform:uppercase;color:var(--amarillo)}
+.trabajo-titulo{margin:0;font-size:1.05rem;line-height:1.3;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.trabajo-ver{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:zoom-in;
+  padding:0;border:1px solid rgba(255,255,255,.35);background:rgba(22,24,26,.4);color:#fff;font:inherit;
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-  transition:background .3s ease,color .3s ease,border-color .3s ease,transform .3s ease;
-}
+  transition:background .3s ease,color .3s ease,border-color .3s ease,transform .3s ease}
 .trabajo-ver:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px}
+.trabajos-contador{margin:14px 0 0;text-align:center;font-weight:700;font-size:.9rem;color:var(--concreto);font-variant-numeric:tabular-nums}
+.trabajos-mas-caja{text-align:center;margin-top:28px}
+.trabajos-mas[hidden],.trabajos-mas-caja:has(.trabajos-mas[hidden]){display:none}
 
-/* Escritorio (md+): rejilla fluida de 2 columnas. */
-@media(min-width:768px){
-  .trabajos-red{grid-template-columns:repeat(2,1fr);gap:32px}
-  .trabajo-diptico{height:300px}
-}
-/* Movil: recorte diagonal vertical simplificado, con proporcion. */
+/* Celular: carrusel horizontal, tarjetas al 85 % y un pedazo de la siguiente */
 @media(max-width:767px){
-  .trabajo-diptico{height:min(340px, 78vw)}
+  .trabajos-red{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;
+    margin-left:-20px;margin-right:-20px;padding:4px 20px 10px;scroll-padding:0 20px}
+  .trabajos-red::-webkit-scrollbar{display:none}
+  .trabajo-item{flex:0 0 85vw;scroll-snap-align:start}
+  html.reveal .trabajo-item{opacity:1;transform:none;transition:none}
+  .trabajos-contador:not([hidden]){display:block}
+  .trabajos-mas-caja{display:none}
 }
+/* Rejilla: 2 columnas en tableta, 3 en computador; 6 visibles hasta "Ver más trabajos" */
+@media(min-width:768px){
+  .trabajos-red{grid-template-columns:repeat(2,1fr);gap:24px}
+  .trabajos-red:not(.desplegada) .trabajo-item:nth-child(n+7){display:none}
+  .trabajos-contador{display:none}
+}
+@media(min-width:1024px){.trabajos-red{grid-template-columns:repeat(3,1fr)}}
 
-/* Hover solo con puntero: las mitades se separan + zoom coordinado. */
+/* Hover solo con puntero */
 @media(hover:hover){
   .trabajo-item:hover{box-shadow:0 20px 25px -5px rgba(22,24,26,.16),0 10px 10px -5px rgba(22,24,26,.08)}
-  .trabajo-item:hover .trabajo-foto--a{transform:translate(-7px,-7px)}
-  .trabajo-item:hover .trabajo-foto--b{transform:translate(7px,7px)}
-  .trabajo-item:hover .trabajo-img{transform:scale(1.05)}
-  .trabajo-item:hover .trabajo-ver{background:var(--amarillo);color:var(--asfalto);border-color:transparent;transform:translateX(3px)}
+  .trabajo-item:hover .trabajo-img{transform:scale(1.04)}
+  .trabajo-item:hover .trabajo-ver{background:var(--amarillo);color:var(--asfalto);border-color:transparent}
 }
 /* ============================================================
    LIGHTBOX de #proyectos - Vista ampliada flotante
@@ -1596,8 +1559,6 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
   .cat-card:hover .cat-card-img img{transform:none}
   .tarjeta:hover,.trabajo-item:hover,.producto:hover,
   .cat-card:hover{box-shadow:var(--shadow-sm)}
-  .trabajo-item:hover .trabajo-foto--a,
-  .trabajo-item:hover .trabajo-foto--b{transform:none}
   .trabajo-item:hover .trabajo-ver{transform:none;background:var(--blanco);border-color:var(--linea)}
   .cat-carrito:hover{box-shadow:var(--shadow-sm);background:var(--asfalto)}
   /* los chips del hero ahora son botones: necesitan objetivo táctil mínimo */
@@ -1622,7 +1583,7 @@ body.capa-abierta .flotante{opacity:0;pointer-events:none}
 }
 
 /* El alto ya está fijado, así que omitir el pintado no altera el scroll ni las anclas */
-.trabajo-diptico{content-visibility:auto}
+
 
 /* ============================================================
    COBERTURA - Línea del hero y del pie

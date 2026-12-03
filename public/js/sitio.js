@@ -112,7 +112,7 @@ if(tarjetas.length){
       });
     }, {threshold: 0.12});
     tarjetas.forEach(function(t, i){
-      t.style.setProperty('--i', String(i));
+      t.style.setProperty('--i', String(i % 3));
       revelador.observe(t);
     });
   } else {
@@ -166,15 +166,19 @@ if(tarjetas.length){
     pintar((indice + paso + fichas.length) % fichas.length);
   }
 
+  // En las tarjetas de una foto, tocar la foto la amplía; en las de dos fotos,
+  // tocarla cambia de foto (ver la galería más abajo) y la flecha amplía la visible.
   fichas.forEach(function(im, i){
     im.addEventListener('click', function(){
-      abrir(i, im.closest('.trabajo-item').querySelector('.trabajo-ver'));
+      var item = im.closest('.trabajo-item');
+      if(item.classList.contains('trabajo-item--par')) return;
+      abrir(i, item.querySelector('.trabajo-ver'));
     });
   });
   document.querySelectorAll('#proyectos .trabajo-ver').forEach(function(btn){
     btn.addEventListener('click', function(){
       var item = btn.closest('.trabajo-item');
-      var im = item.querySelector('.trabajo-img');
+      var im = item.querySelector('.trabajo-foto--activa .trabajo-img') || item.querySelector('.trabajo-img');
       abrir(fichas.indexOf(im), btn);
     });
   });
@@ -234,6 +238,64 @@ document.addEventListener('click', function(e){
     pagina: location.pathname
   });
 }, true);
+
+// Galería de #proyectos: cambio de foto en las tarjetas de dos fotos,
+// contador del carrusel en celular y "Ver más trabajos" en computador.
+(function(){
+  var red = document.getElementById('trabajosRed');
+  if(!red) return;
+  var items = Array.prototype.slice.call(red.querySelectorAll('.trabajo-item'));
+
+  items.forEach(function(item){
+    if(!item.classList.contains('trabajo-item--par')) return;
+    var figs = item.querySelectorAll('.trabajo-foto');
+    var btn = item.querySelector('.trabajo-cambiar');
+    var txt = item.querySelector('.trabajo-cambiar-txt');
+    var antesDespues = item.getAttribute('data-par') === 'antes-despues';
+    var i = 0;
+    item.querySelector('.trabajo-marco').addEventListener('click', function(e){
+      if(e.target.closest('.trabajo-ver')) return;
+      figs[i].classList.remove('trabajo-foto--activa');
+      i = (i + 1) % figs.length;
+      figs[i].classList.add('trabajo-foto--activa');
+      if(txt) txt.textContent = figs[i].getAttribute('data-etiqueta') || '';
+      if(btn) btn.setAttribute('aria-label', antesDespues ? (i === 0 ? 'Ver la foto de antes' : 'Ver la foto de después') : 'Ver la otra foto');
+    });
+  });
+
+  // Contador "3 / 14" del carrusel (solo se ve en celular)
+  var contador = document.querySelector('.trabajos-contador');
+  var actual = contador ? contador.querySelector('.trabajos-actual') : null;
+  if(contador && actual && items.length > 1){
+    contador.hidden = false;
+    var pendiente = false;
+    red.addEventListener('scroll', function(){
+      if(pendiente) return;
+      pendiente = true;
+      requestAnimationFrame(function(){
+        pendiente = false;
+        var paso = (items[1].offsetLeft - items[0].offsetLeft) || 1;
+        var n = Math.round(red.scrollLeft / paso) + 1;
+        if(red.scrollLeft + red.clientWidth >= red.scrollWidth - 2) n = items.length;
+        actual.textContent = String(Math.min(items.length, Math.max(1, n)));
+      });
+    }, {passive: true});
+  }
+
+  // "Ver más trabajos": en computador el CSS muestra 6 tarjetas hasta tocarlo
+  // (sin JS, un <noscript> las muestra todas). Las ocultas no descargan sus fotos.
+  var mas = document.querySelector('.trabajos-mas');
+  if(mas && items.length > 6){
+    mas.hidden = false;
+    mas.addEventListener('click', function(){
+      red.classList.add('desplegada');
+      mas.setAttribute('aria-expanded', 'true');
+      mas.hidden = true;
+      var siguiente = items[6].querySelector('.trabajo-cambiar, .trabajo-ver');
+      if(siguiente) siguiente.focus({preventScroll: true});
+    });
+  }
+})();
 
 // Video de portada (MP4 propio, sin audio): con prefers-reduced-motion no
 // arranca solo (queda el poster con el botón de play). Fuera de la pantalla

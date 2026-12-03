@@ -373,238 +373,283 @@
         <p class="lead">Trabajo real en vías públicas y privadas: señalización, demarcación y mobiliario urbano. Estas son las intervenciones que ejecutamos y las fotos de campo que respaldan cada proyecto.</p>
       </div>
 
-      <!-- Tarjetas partidas en diagonal: cada tarjeta es un "cuadro
-           partido" con dos fotos de campo (imagenes/trabajos) enmascaradas
-           con clip-path, separadas por una banda diagonal de espacio
-           negativo. El titulo y la categoria flotan en la parte inferior
-           sobre un degradado sutil. Rejilla de 1 columna en movil y
-           2 columnas en escritorio con corte alternado (espejo). Entrada
-           con fade-in + translateY escalonado al hacer scroll
-           (IntersectionObserver). Hover: las mitades se separan + zoom
-           coordinado. Clic en cualquier mitad o icono = lightbox. -->
+      <!-- Galería: una tarjeta por trabajo. En las de dos fotos, al tocar la foto
+           cambia entre las dos ("Antes / Después" solo en pares en proceso -> terminado;
+           "1 de 2" en los demás). Celular (< 768 px): carrusel con scroll-snap y contador.
+           Computador: 3 columnas, 6 visibles y "Ver más trabajos". Todas las fotos
+           siguen en el HTML con alt, width/height y loading="lazy" (menos la primera). -->
       <!-- Prueba social: cada tarjeta tiene un bloque .trabajo-meta oculto. Para mostrarlo, complete los [PENDIENTE] con datos reales y quite el atributo hidden. -->
-      <div class="trabajos-red">
-        <article class="trabajo-item" data-pie="Demarcación y señalización horizontal ejecutadas en jornada nocturna">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="900" width="1200" class="trabajo-img" src="images/trabajos/carretera-demarcada-noche-1.webp" srcset="images/trabajos/carretera-demarcada-noche-1-720.webp 720w, images/trabajos/carretera-demarcada-noche-1.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Carretera demarcada de noche" loading="lazy" decoding="async">
+      <div class="trabajos-red" id="trabajosRed">
+        <article class="trabajo-item trabajo-item--par" data-pie="Cuadrilla en obra durante la instalación de reductores de velocidad" data-par="antes-despues">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="Después">
+              <img height="912" width="1166" class="trabajo-img" src="images/trabajos/cuadrilla-instalando-reductores.webp" srcset="images/trabajos/cuadrilla-instalando-reductores-720.webp 720w, images/trabajos/cuadrilla-instalando-reductores.webp 1166w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Cuatro trabajadores colocando reductores de velocidad" decoding="async">
             </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/carretera-demarcada-noche-2.webp" srcset="images/trabajos/carretera-demarcada-noche-2-720.webp 720w, images/trabajos/carretera-demarcada-noche-2.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Carretera con señalización horizontal de noche" loading="lazy" decoding="async">
+            <figure class="trabajo-foto" data-etiqueta="Antes">
+              <img height="896" width="1195" class="trabajo-img" src="images/trabajos/cuadrilla-iniciando-reductores.webp" srcset="images/trabajos/cuadrilla-iniciando-reductores-720.webp 720w, images/trabajos/cuadrilla-iniciando-reductores.webp 1195w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Cuatro trabajadores iniciando la instalación de reductores de velocidad" loading="lazy" decoding="async">
             </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Nocturno</p>
-                <h3 class="trabajo-titulo">Demarcación y señalización horizontal de noche</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Demarcación y señalización horizontal de noche"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item trabajo-item--espejo" data-pie="Cebreado y demarcación de cruces y bifurcaciones en vía nocturna">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="1200" width="900" class="trabajo-img" src="images/trabajos/bifurcacion-vial-cebreado-nocturno.webp" srcset="images/trabajos/bifurcacion-vial-cebreado-nocturno-720.webp 720w, images/trabajos/bifurcacion-vial-cebreado-nocturno.webp 900w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Bifurcación vial con cebreado nocturno" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="900" width="1200" class="trabajo-img" src="images/trabajos/demarcacion-cruces-cebra-nocturna.webp" srcset="images/trabajos/demarcacion-cruces-cebra-nocturna-720.webp 720w, images/trabajos/demarcacion-cruces-cebra-nocturna.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Demarcación vial y cruces de cebra nocturnos" loading="lazy" decoding="async">
-            </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Nocturno</p>
-                <h3 class="trabajo-titulo">Bifurcaciones y cruces de cebra de noche</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Bifurcaciones y cruces de cebra de noche"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item" data-pie="Estoperoles reflectivos colocados y puestos en servicio en vía principal">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="865" width="1200" class="trabajo-img" src="images/trabajos/estoperoles-en-instalacion.webp" srcset="images/trabajos/estoperoles-en-instalacion-720.webp 720w, images/trabajos/estoperoles-en-instalacion.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Estoperoles plásticos siendo instalados en la vía" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="584" width="847" class="trabajo-img" src="images/trabajos/estoperoles-instalados-1.webp" srcset="images/trabajos/estoperoles-instalados-1-720.webp 720w, images/trabajos/estoperoles-instalados-1.webp 847w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Estoperoles plásticos instalados en la vía" loading="lazy" decoding="async">
-            </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Dispositivos</p>
-                <h3 class="trabajo-titulo">Instalación de estoperoles en vía principal</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Instalación de estoperoles en vía principal"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item trabajo-item--espejo" data-pie="Dispositivos de seguridad vial instalados en la calzada">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/estoperoles-instalados-2.webp" srcset="images/trabajos/estoperoles-instalados-2-720.webp 720w, images/trabajos/estoperoles-instalados-2.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Estoperoles instalados en la vía" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/calle-con-reductores-velocidad.webp" srcset="images/trabajos/calle-con-reductores-velocidad-720.webp 720w, images/trabajos/calle-con-reductores-velocidad.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Vía con reductores de velocidad instalados vistos desde la distancia" loading="lazy" decoding="async">
-            </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Dispositivos</p>
-                <h3 class="trabajo-titulo">Estoperoles y reductores instalados</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Estoperoles y reductores instalados"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item" data-pie="Marcas direccionales y reductores de velocidad en zona urbana">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/demarcacion-flecha.webp" srcset="images/trabajos/demarcacion-flecha-720.webp 720w, images/trabajos/demarcacion-flecha.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Flecha demarcada en la calzada" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/reductores-velocidad.webp" srcset="images/trabajos/reductores-velocidad-720.webp 720w, images/trabajos/reductores-velocidad.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Reductores de velocidad instalados en la calzada" loading="lazy" decoding="async">
-            </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Demarcación</p>
-                <h3 class="trabajo-titulo">Marcas viales y reductores de velocidad</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Marcas viales y reductores de velocidad"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item trabajo-item--espejo" data-pie="Señales de tránsito instaladas por el personal de campo">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="1195" width="896" class="trabajo-img" src="images/trabajos/trabajador-instalando-senal.webp" srcset="images/trabajos/trabajador-instalando-senal-720.webp 720w, images/trabajos/trabajador-instalando-senal.webp 896w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Trabajador instalando señal de tránsito en vía pública" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="1195" width="896" class="trabajo-img" src="images/trabajos/tres-trabajadores-instalando-senal.webp" srcset="images/trabajos/tres-trabajadores-instalando-senal-720.webp 720w, images/trabajos/tres-trabajadores-instalando-senal.webp 896w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Tres trabajadores instalando señal de tránsito en vía pública" loading="lazy" decoding="async">
-            </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Señalización</p>
-                <h3 class="trabajo-titulo">Instalación de señales de tránsito</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Instalación de señales de tránsito"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item" data-pie="Cuadrilla en obra durante la instalación de reductores de velocidad">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="896" width="1195" class="trabajo-img" src="images/trabajos/cuadrilla-iniciando-reductores.webp" srcset="images/trabajos/cuadrilla-iniciando-reductores-720.webp 720w, images/trabajos/cuadrilla-iniciando-reductores.webp 1195w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Cuatro trabajadores iniciando la instalación de reductores de velocidad" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="912" width="1166" class="trabajo-img" src="images/trabajos/cuadrilla-instalando-reductores.webp" srcset="images/trabajos/cuadrilla-instalando-reductores-720.webp 720w, images/trabajos/cuadrilla-instalando-reductores.webp 1166w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Cuatro trabajadores colocando reductores de velocidad" loading="lazy" decoding="async">
-            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la foto de antes"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">Después</span></button>
             <div class="trabajo-info">
               <div class="trabajo-info-bloque">
                 <p class="trabajo-cat">Obra en curso</p>
                 <h3 class="trabajo-titulo">Cuadrilla instalando reductores</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
               </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Cuadrilla instalando reductores"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Cuadrilla instalando reductores"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
             </div>
           </div>
         </article>
 
-        <article class="trabajo-item trabajo-item--espejo" data-pie="Señal de tránsito instalada y generador de apoyo para la cuadrilla">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="1200" width="900" class="trabajo-img" src="images/trabajos/trabajador-colocando-senal.webp" srcset="images/trabajos/trabajador-colocando-senal-720.webp 720w, images/trabajos/trabajador-colocando-senal.webp 900w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Trabajador colocando una señal de tránsito" loading="lazy" decoding="async">
+        <article class="trabajo-item trabajo-item--par" data-pie="Señales de tránsito instaladas por el personal de campo" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="1195" width="896" class="trabajo-img" src="images/trabajos/tres-trabajadores-instalando-senal.webp" srcset="images/trabajos/tres-trabajadores-instalando-senal-720.webp 720w, images/trabajos/tres-trabajadores-instalando-senal.webp 896w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Tres trabajadores instalando señal de tránsito en vía pública" loading="lazy" decoding="async">
             </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/trabajador-cargando-generador.webp" srcset="images/trabajos/trabajador-cargando-generador-720.webp 720w, images/trabajos/trabajador-cargando-generador.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Trabajador cargando el generador de energía" loading="lazy" decoding="async">
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="1195" width="896" class="trabajo-img" src="images/trabajos/trabajador-instalando-senal.webp" srcset="images/trabajos/trabajador-instalando-senal-720.webp 720w, images/trabajos/trabajador-instalando-senal.webp 896w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Trabajador instalando señal de tránsito en vía pública" loading="lazy" decoding="async">
             </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
             <div class="trabajo-info">
               <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Cuadrilla en obra</p>
-                <h3 class="trabajo-titulo">Señal de tránsito y cuadrilla en obra</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+                <p class="trabajo-cat">Señalización</p>
+                <h3 class="trabajo-titulo">Instalación de señales de tránsito</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
               </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Señal de tránsito y cuadrilla en obra"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Instalación de señales de tránsito"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
             </div>
           </div>
         </article>
 
-        <article class="trabajo-item" data-pie="Adecuación y preparación de andenes para rampas de acceso">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="980" width="1024" class="trabajo-img" src="images/trabajos/anden-rampa-2-en-proceso.webp" srcset="images/trabajos/anden-rampa-2-en-proceso-720.webp 720w, images/trabajos/anden-rampa-2-en-proceso.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Andén para rampa de acceso en proceso de adecuación" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="541" width="1024" class="trabajo-img" src="images/trabajos/anden-rampa-acceso-terminado.webp" srcset="images/trabajos/anden-rampa-acceso-terminado-720.webp 720w, images/trabajos/anden-rampa-acceso-terminado.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Andén para rampa de acceso terminado" loading="lazy" decoding="async">
-            </figure>
-            <div class="trabajo-info">
-              <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Obra en curso</p>
-                <h3 class="trabajo-titulo">Adecuación de andenes para rampas de acceso</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
-              </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Adecuación de andenes para rampas de acceso"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="trabajo-item trabajo-item--espejo" data-pie="Andenes de acceso 1 y 2 terminados en obra">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--a">
-              <img height="1024" width="995" class="trabajo-img" src="images/trabajos/andenes-rampas-1-y-2-terminados.webp" srcset="images/trabajos/andenes-rampas-1-y-2-terminados-720.webp 720w, images/trabajos/andenes-rampas-1-y-2-terminados.webp 995w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Andenes de acceso 1 y 2 terminados" loading="lazy" decoding="async">
-            </figure>
-            <figure class="trabajo-foto trabajo-foto--b">
-              <img height="461" width="1024" class="trabajo-img" src="images/trabajos/anden-rampa-1-terminado.webp" srcset="images/trabajos/anden-rampa-1-terminado-720.webp 720w, images/trabajos/anden-rampa-1-terminado.webp 1024w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Andén de la rampa de acceso 1 terminado" loading="lazy" decoding="async">
+        <article class="trabajo-item" data-pie="Rampa de acceso 2 terminada en obra">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa">
+              <img height="1024" width="994" class="trabajo-img" src="images/trabajos/rampa-acceso-2-terminada.webp" srcset="images/trabajos/rampa-acceso-2-terminada-720.webp 720w, images/trabajos/rampa-acceso-2-terminada.webp 994w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Rampa de acceso 2 terminada en obra" loading="lazy" decoding="async">
             </figure>
             <div class="trabajo-info">
               <div class="trabajo-info-bloque">
                 <p class="trabajo-cat">Obra terminada</p>
-                <h3 class="trabajo-titulo">Andenes de acceso 1 y 2</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+                <h3 class="trabajo-titulo">Rampa de acceso 2 terminada</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
               </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Andenes de acceso 1 y 2"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Rampa de acceso 2 terminada"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Andén para rampa de acceso: en obra y terminado" data-par="antes-despues">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="Después">
+              <img height="461" width="1024" class="trabajo-img" src="images/trabajos/anden-rampa-1-terminado.webp" srcset="images/trabajos/anden-rampa-1-terminado-720.webp 720w, images/trabajos/anden-rampa-1-terminado.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Andén de la rampa de acceso 1 terminado" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="Antes">
+              <img height="1024" width="995" class="trabajo-img" src="images/trabajos/andenes-rampas-1-y-2-terminados.webp" srcset="images/trabajos/andenes-rampas-1-y-2-terminados-720.webp 720w, images/trabajos/andenes-rampas-1-y-2-terminados.webp 995w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Andenes de acceso 1 y 2 terminados" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la foto de antes"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">Después</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Obra terminada</p>
+                <h3 class="trabajo-titulo">Andenes de acceso 1 y 2</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Andenes de acceso 1 y 2"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item" data-pie="Sendero peatonal demarcado en la vía de acceso de un parqueadero en Barranquilla">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa">
+              <img height="1220" width="950" class="trabajo-img" src="images/trabajos/sendero-peatonal-barranquilla.webp" srcset="images/trabajos/sendero-peatonal-barranquilla-720.webp 720w, images/trabajos/sendero-peatonal-barranquilla.webp 950w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Sendero peatonal demarcado en un parqueadero de Barranquilla - Movial SVA" loading="lazy" decoding="async">
+            </figure>
+            <span class="trabajo-lugar">Barranquilla</span>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Demarcación</p>
+                <h3 class="trabajo-titulo">Sendero peatonal en parqueadero</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Sendero peatonal en parqueadero"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item" data-pie="Celda para personas con discapacidad y paso peatonal hacia la entrada, en Barranquilla">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa">
+              <img height="1220" width="950" class="trabajo-img" src="images/trabajos/celda-discapacidad-cebra-barranquilla.webp" srcset="images/trabajos/celda-discapacidad-cebra-barranquilla-720.webp 720w, images/trabajos/celda-discapacidad-cebra-barranquilla.webp 950w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Celda para personas con discapacidad y paso peatonal demarcados en Barranquilla - Movial SVA" loading="lazy" decoding="async">
+            </figure>
+            <span class="trabajo-lugar">Barranquilla</span>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Demarcación</p>
+                <h3 class="trabajo-titulo">Celda para personas con discapacidad</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Celda para personas con discapacidad"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
             </div>
           </div>
         </article>
 
         <article class="trabajo-item" data-pie="Rampa de acceso 1 terminada en obra">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--unica">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa">
               <img height="604" width="555" class="trabajo-img" src="images/trabajos/rampa-acceso-1-terminada.webp" alt="Rampa de acceso 1 terminada en obra" loading="lazy" decoding="async">
             </figure>
             <div class="trabajo-info">
               <div class="trabajo-info-bloque">
                 <p class="trabajo-cat">Obra terminada</p>
                 <h3 class="trabajo-titulo">Rampa de acceso 1 terminada</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
               </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Rampa de acceso 1 terminada"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Rampa de acceso 1 terminada"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
             </div>
           </div>
         </article>
 
-        <article class="trabajo-item trabajo-item--espejo" data-pie="Rampa de acceso 2 terminada en obra">
-          <div class="trabajo-diptico">
-            <figure class="trabajo-foto trabajo-foto--unica">
-              <img height="1024" width="994" class="trabajo-img" src="images/trabajos/rampa-acceso-2-terminada.webp" srcset="images/trabajos/rampa-acceso-2-terminada-720.webp 720w, images/trabajos/rampa-acceso-2-terminada.webp 994w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 520px" alt="Rampa de acceso 2 terminada en obra" loading="lazy" decoding="async">
+        <article class="trabajo-item trabajo-item--par" data-pie="Adecuación y preparación de andenes para rampas de acceso" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="980" width="1024" class="trabajo-img" src="images/trabajos/anden-rampa-2-en-proceso.webp" srcset="images/trabajos/anden-rampa-2-en-proceso-720.webp 720w, images/trabajos/anden-rampa-2-en-proceso.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Andén para rampa de acceso en proceso de adecuación" loading="lazy" decoding="async">
             </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="541" width="1024" class="trabajo-img" src="images/trabajos/anden-rampa-acceso-terminado.webp" srcset="images/trabajos/anden-rampa-acceso-terminado-720.webp 720w, images/trabajos/anden-rampa-acceso-terminado.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Andén para rampa de acceso terminado" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
             <div class="trabajo-info">
               <div class="trabajo-info-bloque">
-                <p class="trabajo-cat">Obra terminada</p>
-                <h3 class="trabajo-titulo">Rampa de acceso 2 terminada</h3>
-              <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+                <p class="trabajo-cat">Obra en curso</p>
+                <h3 class="trabajo-titulo">Adecuación de andenes para rampas de acceso</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
               </div>
-              <button class="trabajo-ver" type="button" aria-label="Ver proyecto: Rampa de acceso 2 terminada"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Adecuación de andenes para rampas de acceso"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
             </div>
           </div>
         </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Señal de tránsito instalada y generador de apoyo para la cuadrilla" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="1200" width="900" class="trabajo-img" src="images/trabajos/trabajador-colocando-senal.webp" srcset="images/trabajos/trabajador-colocando-senal-720.webp 720w, images/trabajos/trabajador-colocando-senal.webp 900w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Trabajador colocando una señal de tránsito" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/trabajador-cargando-generador.webp" srcset="images/trabajos/trabajador-cargando-generador-720.webp 720w, images/trabajos/trabajador-cargando-generador.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Trabajador cargando el generador de energía" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Cuadrilla en obra</p>
+                <h3 class="trabajo-titulo">Señal de tránsito y cuadrilla en obra</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Señal de tránsito y cuadrilla en obra"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Marcas direccionales y reductores de velocidad en zona urbana" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/reductores-velocidad.webp" srcset="images/trabajos/reductores-velocidad-720.webp 720w, images/trabajos/reductores-velocidad.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Reductores de velocidad instalados en la calzada" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/demarcacion-flecha.webp" srcset="images/trabajos/demarcacion-flecha-720.webp 720w, images/trabajos/demarcacion-flecha.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Flecha demarcada en la calzada" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Demarcación</p>
+                <h3 class="trabajo-titulo">Marcas viales y reductores de velocidad</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Marcas viales y reductores de velocidad"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Dispositivos de seguridad vial instalados en la calzada" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/calle-con-reductores-velocidad.webp" srcset="images/trabajos/calle-con-reductores-velocidad-720.webp 720w, images/trabajos/calle-con-reductores-velocidad.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Vía con reductores de velocidad instalados vistos desde la distancia" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/estoperoles-instalados-2.webp" srcset="images/trabajos/estoperoles-instalados-2-720.webp 720w, images/trabajos/estoperoles-instalados-2.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Estoperoles instalados en la vía" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Dispositivos</p>
+                <h3 class="trabajo-titulo">Estoperoles y reductores instalados</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Estoperoles y reductores instalados"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Estoperoles reflectivos colocados y puestos en servicio en vía principal" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="584" width="847" class="trabajo-img" src="images/trabajos/estoperoles-instalados-1.webp" srcset="images/trabajos/estoperoles-instalados-1-720.webp 720w, images/trabajos/estoperoles-instalados-1.webp 847w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Estoperoles plásticos instalados en la vía" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="865" width="1200" class="trabajo-img" src="images/trabajos/estoperoles-en-instalacion.webp" srcset="images/trabajos/estoperoles-en-instalacion-720.webp 720w, images/trabajos/estoperoles-en-instalacion.webp 1200w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Estoperoles plásticos siendo instalados en la vía" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Dispositivos</p>
+                <h3 class="trabajo-titulo">Instalación de estoperoles en vía principal</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Instalación de estoperoles en vía principal"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Demarcación y señalización horizontal ejecutadas en jornada nocturna" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="900" width="1200" class="trabajo-img" src="images/trabajos/carretera-demarcada-noche-1.webp" srcset="images/trabajos/carretera-demarcada-noche-1-720.webp 720w, images/trabajos/carretera-demarcada-noche-1.webp 1200w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Carretera demarcada de noche" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="768" width="1024" class="trabajo-img" src="images/trabajos/carretera-demarcada-noche-2.webp" srcset="images/trabajos/carretera-demarcada-noche-2-720.webp 720w, images/trabajos/carretera-demarcada-noche-2.webp 1024w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Carretera con señalización horizontal de noche" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Nocturno</p>
+                <h3 class="trabajo-titulo">Demarcación y señalización horizontal de noche</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Demarcación y señalización horizontal de noche"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trabajo-item trabajo-item--par" data-pie="Cebreado y demarcación de cruces y bifurcaciones en vía nocturna" data-par="fotos">
+          <div class="trabajo-marco">
+            <figure class="trabajo-foto trabajo-foto--activa" data-etiqueta="1 de 2">
+              <img height="900" width="1200" class="trabajo-img" src="images/trabajos/demarcacion-cruces-cebra-nocturna.webp" srcset="images/trabajos/demarcacion-cruces-cebra-nocturna-720.webp 720w, images/trabajos/demarcacion-cruces-cebra-nocturna.webp 1200w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Demarcación vial y cruces de cebra nocturnos" loading="lazy" decoding="async">
+            </figure>
+            <figure class="trabajo-foto" data-etiqueta="2 de 2">
+              <img height="1200" width="900" class="trabajo-img" src="images/trabajos/bifurcacion-vial-cebreado-nocturno.webp" srcset="images/trabajos/bifurcacion-vial-cebreado-nocturno-720.webp 720w, images/trabajos/bifurcacion-vial-cebreado-nocturno.webp 900w" sizes="(max-width:767px) 85vw, (max-width:1023px) 46vw, 360px" alt="Bifurcación vial con cebreado nocturno" loading="lazy" decoding="async">
+            </figure>
+            <button class="trabajo-cambiar" type="button" aria-label="Ver la otra foto"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="trabajo-cambiar-txt">1 de 2</span></button>
+            <div class="trabajo-info">
+              <div class="trabajo-info-bloque">
+                <p class="trabajo-cat">Nocturno</p>
+                <h3 class="trabajo-titulo">Bifurcaciones y cruces de cebra de noche</h3>
+                <dl class="trabajo-meta" hidden><dt>Ubicación</dt><dd>[PENDIENTE: ubicación]</dd><dt>Fecha</dt><dd>[PENDIENTE: fecha]</dd><dt>Cliente</dt><dd>[PENDIENTE: tipo de cliente]</dd></dl>
+              </div>
+              <button class="trabajo-ver" type="button" aria-label="Ampliar foto: Bifurcaciones y cruces de cebra de noche"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <noscript><style>.trabajos-red .trabajo-item{display:block!important}</style></noscript>
+      <p class="trabajos-contador" aria-live="polite" hidden><span class="trabajos-actual">1</span> / 14</p>
+      <div class="trabajos-mas-caja">
+        <button class="btn btn-linea trabajos-mas" type="button" aria-controls="trabajosRed" aria-expanded="false" hidden>Ver más trabajos</button>
       </div>
 
       <div class="cta-centro">

@@ -14,34 +14,9 @@
       <image:caption>Movial - Soluciones viales, señalización y demarcación en Barranquilla</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-1.webp</image:loc>
-      <image:title>Carretera demarcada de noche</image:title>
-      <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-2.webp</image:loc>
-      <image:title>Carretera con señalización horizontal de noche</image:title>
-      <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/estoperoles-en-instalacion.webp</image:loc>
-      <image:title>Estoperoles plásticos siendo instalados en la vía</image:title>
-      <image:caption>Estoperoles reflectivos colocados y puestos en servicio en vía principal</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-2.webp</image:loc>
-      <image:title>Estoperoles instalados en la vía</image:title>
-      <image:caption>Dispositivos de seguridad vial instalados en la calzada</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/calle-con-reductores-velocidad.webp</image:loc>
-      <image:title>Vía con reductores de velocidad instalados vistos desde la distancia</image:title>
-      <image:caption>Dispositivos de seguridad vial instalados en la calzada</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/trabajador-instalando-senal.webp</image:loc>
-      <image:title>Trabajador instalando señal de tránsito en vía pública</image:title>
-      <image:caption>Señales de tránsito instaladas por el personal de campo</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/cuadrilla-iniciando-reductores.webp</image:loc>
+      <image:title>Cuatro trabajadores iniciando la instalación de reductores de velocidad</image:title>
+      <image:caption>Cuadrilla en obra durante la instalación de reductores de velocidad</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/tres-trabajadores-instalando-senal.webp</image:loc>
@@ -49,9 +24,49 @@
       <image:caption>Señales de tránsito instaladas por el personal de campo</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/cuadrilla-iniciando-reductores.webp</image:loc>
-      <image:title>Cuatro trabajadores iniciando la instalación de reductores de velocidad</image:title>
-      <image:caption>Cuadrilla en obra durante la instalación de reductores de velocidad</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/trabajador-instalando-senal.webp</image:loc>
+      <image:title>Trabajador instalando señal de tránsito en vía pública</image:title>
+      <image:caption>Señales de tránsito instaladas por el personal de campo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/rampa-acceso-2-terminada.webp</image:loc>
+      <image:title>Rampa de acceso 2 terminada en obra</image:title>
+      <image:caption>Rampa de acceso 2 terminada en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-1-terminado.webp</image:loc>
+      <image:title>Andén de la rampa de acceso 1 terminado</image:title>
+      <image:caption>Andén para rampa de acceso: en obra y terminado</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/andenes-rampas-1-y-2-terminados.webp</image:loc>
+      <image:title>Andenes de acceso 1 y 2 terminados</image:title>
+      <image:caption>Andén para rampa de acceso: en obra y terminado</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/sendero-peatonal-barranquilla.webp</image:loc>
+      <image:title>Sendero peatonal demarcado en un parqueadero de Barranquilla - Movial SVA</image:title>
+      <image:caption>Sendero peatonal demarcado en la vía de acceso de un parqueadero en Barranquilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/celda-discapacidad-cebra-barranquilla.webp</image:loc>
+      <image:title>Celda para personas con discapacidad y paso peatonal demarcados en Barranquilla - Movial SVA</image:title>
+      <image:caption>Celda para personas con discapacidad y paso peatonal hacia la entrada, en Barranquilla</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/rampa-acceso-1-terminada.webp</image:loc>
+      <image:title>Rampa de acceso 1 terminada en obra</image:title>
+      <image:caption>Rampa de acceso 1 terminada en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-2-en-proceso.webp</image:loc>
+      <image:title>Andén para rampa de acceso en proceso de adecuación</image:title>
+      <image:caption>Rampa de acceso 1 terminada en obra</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-acceso-terminado.webp</image:loc>
+      <image:title>Andén para rampa de acceso terminado</image:title>
+      <image:caption>Adecuación y preparación de andenes para rampas de acceso</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/trabajador-colocando-senal.webp</image:loc>
@@ -64,34 +79,29 @@
       <image:caption>Señal de tránsito instalada y generador de apoyo para la cuadrilla</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-2-en-proceso.webp</image:loc>
-      <image:title>Andén para rampa de acceso en proceso de adecuación</image:title>
-      <image:caption>Adecuación y preparación de andenes para rampas de acceso</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/calle-con-reductores-velocidad.webp</image:loc>
+      <image:title>Vía con reductores de velocidad instalados vistos desde la distancia</image:title>
+      <image:caption>Dispositivos de seguridad vial instalados en la calzada</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-acceso-terminado.webp</image:loc>
-      <image:title>Andén para rampa de acceso terminado</image:title>
-      <image:caption>Adecuación y preparación de andenes para rampas de acceso</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-2.webp</image:loc>
+      <image:title>Estoperoles instalados en la vía</image:title>
+      <image:caption>Dispositivos de seguridad vial instalados en la calzada</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/andenes-rampas-1-y-2-terminados.webp</image:loc>
-      <image:title>Andenes de acceso 1 y 2 terminados</image:title>
-      <image:caption>Andenes de acceso 1 y 2 terminados en obra</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/estoperoles-en-instalacion.webp</image:loc>
+      <image:title>Estoperoles plásticos siendo instalados en la vía</image:title>
+      <image:caption>Estoperoles reflectivos colocados y puestos en servicio en vía principal</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/anden-rampa-1-terminado.webp</image:loc>
-      <image:title>Andén de la rampa de acceso 1 terminado</image:title>
-      <image:caption>Andenes de acceso 1 y 2 terminados en obra</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-1.webp</image:loc>
+      <image:title>Carretera demarcada de noche</image:title>
+      <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/rampa-acceso-1-terminada.webp</image:loc>
-      <image:title>Rampa de acceso 1 terminada en obra</image:title>
-      <image:caption>Rampa de acceso 1 terminada en obra</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/rampa-acceso-2-terminada.webp</image:loc>
-      <image:title>Rampa de acceso 2 terminada en obra</image:title>
-      <image:caption>Rampa de acceso 1 terminada en obra</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/carretera-demarcada-noche-2.webp</image:loc>
+      <image:title>Carretera con señalización horizontal de noche</image:title>
+      <image:caption>Demarcación y señalización horizontal ejecutadas en jornada nocturna</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/senales-transito.webp</image:loc>
@@ -1253,9 +1263,9 @@
     <loc>https://movial.com.co/servicios/demarcacion-vial/</loc>
     <lastmod>2026-12-02</lastmod>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/bifurcacion-vial-cebreado-nocturno.webp</image:loc>
-      <image:title>Cebreado en una bifurcación vial durante la noche</image:title>
-      <image:caption>Cebreado en bifurcación y refuerzo visual.</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/demarcacion-flecha.webp</image:loc>
+      <image:title>Flecha y líneas de demarcación vial sobre el pavimento</image:title>
+      <image:caption>Flechas y líneas direccionales.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/demarcacion-cruces-cebra-nocturna.webp</image:loc>
@@ -1263,9 +1273,9 @@
       <image:caption>Imagen principal de la página: Demarcación vial en Barranquilla</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/demarcacion-flecha.webp</image:loc>
-      <image:title>Flecha y líneas de demarcación vial sobre el pavimento</image:title>
-      <image:caption>Flechas y líneas direccionales.</image:caption>
+      <image:loc>https://movial.com.co/images/trabajos/bifurcacion-vial-cebreado-nocturno.webp</image:loc>
+      <image:title>Cebreado en una bifurcación vial durante la noche</image:title>
+      <image:caption>Cebreado en bifurcación y refuerzo visual.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1294,14 +1304,14 @@
     <loc>https://movial.com.co/servicios/senalizacion-vial/</loc>
     <lastmod>2026-12-02</lastmod>
     <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-1.webp</image:loc>
-      <image:title>Estoperoles reflectivos instalados sobre el pavimento</image:title>
-      <image:caption>Estoperoles instalados en campo.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://movial.com.co/images/trabajos/reductores-velocidad.webp</image:loc>
       <image:title>Reductores de velocidad instalados en una vía</image:title>
       <image:caption>Reductores de velocidad y control de tránsito.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://movial.com.co/images/trabajos/estoperoles-instalados-1.webp</image:loc>
+      <image:title>Estoperoles reflectivos instalados sobre el pavimento</image:title>
+      <image:caption>Estoperoles instalados en campo.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1355,11 +1365,6 @@
       <image:loc>https://movial.com.co/images/trabajos/demarcacion-celdas-motos-barranquilla.webp</image:loc>
       <image:title>Demarcación de parqueadero en Barranquilla - Movial SVA</image:title>
       <image:caption>Celdas de motos demarcadas en un parqueadero de Barranquilla.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://movial.com.co/images/trabajos/sendero-peatonal-barranquilla.webp</image:loc>
-      <image:title>Sendero peatonal demarcado en Barranquilla - Movial SVA</image:title>
-      <image:caption>Sendero peatonal en la vía de acceso.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://movial.com.co/images/trabajos/celda-discapacidad-barranquilla.webp</image:loc>

@@ -203,6 +203,37 @@ for (const [rel, titulo] of Object.entries(barranquilla)) {
 }
 
 // ---------------------------------------------------------------------------
+// 5b1c. Galería "Nuestro trabajo en campo" (encargo 2026-12-02-galeria-trabajos)
+// ---------------------------------------------------------------------------
+{
+  const sec = ((indexHtml || '').match(/<section[^>]*id="proyectos"[\s\S]*?<\/section>/) || [''])[0];
+  const items = [...sec.matchAll(/<article class="trabajo-item[^"]*"[\s\S]*?<\/article>/g)].map(m => m[0]);
+  const titulo = a => (a.match(/<h3 class="trabajo-titulo">([^<]*)<\/h3>/) || [])[1] || '';
+  const cat = a => (a.match(/<p class="trabajo-cat">([^<]*)<\/p>/) || [])[1] || '';
+  const imgs = [...sec.matchAll(/<img [^>]*class="trabajo-img"[^>]*>/g)].map(m => m[0]);
+  check(`galería: 14 tarjetas, una por trabajo (${items.length})`, items.length === 14);
+  check(`galería: todas las fotos siguen en el HTML (${imgs.length} de 24)`, imgs.length === 24);
+  check('galería: cada foto con alt, width y height', imgs.every(i => /\salt="[^"]{8,}"/.test(i) && /\swidth="\d+"/.test(i) && /\sheight="\d+"/.test(i)));
+  check('galería: loading="lazy" en todas menos la primera', !/loading=/.test(imgs[0] || 'loading=') && imgs.slice(1).every(i => i.includes('loading="lazy"')));
+  check('galería: fotos en disco', imgs.every(i => fileExists('public/' + (i.match(/src="([^"]+)"/) || [])[1])));
+  check('galería: sin fotos achurado-* (marcadas NO USAR)', !/achurado/i.test(sec));
+  check('galería: categoría y H3 en cada tarjeta', items.every(a => cat(a) && titulo(a)));
+  const ad = items.filter(a => a.includes('data-par="antes-despues"')).map(titulo);
+  check(`galería: "Antes / Después" solo en cuadrilla de reductores y andén para rampa (${ad.join(', ')})`, ad.join('|') === 'Cuadrilla instalando reductores|Andenes de acceso 1 y 2');
+  const pares = items.filter(a => (a.match(/class="trabajo-img"/g) || []).length === 2);
+  check('galería: las tarjetas de dos fotos tienen etiqueta y botón para cambiar', pares.every(a => a.includes('class="trabajo-cambiar"') && (a.includes('data-etiqueta="Después"') ? a.includes('data-etiqueta="Antes"') : a.includes('data-etiqueta="1 de 2"') && a.includes('data-etiqueta="2 de 2"'))));
+  const bq = items.filter(a => a.includes('<span class="trabajo-lugar">Barranquilla</span>'));
+  check('galería: 2 tarjetas del parqueadero de Barranquilla, categoría Demarcación', bq.length === 2 && bq.every(a => cat(a) === 'Demarcación') && ['sendero-peatonal-barranquilla', 'celda-discapacidad-cebra-barranquilla'].every(f => bq.some(a => a.includes(`images/trabajos/${f}.webp`))));
+  const noct = items.map(cat).map(c => c === 'Nocturno');
+  check('galería: las nocturnas van al final', noct.indexOf(true) >= 0 && noct.slice(noct.indexOf(true)).every(Boolean));
+  check('galería: empieza por la cuadrilla instalando reductores', titulo(items[0] || '') === 'Cuadrilla instalando reductores');
+  check('galería: contador del carrusel y botón "Ver más trabajos"', /<p class="trabajos-contador"[^>]*><span class="trabajos-actual">1<\/span> \/ 14<\/p>/.test(sec) && /<button class="btn btn-linea trabajos-mas"[^>]*>Ver más trabajos<\/button>/.test(sec));
+  check('galería: "Cotizar un proyecto similar" al final de la sección', sec.lastIndexOf('Cotizar un proyecto similar') > sec.lastIndexOf('</article>') && sec.lastIndexOf('Cotizar un proyecto similar') > sec.indexOf('trabajos-mas'));
+  const css = read('public/css/estilos.css') || '';
+  check('galería: carrusel con scroll-snap al 85 % en celular y 3 columnas en computador', /@media\(max-width:767px\)\{[^}]*\.trabajos-red\{display:flex;[^}]*scroll-snap-type:x mandatory/.test(css) && css.includes('.trabajo-item{flex:0 0 85vw;scroll-snap-align:start}') && css.includes('@media(min-width:1024px){.trabajos-red{grid-template-columns:repeat(3,1fr)}}'));
+}
+
+// ---------------------------------------------------------------------------
 // 5b2b. Marca "Movial SVA", pie con cobertura, páginas de ciudad y videos
 // ---------------------------------------------------------------------------
 for (const rel of todasLasPaginas) {
