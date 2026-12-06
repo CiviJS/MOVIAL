@@ -206,9 +206,9 @@ if(tarjetas.length){
 })();
 
 
-// Google Analytics 4. Reemplace el marcador por el ID real (G-XXXXXXXXXX).
-// Mientras el ID no sea válido no se carga nada ni se envían datos.
-var GA_ID = '[PENDIENTE: G-XXXXXXX]';
+// Google Analytics 4 (propiedad de movial.com.co).
+// Si el ID no es válido no se carga nada ni se envían datos.
+var GA_ID = 'G-NZRRMM7NSE';
 var GA_ACTIVO = /^G-[A-Z0-9]+$/.test(GA_ID);
 window.dataLayer = window.dataLayer || [];
 function gtag(){ window.dataLayer.push(arguments); }
@@ -237,6 +237,11 @@ document.addEventListener('click', function(e){
     seccion: zona ? (zona.id || zona.className || zona.tagName).toString().split(' ')[0].toLowerCase() : 'pagina',
     pagina: location.pathname
   });
+}, true);
+
+// "Ver con sonido" del video de portada (abre el Short en YouTube)
+document.addEventListener('click', function(e){
+  if(e.target.closest && e.target.closest('.hero-video-sonido')) window.movialEvento('video_portada_sonido', { pagina: location.pathname });
 }, true);
 
 // Galería de #proyectos: cambio de foto en las tarjetas de dos fotos,
@@ -365,7 +370,7 @@ document.addEventListener('click', function(e){
         f.setAttribute('allowfullscreen', '');
         if(!yt) tarjeta.classList.add('video--ig');
         tarjeta.replaceChildren(f);
-        window.movialEvento('ver_video', { video: titulo.replace(/^Ver video:\s*/, '').slice(0, 100), plataforma: yt ? 'youtube' : 'instagram', pagina: location.pathname });
+        window.movialEvento('video_play', { video: titulo.replace(/^Ver video:\s*/, '').slice(0, 100), plataforma: yt ? 'youtube' : 'instagram', pagina: location.pathname });
       });
     })(tarjetas[i]);
   }

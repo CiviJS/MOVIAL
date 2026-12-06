@@ -47,8 +47,11 @@ const indexHtml = read('public/index.html');
 const catalogoJs = read('public/js/catalogo.js');
 check('catalogo.js: trato de usted, sin tuteo', !/\b(tu cotización|has agregado|Elige los|necesites|asesorarte|requieres)\b/i.test(catalogoJs || ''));
 const sitioJs = read('public/js/sitio.js');
-check('sitio.js: GA4 con ID válido o marcador, cargado tras la página', /var GA_ID = '(G-[A-Z0-9]+|\[PENDIENTE: G-XXXXXXX\])';/.test(sitioJs || '') && /addEventListener\('load'/.test(sitioJs || ''));
-check('catalogo.js: registra el envío de la cotización', (catalogoJs || '').includes("movialEvento('envio_cotizacion'"));
+check('sitio.js: GA4 activo con G-NZRRMM7NSE, cargado tras la página', (sitioJs || '').includes("var GA_ID = 'G-NZRRMM7NSE';") && /addEventListener\('load'/.test(sitioJs || ''));
+check('sitio.js: clic_whatsapp en cualquier enlace wa.me (delegado en document)', /closest\('a\[href\*="wa\.me\/"\]'\)[\s\S]{0,400}movialEvento\('clic_whatsapp'/.test(sitioJs || ''));
+check('sitio.js: video_play al tocar una tarjeta (con el nombre) y video_portada_sonido en "Ver con sonido"', /movialEvento\('video_play', \{ video: /.test(sitioJs || '') && /closest\('\.hero-video-sonido'\)\) window\.movialEvento\('video_portada_sonido'/.test(sitioJs || '') && !/'ver_video'/.test(sitioJs || ''));
+check('catalogo.js: cotizacion_enviada con el número de productos', /movialEvento\('cotizacion_enviada', \{[^}]*productos: carrito\.length/.test(catalogoJs || '') && !(catalogoJs || '').includes("'envio_cotizacion'"));
+check('index.html: la política de datos menciona Google Analytics', /<div id="politica-datos"[\s\S]*?Google Analytics para medir las visitas de forma agregada[\s\S]*?<\/div>\s*<\/div>/.test(read('public/index.html') || ''));
 
 // ---------------------------------------------------------------------------
 // 2. IDs que el JS referencia deben existir en el HTML

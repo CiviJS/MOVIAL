@@ -1472,7 +1472,7 @@ document.getElementById('meEnviar').addEventListener('click', function(){
     servicio: meServicio.value,
     mensaje: meMensaje.value.trim().slice(0, 600)
   });
-  if(window.movialEvento) window.movialEvento('envio_cotizacion', { boton: 'Formulario de cotización', referencias: carrito.length, servicio: meServicio.value, pagina: location.pathname });
+  if(window.movialEvento) window.movialEvento('cotizacion_enviada', { boton: 'Formulario de cotización', productos: carrito.length, unidades: totalUnidades(), servicio: meServicio.value, pagina: location.pathname });
   window.open('https://wa.me/' + CAT_WA + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
   cerrarCapa(modalE, false);
 });
